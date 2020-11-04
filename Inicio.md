@@ -1,1 +1,0 @@
-Bienvenido a la organización formada por los equipos decide-part-andarax, creada para la asignatura Evolución y Gestión de la Configuración 2020/2021.
