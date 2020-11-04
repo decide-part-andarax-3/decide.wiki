@@ -15,7 +15,7 @@
 
 # Resumen de total de reuniones empleadas en el equipo
 
-* Total de reuniones: TR
+* Total de reuniones: 3
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: 3
 * Total de tiempo empleado en reuniones presenciales: 0
@@ -30,3 +30,12 @@
   * Acuerdo 2020-01-02: Establecer una serie de reglas acerca de la mecánica de trabajo colaborativo que rije el funcionamiento del equipo.
   * Acuerdo 2020-01-03: Establecer una serie de sanciones a las que recurramos cuando se producen infracciones de las normas.
   * Acuerdo 2020-01-04: Todos los miembros asistentes a la reunión aceptan las normas y sanciones.
+
+## ACTA 2020-02
+
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Javier Vázquez Zambrano, Juan Noguerol Tirado, Javier Solis García, Francisco Javier González Lugo, Alfonso González Fernández, María Laso Escot y Antonio Suárez Bono.
+* Acuerdos tomados:
+  * Acuerdo 2020-02-01: Se creará una cuenta única de GitHub para el proyecto, es decir, una sola organización para los tres equipos.
+  * Acuerdo 2020-02-02: El repositorio inicialmente tendrá 3 ramas "develop", una por cada equipo.
+  * Acuerdo 2020-02-03: Cada miembro de cualquier equipo podrá usar el IDE que prefiera (Eclipse con PyDev, PyCharm, Visual Code) pero debe tener debug incorporado, ya sea en plugin o por defecto.
+  * Acuerdo 2020-02-04: Hasta que no recibamos nuevas instrucciones por parte del profesorado, no se edita ningún tipo de script debido a la actual inexperiencia.
