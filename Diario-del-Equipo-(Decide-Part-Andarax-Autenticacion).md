@@ -41,7 +41,7 @@ Cabe mencionar que debido a la situación actual, ocasionada por la pandemia mun
 
 ## **ACTA 2020-02**
 
-* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, María Laso Escot, Rafael Salas Castizo, Javier Navarro Pliego, Antonio Suárez Bono
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Javier Vázquez Zambrano, Juan Noguerol Tirado, Javier Solis García, Francisco Javier González Lugo, Alfonso González Fernández, María Laso Escot, Antonio Suárez Bono, 
 * Acuerdos tomados:
   * Acuerdo 2020-02-01: Se creará una cuenta única de GitHub para el proyecto, es decir, una sola organización para los tres equipos.
   * Acuerdo 2020-02-02: El repositorio inicialmente tendrá 3 ramas "develop", una por cada equipo.
