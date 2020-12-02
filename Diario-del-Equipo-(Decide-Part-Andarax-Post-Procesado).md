@@ -1,6 +1,6 @@
 Este es un documento en el que se mostrarán las decisiones importantes realizadas durante el proyecto, en forma de las actas realizadas con los miembros del equipo.
 
-# **Nombre del proyecto: Decide-Part-Andarax-Postprocesado**
+# **Decide-Part-Andarax-Postprocesado**
 
 * Grupo 1 (mañana)
 * Curso escolar: 2020/2021
