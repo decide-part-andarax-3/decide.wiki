@@ -20,11 +20,11 @@ Este es un documento en el que se mostrarán las decisiones importantes realizad
 
 # **Resumen de total de reuniones empleadas en el equipo**
 
-* Total de reuniones: 3
+* Total de reuniones: 4
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 3
+* Total de reuniones virtuales: 4
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 2 horas y 55 minutos
+* Total de tiempo empleado en reuniones virtuales: 3 horas y 15 minutos
 
 Hasta que las restricciones sanitarias lo permitan, las reuniones permanecerán únicamente en formato online.
 
@@ -54,3 +54,14 @@ Hasta que las restricciones sanitarias lo permitan, las reuniones permanecerán 
 * Asistentes: María Laso Escot, Fco. Javier González Lugo, Alfonso González Fernández, Javier Solís García, Rafael Salas Castizo y Antonio Rosado Barrera.
 * Acuerdos tomados:
   * Acuerdo 2020-01-01: Se establece el reparto de tareas a realizar en el incremento por miembro del equipo.
+
+## **ACTA 2020-04**
+
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Julia Soult Toscano, Fco. Javier González Lugo, María Laso Escot y Juan Noguerol Tirado.
+* Acuerdos tomados:
+  * Acuerdo 2020-01-01: Se establece el formato a seguir para subir cambios al repositorio.
+  * Acuerdo 2020-01-02: Se establece crear una única rama "develop" para el trabajo.
+
+
+
+
