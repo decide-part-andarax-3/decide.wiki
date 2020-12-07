@@ -41,10 +41,23 @@ Cabe mencionar que debido a la situación actual, ocasionada por la pandemia mun
 
 ## **ACTA 2020-02**
 
-* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Javier Vázquez Zambrano, Juan Noguerol Tirado, Javier Solis García, Francisco Javier González Lugo, Alfonso González Fernández, María Laso Escot, Antonio Suárez Bono, 
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Javier Vázquez Zambrano, Juan Noguerol Tirado, Javier Solis García, Francisco Javier González Lugo, Alfonso González Fernández, María Laso Escot, Antonio Suárez Bono.
 * Acuerdos tomados:
   * Acuerdo 2020-02-01: Se creará una cuenta única de GitHub para el proyecto, es decir, una sola organización para los tres equipos.
   * Acuerdo 2020-02-02: El repositorio inicialmente tendrá 3 ramas "develop", una por cada equipo.
   * Acuerdo 2020-02-03: Cada miembro de cualquier equipo podrá usar el IDE que prefiera (Eclipse con PyDev, PyCharm, Visual Code) pero debe tener debug incorporado, ya sea en plugin o por defecto.
   * Acuerdo 2020-02-04: Hasta que no recibamos nuevas instrucciones por parte del profesorado, no se edita ningún tipo de script debido a la actual inexperiencia.
- 
+
+## **ACTA 2020-03**
+
+* Asistentes: Jesús Gámez Larrad, Julián Gómez Rodríguez, Javier Navarro Pliego, Pablo Rodríguez Garrido, Julia Soult Toscano, Antonio Suárez Bono
+* Acuerdos tomados:
+  * Acuerdo 2020-03-01: Se establecen los seis incrementos para la autenticación y la formación de parejas para el desarrollo de los mismos, correspondiendo dos incrementos a cada pareja.
+  * Acuerdo 2020-03-02: El desarrollo de los test lo realizará la pareja del autor de cada funcionalidad.
+
+## **ACTA 2020-04**
+
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Julia Soult Toscano, Antonio Suárez Bono, Fco. Javier González Lugo y María Laso Escot
+* Acuerdos tomados:
+  * Acuerdo 2020-04-01: Se establece el formato a seguir para subir cambios al repositorio.
+  * Acuerdo 2020-04-02: Se establece crear una única rama "develop" común para todos los equipos del trabajo. 
