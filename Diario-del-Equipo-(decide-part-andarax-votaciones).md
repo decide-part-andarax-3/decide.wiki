@@ -39,3 +39,11 @@
   * Acuerdo 2020-02-02: El repositorio inicialmente tendrá 3 ramas "develop", una por cada equipo.
   * Acuerdo 2020-02-03: Cada miembro de cualquier equipo podrá usar el IDE que prefiera (Eclipse con PyDev, PyCharm, Visual Code) pero debe tener debug incorporado, ya sea en plugin o por defecto.
   * Acuerdo 2020-02-04: Hasta que no recibamos nuevas instrucciones por parte del profesorado, no se edita ningún tipo de script debido a la actual inexperiencia.
+
+
+## ACTA 2020-03
+
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Julia Soult Toscano, Antonio Suárez Bono, Fco. Javier González Lugo y María Laso Escot
+* Acuerdos tomados:
+  * Acuerdo 2020-03-01: Se establece el formato textual para indicar el procedimiento para crear solicitudes para incorporar cambios al repositorio común entre todos los miembros.
+  * Acuerdo 2020-03-02: Se establece crear una única rama de desarrollo denominada como "develop", con la idea de que sea común para todos los equipos del trabajo, y sobre la que sean actualizados todos los incrementos realizados.
