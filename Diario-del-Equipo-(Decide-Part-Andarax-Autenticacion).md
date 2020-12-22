@@ -5,7 +5,7 @@ Este es un documento en el que se van reflejando todas las decisiones importante
 * Grupo 1 (mañana)
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
-* Milestone en el que se entrega la documentación: M1
+* Milestone en el que se entrega la documentación: M3
 * Tutor del proyecto: Andrés Jiménez Ramírez
 * Colaboración con equipos: decide-part-andarax-postprocesado y decide-part-andarax-votaciones
 
