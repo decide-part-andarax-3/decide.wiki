@@ -3,7 +3,7 @@
 * Grupo 1
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
-* Milestone en el que se entrega la documentación: M3
+* Milestone en el que se entrega la documentación: M2 y M3
 
 ## **Miembros del grupo:**
 
