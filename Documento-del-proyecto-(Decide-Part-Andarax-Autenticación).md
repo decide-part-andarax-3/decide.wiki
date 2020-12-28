@@ -31,18 +31,58 @@ trabajo. En muchos los casos esto no suele ser así y el documento suele dar por
 El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
 ## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+
+Nuestro proyecto consiste en mejorar el sistema de Decide proporcionado por la asignatura (https://github.com/EGCETSII/decide) a través de incrementos funcionales en el módulo de autenticación. Además, como veremos en la sección “Integración con otros equipos”, el proyecto contendrá mejoras en los módulos de voting y post-procesado. 
+
+Empezaremos describiendo el proyecto base del que partimos, es decir, Decide. En él, tenemos una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como admin en el sistema.
+
+A continuación, haremos una pequeña descripción de nuestros incrementos y en qué consisten:
+
+-	_Formulario de registro para nuevos usuarios_: Los nuevos usuarios tendrán la oportunidad de registrarse en el sistema por ellos mismos, sin necesidad de acudir al admin del sistema. Además, se han añadido atributos extras al modelo de usuario para poder obtener más datos de ellos (teléfono, si desea doble autenticación, etc), necesarios para siguientes incrementos.
+
+-	_Autenticación mediante GitHub_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta de GitHub, sin necesidad de estar registrados en el sistema.
+
+
+-	_Autenticación mediante correo electrónico_: Los usuarios tendrán la posibilidad de hacer login mediante su correo electrónico, sin necesidad de estar registrados en el sistema.
+
+-	_Creación de API Rest para la gestión de usuarios_: Se podrá gestionar los usuarios del sistema mediante la creación de una API Rest.
+
+-	_Autenticación mediante Facebook_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en la red social de Facebook, sin necesidad de estar registrados en el sistema.
+
+-	_Autenticación mediante Google_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en Google, sin necesidad de estar registrados en el sistema.
+
+-	_Autenticación mediante email_: **FALTA POR HACER**
+
+Nuestro objetivo con estos incrementos es crear una plataforma mucho más robusta en cuanto al tema de autenticación, es decir, poder ofrecer al usuario muchas más posibilidades a la hora de poder participar en la aplicación.
+
+A parte de la implementación, nuestro grupo se ha encargado de realizar las pruebas correspondientes a cada incremento. Estas pruebas son de distintos tipos: unitarias, de modelo, de API y de vistas. Estas últimas están implementadas mediante la herramienta Selenium, para poder simular el comportamiento del usuario en la interfaz gráfica de nuestra versión de la aplicación. 
+
+Hemos usado además otras herramientas, como se detallará en más detalle más adelante en este mismo documento, para la integración continua con otros equipos (Travis CI) y el análisis de la calidad del código (Codacy CI). Estas herramientas además están preparadas para analizar automáticamente cada push hecho a nuestro repositorio, sea de la rama que sea. Así los miembros de los equipos son capaces de identificar si sus cambios pueden unirse a la rama principal del proyecto, sin temor a cometer algún fallo no identificado anteriormente. Se han usado las propias herramientas de GitHub, como es la creación de Issues, para crear un tablero Kanban y ser capaces de organizar cada miembro del grupo sus tareas asignadas, además de gestionar las incidencias mediante estas mismas Issues.
+
+Respecto a los equipos con los que nos hemos integrado, ellos detallarán sus incrementos en sus respectivos documentos, pero todos ellos tienen que ver con sus módulos elegidos, persiguiendo el mismo objetivo que nosotros, mejorar la aplicación de Decide ya existente y mejorar la experiencia de los usuarios al utilizarla.
+
+Detallaremos a continuación en los siguientes apartados aún más a fondo la forma en la que el equipo se ha compenetrado él mismo y con el resto de los equipos elegidos.
+ 
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
+En nuestro equipo nos hemos organizado en parejas para poder llevar a cabo la práctica de "Programación en Pareja" y con la idea de poder reducir así el número de posibles errores cometidos. Las parejas establecidas han sido:
+
+- Antonio Suárez Bono y Javier Navarro Pliego.
+- Jesús Gámez Larrad y Julián Gómez Rodríguez.
+- Pablo Rodríguez Garrido y Julia Soult Toscano.
+
+Para cumplir con las normas del proyecto, cada pareja ha implementado dos incrementos. La forma de trabajar ha sido ir turnando pantalla compartida y una sesión mediante la herramienta Live Share de Visual Studio Code (para compartir código simultáneamente), siendo un miembro de la pareja quién hacía los commits en algunas sesiones y en otras el otro miembro, pero siendo la carga de trabajo la misma, y por lo tanto el esfuerzo se computará igual para los mismos miembros de la pareja. Cada uno de los datos contenidos en la siguiente tabla pueden ser corroborados mediante el acceso al repositorio y a los distintos branches creados para los incrementos, donde se ven los commits y el número de líneas de código.
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+[Gámez Larrad, Jesús](https://github.com/jesgamlar) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
+[Gómez Rodríguez, Julián](https://github.com/JulianGR) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
+[Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
+[Suárez Bono, Antonio](https://github.com/antsuabon) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
+[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | HH | XX | YY | ZZ | II | Formulario de registro para nuevos usuarios, Autenticación mediante GitHub y Creación de API Rest para la gestión de usuarios.
+[Soult Toscano, Julia](https://github.com/julsoutos) | HH | XX | YY | ZZ | II | Formulario de registro para nuevos usuarios, Autenticación mediante GitHub y Creación de API Rest para la gestión de usuarios.
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -52,10 +92,15 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+Hemos decidido integrarnos con los siguientes equipos:  
+
+* [Decide-Part-Andarax-Votaciones](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Votaciones))
+* [Decide-Part-Andarax-Postprocesado](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Post-Procesado))
+
+Esta integración se ha dado por la relación ya establecida anteriormente entra la mayoría de los miembros de los equipos, y previa experiencia trabajando en cursos pasados. Debido a la situación de pandemia y educación de forma online en la que nos encontramos, toda relación se ha establecido de manera telemática (reuniones mediante Discord, conversaciones mediante un grupo de Whatsapp común, etc). 
+
+En una de las reuniones iniciales se estableció la forma de trabajar juntos: se ha creado una organización común para los tres equipos en Github, se han creado proyectos diferentes para cada equipo, para gestionar así las issues correspondientes solo a su equipo. Respecto al código, se ha creado una rama develop común a todos los equipos, donde se unirán cada incremento junto a sus pruebas que se encotrarán en distintas ramas. Una vez el develop se compruebe que funciona correctamente, se unirán los cambios definitivos a la rama master.
+
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
