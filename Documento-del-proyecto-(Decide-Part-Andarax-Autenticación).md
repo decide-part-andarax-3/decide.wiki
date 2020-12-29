@@ -45,8 +45,6 @@ A continuación, haremos una pequeña descripción de nuestros incrementos y en 
 
 -	_Autenticación mediante correo electrónico_: Los usuarios tendrán la posibilidad de hacer login mediante su correo electrónico, sin necesidad de estar registrados en el sistema.
 
--	_Creación de API Rest para la gestión de usuarios_: Se podrá gestionar los usuarios del sistema mediante la creación de una API Rest.
-
 -	_Autenticación mediante Facebook_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en la red social de Facebook, sin necesidad de estar registrados en el sistema.
 
 -	_Autenticación mediante Google_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en Google, sin necesidad de estar registrados en el sistema.
@@ -80,8 +78,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Gómez Rodríguez, Julián](https://github.com/JulianGR) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
 [Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
 [Suárez Bono, Antonio](https://github.com/antsuabon) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
-[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | HH | XX | YY | ZZ | II | Formulario de registro para nuevos usuarios, Autenticación mediante GitHub y Creación de API Rest para la gestión de usuarios.
-[Soult Toscano, Julia](https://github.com/julsoutos) | HH | XX | YY | ZZ | II | Formulario de registro para nuevos usuarios, Autenticación mediante GitHub y Creación de API Rest para la gestión de usuarios.
+[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | HH | XX | YY | ZZ | II | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
+[Soult Toscano, Julia](https://github.com/julsoutos) | HH | XX | YY | ZZ | II | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
