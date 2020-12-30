@@ -9,7 +9,7 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 5. [Gestión de incidencias](#gestión-de-incidencias)
 6. [Gestión del código fuente](#gestión-del-código-fuente)
 7. [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración continua)
-8. [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones,-despliegue-y-entregas)
+8. [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
 9. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
 10. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
 
