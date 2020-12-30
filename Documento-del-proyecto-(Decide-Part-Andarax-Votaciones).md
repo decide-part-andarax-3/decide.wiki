@@ -1,10 +1,28 @@
 https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
-# Apartados del documento 
+# Índice
+1. [Resumen ejecutivo](#resumen-ejecutivo)
+1.1 [Indicadores del proyecto](#indicadores-del-proyecto)
+1.2 [Integración con otros equipos](#integración-con-otros-equipos)
+2. [Descripción del sistema](#descripción-del-sistema)
+3. [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
+4. [Entorno de desarrollo](#entorno-de-desarrollo)
+5. [Gestión de incidencias](#gestión-de-incidencias)
+6. [Gestión del código fuente](#gestión-del-código-fuente)
+7. [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración continua)
+8. [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones,-despliegue-y-entregas)
+9. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
+10. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
 
 El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+***
+
+## Resumen ejecutivo 
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_. 
+El primero de ellos es la opción de crear votaciones de Sí/No.
+El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta.
+Por último, añadir una URL configurable/personalizable a una votación.
 
 ### Indicadores del proyecto
 
@@ -12,10 +30,20 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Arellano Martínez, Daniel] | HH | XX | YY | ZZ | II | Descripción breve 
+[Botía Domingo, Eduardo Miguel] | HH | XX | YY | ZZ | II | Descripción breve 
+[Noguerol Tirado, Juan] | HH | 11 | 240 | 7 | II | Descripción breve 
+[Sánchez Ruiz, José Manuel] | HH | XX | YY | ZZ | II | Descripción breve 
+[Sánchez Saavedra, Alejandro] | HH | XX | YY | ZZ | II | Descripción breve 
+[Vázquez Zambrano, Javier] | HH | XX | YY | ZZ | II | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+
+[Arellano Martínez, Daniel]:https://github.com/danaremar
+[Botía Domingo, Eduardo Miguel]:https://github.com/edubotdom
+[Noguerol Tirado, Juan]:https://github.com/juanogtir
+[Sánchez Ruiz, José Manuel]:https://github.com/jossanrui5
+[Sánchez Saavedra, Alejandro]:https://github.com/alesansaa
+[Vázquez Zambrano, Javier]:https://github.com/javvazzam
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -29,17 +57,20 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+___
+## Descripción del sistema
 
-### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+___
+## Visión global del proceso de desarrollo
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+___
+## Entorno de desarrollo
 
-### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
-
-### Gestión de incidencias (1.500 palabras aproximadamente)
+___
+## Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -52,27 +83,28 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 * Elementos de las incidencias: prioridad, estado, tipo, roles
 
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
-
-### Gestión del código fuente (1.500 palabras aproximadamente)
+___
+## Gestión del código fuente (1.500 palabras aproximadamente)
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
-
-### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+___
+## Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
-
-### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+___
+## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 * Proceso definido para el despliegue
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
-
-### Ejercicio de propuesta de cambio
+___
+## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+___
 
-### Conclusiones y trabajo futuro
+## Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
