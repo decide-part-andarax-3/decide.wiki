@@ -1,8 +1,8 @@
 https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 # Índice
 1. [Resumen ejecutivo](#resumen-ejecutivo)
-    1.1. [Indicadores del proyecto](#indicadores-del-proyecto)
-    1.2. [Integración con otros equipos](#integración-con-otros-equipos)
+    * [Indicadores del proyecto](#indicadores-del-proyecto)
+    * [Integración con otros equipos](#integración-con-otros-equipos)
 2. [Descripción del sistema](#descripción-del-sistema)
 3. [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
 4. [Entorno de desarrollo](#entorno-de-desarrollo)
