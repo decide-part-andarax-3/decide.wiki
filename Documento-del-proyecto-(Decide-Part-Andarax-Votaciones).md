@@ -16,10 +16,13 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 ***
 
 ## Resumen ejecutivo 
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
-El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_. 
+
+El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_.
+
 El primero de ellos es la opción de crear votaciones de Sí/No.
+
 El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta.
+
 Por último, añadir una URL configurable/personalizable a una votación.
 
 ### Indicadores del proyecto
