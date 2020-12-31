@@ -34,12 +34,12 @@ Con estos incrementos funcionales se pretende agregar valor, además de funciona
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Arellano Martínez, Daniel] | HH | XX | YY | ZZ | II(is:issue assignee:danaremar) | Descripción breve 
-[Botía Domingo, Eduardo Miguel] | HH | XX | YY | ZZ | II(is:issue assignee:edubotdom) | Descripción breve 
-[Noguerol Tirado, Juan] | HH | 11 | 240 | 7 | 3(is:issue assignee:juanogtir) | Descripción breve 
-[Sánchez Ruiz, José Manuel] | HH | XX | YY | ZZ | II(is:issue assignee:jossanrui5) | Descripción breve 
-[Sánchez Saavedra, Alejandro] | HH | XX | YY | ZZ | II(is:issue assignee:alesansaa) | Descripción breve 
-[Vázquez Zambrano, Javier] | HH | XX | YY | ZZ | II(is:issue assignee:javvazzam) | Descripción breve 
+[Arellano Martínez, Daniel] | HH | XX | YY | ZZ | [II][issues danaremar] | Descripción breve 
+[Botía Domingo, Eduardo Miguel] | HH | XX | YY | ZZ | [II][issues edubotdom] | Descripción breve 
+[Noguerol Tirado, Juan] | HH | 11 | 240 | 7 | [3][issues juanogtir] | Descripción breve 
+[Sánchez Ruiz, José Manuel] | HH | XX | YY | ZZ | [II][issues jossanrui5] | Descripción breve 
+[Sánchez Saavedra, Alejandro] | HH | XX | YY | ZZ | [II][issues alesansaa] | Descripción breve 
+[Vázquez Zambrano, Javier] | HH | XX | YY | ZZ | [II][issues javvazzam] | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
@@ -48,6 +48,17 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Sánchez Ruiz, José Manuel]:https://github.com/jossanrui5
 [Sánchez Saavedra, Alejandro]:https://github.com/alesansaa
 [Vázquez Zambrano, Javier]:https://github.com/javvazzam
+
+[commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
+[commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
+[commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
+
+[issues danaremar]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Adanaremar
+[issues edubotdom]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Aedubotdom
+[issues juanogtir]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajuanogtir
+[issues jossanrui5]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajossanrui5
+[issues alesansaa]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Aalesansaa
+[issues javvazzam]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajavvazzam
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
