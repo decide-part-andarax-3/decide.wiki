@@ -15,7 +15,7 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 
 ***
 
-## Resumen ejecutivo 
+# Resumen ejecutivo 
 
 El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_.
 
@@ -25,7 +25,9 @@ El segundo es añadir preferencia a una votación, es decir, definir una ordenac
 
 Por último, añadir una URL configurable/personalizable a una votación.
 
-### Indicadores del proyecto
+Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones.
+
+## Indicadores del proyecto
 
 (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
@@ -52,22 +54,24 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+### Issues
 
-### Integración con otros equipos
+
+## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
 ___
-## Descripción del sistema
+# Descripción del sistema
 
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 ___
-## Visión global del proceso de desarrollo
+# Visión global del proceso de desarrollo
 
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 ___
-## Entorno de desarrollo
+# Entorno de desarrollo
 
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 ___
@@ -85,27 +89,27 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 ___
-## Gestión del código fuente
+# Gestión del código fuente
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 ___
-## Gestión de la construcción e integración continua
+# Gestión de la construcción e integración continua
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
 ___
-## Gestión de liberaciones, despliegue y entregas
+# Gestión de liberaciones, despliegue y entregas
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 * Proceso definido para el despliegue
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 ___
-## Ejercicio de propuesta de cambio
+# Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 ___
 
-## Conclusiones y trabajo futuro
+# Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
