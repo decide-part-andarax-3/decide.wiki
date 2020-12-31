@@ -34,12 +34,12 @@ Con estos incrementos funcionales se pretende agregar valor, además de funciona
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Arellano Martínez, Daniel] | HH | XX | YY | ZZ | [II][issues danaremar] | Descripción breve 
-[Botía Domingo, Eduardo Miguel] | HH | XX | YY | ZZ | [II][issues edubotdom] | Descripción breve 
-[Noguerol Tirado, Juan] | HH | 11 | 240 | 7 | [3][issues juanogtir] | Descripción breve 
-[Sánchez Ruiz, José Manuel] | HH | XX | YY | ZZ | [II][issues jossanrui5] | Descripción breve 
-[Sánchez Saavedra, Alejandro] | HH | XX | YY | ZZ | [II][issues alesansaa] | Descripción breve 
-[Vázquez Zambrano, Javier] | HH | XX | YY | ZZ | [II][issues javvazzam] | Descripción breve 
+[Arellano Martínez, Daniel] | HH | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve 
+[Botía Domingo, Eduardo Miguel] | HH | [XX][commits edubotdom]| YY | ZZ | [II][issues edubotdom] | Descripción breve 
+[Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [3][issues juanogtir] | Descripción breve 
+[Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve 
+[Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] | Descripción breve 
+[Vázquez Zambrano, Javier] | HH | [XX][commits javvazzam]| YY | ZZ | [II][issues javvazzam] | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
@@ -49,9 +49,12 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Sánchez Saavedra, Alejandro]:https://github.com/alesansaa
 [Vázquez Zambrano, Javier]:https://github.com/javvazzam
 
+[commits danaremar]:https://github.com/decide-part-andarax/decide/commits/develop?author=danaremar
+[commits edubotdom]:https://github.com/decide-part-andarax/decide/commits/develop?author=edubotdom
 [commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
-[commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
-[commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
+[commits jossanrui5]:https://github.com/decide-part-andarax/decide/commits/develop?author=jossanrui5
+[commits alesansaa]:https://github.com/decide-part-andarax/decide/commits/develop?author=alesansaa
+[commits javvazzam]:https://github.com/decide-part-andarax/decide/commits/develop?author=javvazzam
 
 [issues danaremar]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Adanaremar
 [issues edubotdom]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Aedubotdom
