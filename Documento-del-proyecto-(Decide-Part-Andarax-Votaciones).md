@@ -17,7 +17,8 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 
 # Resumen ejecutivo 
 
-Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adqueridos en prácticas para 
+Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adqueridos en prácticas mediante incrementos en el código.
+
 El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_.
 
 > El primero de ellos es la opción de crear votaciones de Sí/No.
@@ -34,8 +35,6 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones.
 
 ## Indicadores del proyecto
-
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
