@@ -17,6 +17,7 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 
 # Resumen ejecutivo 
 
+Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adqueridos en prácticas para 
 El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_.
 
 El primero de ellos es la opción de crear votaciones de Sí/No.
@@ -33,12 +34,12 @@ Con estos incrementos funcionales se pretende agregar valor, además de funciona
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Arellano Martínez, Daniel] | HH | XX | YY | ZZ | II | Descripción breve 
-[Botía Domingo, Eduardo Miguel] | HH | XX | YY | ZZ | II | Descripción breve 
-[Noguerol Tirado, Juan] | HH | 11 | 240 | 7 | II | Descripción breve 
-[Sánchez Ruiz, José Manuel] | HH | XX | YY | ZZ | II | Descripción breve 
-[Sánchez Saavedra, Alejandro] | HH | XX | YY | ZZ | II | Descripción breve 
-[Vázquez Zambrano, Javier] | HH | XX | YY | ZZ | II | Descripción breve 
+[Arellano Martínez, Daniel] | HH | XX | YY | ZZ | II(is:issue assignee:danaremar) | Descripción breve 
+[Botía Domingo, Eduardo Miguel] | HH | XX | YY | ZZ | II(is:issue assignee:edubotdom) | Descripción breve 
+[Noguerol Tirado, Juan] | HH | 11 | 240 | 7 | 3(is:issue assignee:juanogtir) | Descripción breve 
+[Sánchez Ruiz, José Manuel] | HH | XX | YY | ZZ | II(is:issue assignee:jossanrui5) | Descripción breve 
+[Sánchez Saavedra, Alejandro] | HH | XX | YY | ZZ | II(is:issue assignee:alesansaa) | Descripción breve 
+[Vázquez Zambrano, Javier] | HH | XX | YY | ZZ | II(is:issue assignee:javvazzam) | Descripción breve 
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
