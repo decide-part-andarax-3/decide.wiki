@@ -19,7 +19,7 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 
 Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adqueridos en prácticas mediante incrementos en el código.
 
-El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_.
+El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_. Las modificaciones se han hecho sobre el proyecto existente de [Wadobo](https://github.com/wadobo/decide), una plataforma de voto electrónico educativa.
 
 > El primero de ellos es la opción de crear votaciones de Sí/No.
 
@@ -32,19 +32,19 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 
 >Por último, añadir una URL configurable/personalizable a una votación.
 
-Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones.
+Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos adicionales a las votaciones y su configuración.
 
 ## Indicadores del proyecto
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Arellano Martínez, Daniel] | HH | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve 
-[Botía Domingo, Eduardo Miguel] | HH | [XX][commits edubotdom]| YY | ZZ | [II][issues edubotdom] | Descripción breve 
-[Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [3][issues juanogtir] | Descripción breve 
-[Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve 
-[Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] | Descripción breve 
-[Vázquez Zambrano, Javier] | HH | [XX][commits javvazzam]| YY | ZZ | [II][issues javvazzam] | Descripción breve 
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
+[Arellano Martínez, Daniel] | HH | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve
+[Botía Domingo, Eduardo Miguel] | HH | [XX][commits edubotdom]| YY | ZZ | [II][issues edubotdom] | Descripción breve
+[Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [3][issues juanogtir] | Descripción breve
+[Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
+[Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] | Descripción breve
+[Vázquez Zambrano, Javier] | HH | [XX][commits javvazzam]| YY | ZZ | [II][issues javvazzam] | Descripción breve
+**TOTAL** | tHH  | tXX | tYY | tZZ | [tII][issues equipo] | Descripción breve
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
 [Botía Domingo, Eduardo Miguel]:https://github.com/edubotdom
@@ -66,6 +66,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [issues jossanrui5]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajossanrui5
 [issues alesansaa]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Aalesansaa
 [issues javvazzam]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajavvazzam
+[issues equipo]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+project%3Adecide-part-andarax%2Fdecide%2F4+
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
