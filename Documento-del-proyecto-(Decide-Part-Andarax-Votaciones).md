@@ -20,11 +20,16 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adqueridos en prácticas para 
 El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_.
 
-El primero de ellos es la opción de crear votaciones de Sí/No.
+> El primero de ellos es la opción de crear votaciones de Sí/No.
 
-El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta.
+> El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta. El incremento elaborado por Eduardo Miguel Botía Domingo consistió en implementar la funcionalidad para crear votaciones con ordenación de las posibles opciones.
+> Esta funcionalidad, consiste en crear votaciones en las que las respuestas tengan un campo adicional de tipo numérico que puede ser introducido para establecer un orden de preferencia entre las distintas opciones que se les da a la pregunta.
+>
+> Cabe mencionar que este incremento se encuentra implementado en el módulo de votaciones, por lo que solamente es gestionado y administrado desde el panel de administración de Django. Para que este incremento se vea reflejado en todas las áreas de la aplicación el resto de módulos tendrían que trabajar para implementarla.
+>
+> Además de implementar la definición en el modelo, este incremento ha supuesto modificar las pruebas relativas al módulo de votaciones.
 
-Por último, añadir una URL configurable/personalizable a una votación.
+>Por último, añadir una URL configurable/personalizable a una votación.
 
 Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones.
 
