@@ -60,6 +60,24 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
+El algoritmo de mayoría relativa consiste en un tipo de votación que escoge al ganador con la mayoría de votos, existiendo dos tipos: bipolar y múltiple. En el caso de bipolar únicamente nos encontramos con dos opciones, pudiendo votar a favor, en contra o abstenerse, saliendo ganador la opción con más de la mitad de los votos. Para el caso de múltiple, contamos con numerosas opciones y sus votos correspondientes, si una de estas opciones cuentan con más de la mitad de los votos, sale ganadora, pero si ninguna lo logra entraremos en un bucle que consiste en la eliminación de la opción menos votada, descontar sus votos del total y comprobamos nuevamente, esto continuará hasta que una de las opciones cuente con más de la mayoría de los votos.
+
+Hablando sobre la implementación del algoritmo de mayoría relativa, lo podemos encontrar en la función de relativa(), siguiendo la explicación previa respecto al funcionamiento del algoritmo, este recibe las opciones de la votación con sus nombres, identificadores y votos correspondientes, se le añade un nuevo parámetro 'postproc' a cero y aprovechamos ese instante para recabar el número total de votos. Una vez tenemos la lista, mientras que queden dos o más opciones, iremos comprobando que porcentaje de los votos tiene cada opción, si supera más de la mitad de los votos, se cambia su valor de 'postpoc' a uno, indicando la opción ganadora, pero si ninguna supera ese margen, obtenemos la opción menos votada, la eliminamos de la lista y descontamos sus votos del total. Al final, la función nos devolverá dos opciones, la ganadora y la que sería la segunda opción más votada.
+
+Cambios que se han desarrollado para el proyecto:
+
+1. Aplicar paridad a los resultados.
+
+2. Aplicar la ley d’Hondt.
+
+3. Aplicar el algoritmo de mayoría relativa.
+
+4. Aplicar el recuento borda.
+
+5. Aplicar la ley d’Hondt.
+
+6. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad) y según la ley de la mayoría simple (con o sin paridad).
+
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
