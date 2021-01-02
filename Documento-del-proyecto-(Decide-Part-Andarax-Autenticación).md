@@ -78,7 +78,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Gómez Rodríguez, Julián](https://github.com/JulianGR) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
 [Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
 [Suárez Bono, Antonio](https://github.com/antsuabon) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
-[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 62 | 63 | 371 | 18 | 6 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
+[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 62 | 63 | 371 | 20 | 6 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 [Soult Toscano, Julia](https://github.com/julsoutos) | 62 | 63 | 371 | 18 | 6 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII 
 
