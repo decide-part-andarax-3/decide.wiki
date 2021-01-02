@@ -72,11 +72,11 @@ Cambios que se han desarrollado para el proyecto:
 
 3. Aplicar el algoritmo de mayoría relativa.
 
-4. Aplicar el recuento borda.
+4. Aplicar el algoritmo de recuento borda.
 
-5. Aplicar la ley d’Hondt.
+5. Aplicar el algoritmo de mayoría absoluta.
 
-6. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad) y según la ley de la mayoría simple (con o sin paridad).
+6. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta y de recuento borda.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
@@ -84,19 +84,30 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 
-### Gestión de incidencias (1.500 palabras aproximadamente)
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+## Gestión de incidencias (1.500 palabras aproximadamente)
+En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, el problema que surja debe estar originado en nuestro módulo, mientras que en el segundo caso, el problema debe de tener origen en algún módulo externo al nuestro, causando problemas en el nuestro.
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+### Gestión de incidencias internas
+A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo:
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+1. Para poder crear la incidencia de este tipo, el problema debe de estar originado en nuestro módulo, sin afectar al resto del proyecto.
+2. A continuación nos dirigiremos al apartado 'Issues' del repositorio en GitHub, generando aquí la issue sobre nuestro problema, avisando por los canales de comunicación al equipo.
+3. El contenido de la issue debe de seguir esta estructura: resumen del problema, cómo replicar dicho problema y finalmente indicar la posible fuente del problema. Además se les debe asignar esta issue a quienes estuvieron desarrollando la característica problemática, junto a la label 'bug'.
+4. Cuando las personas logren resolver el problema, deben dirigirse a la issue en cuestión e indicar los cambios realizados para resolver el problema, quienes han estado involucrados en la solución y los commits que reflejan estos cambios. Además, se avisará al resto del equipo a través de los canales de comunicación definidos.
+5. Finalmente se cierra la issue una vez resuelto el problema. 
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+Dicho proceso lo podemos ver reflejado en la siguiente [incidencia ](https://github.com/decide-part-andarax/decide/issues/32). En esta issue podemos observar que se ha encontrado un fallo del algoritmo de mayoría relativa durante la ejecución de los tests, indicando como replicar el problema y la posible fuente del problema. Se añade la label 'bug' y se les asigna a las personas involucradas en el desarrollo del algoritmo, posteriormente se añade el comentario indicando como se ha solucionado el problema y los commits donde se refleja la solución.
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+### Gestión de incidencias externas
+A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo, pero que dicho problema está relacionado con módulos externos al nuestro:
+
+1. Para poder crear la incidencia de este tipo, el problema debe de estar relacionado con nuestro módulo pero estando originado en un módulo externo.
+2. A continuación nos dirigiremos al apartado 'Issues' del repositorio en GitHub, generando aquí la issue sobre nuestro problema, avisando por los canales de comunicación al conjunto de equipos.
+3. El contenido de la issue debe de seguir esta estructura: resumen del problema, cómo replicar dicho problema y finalmente indicar la posible fuente del problema. Además se les debe asignar esta issue a quienes estuvieron desarrollando la característica problemática, junto a la label 'bug'. En caso de desconocer el origen directo del problema, se le asignará a los coordinadores del módulo problemático para que gestionen el problema.
+4. Cuando las personas logren resolver el problema, deben dirigirse a la issue en cuestión e indicar los cambios realizados para resolver el problema, quienes han estado involucrados en la solución y los commits que reflejan estos cambios. Además, se avisará al resto del equipo a través de los canales de comunicación definidos.
+5. Finalmente se cierra la issue una vez resuelto el problema. 
+
+En nuestro caso no ha surgido ningún problema de este tipo con lo que lamentablemente no podemos ofrecer un caso de la aplicación de este proceso. 
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
