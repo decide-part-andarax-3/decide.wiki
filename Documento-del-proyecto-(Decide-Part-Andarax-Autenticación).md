@@ -101,7 +101,19 @@ En una de las reuniones iniciales se estableció la forma de trabajar juntos: se
 
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+En este apartado se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas.
+
+* **Autenticación por correo electrónico**: Este componente se ha diseñado para que un usuario que tenga configurado previamente su dirección de correo electrónico. En funcionamiento general del componente se puede resumir en 2 partes. En la primera parte, un formulario en cabina de votación que permita enviar el correo electrónico al usuario (para ello el servidor almacena una clave secreta otp que es válida durante una hora y envía el correo electrónico al usuario con el enlace). La segunda parte consiste en un enlace que redirige al usuario a la vista de votación concediéndole la sesión de usuario. Para el envío de correos electrónicos, se ha utilizado las funciones de correo del framework de django. Además, ha sido necesario configurar una cuenta de Google de prueba (permitiendo conexiones no seguras) como servidor SMTP. Para la generación de claves otp se ha utilizado la librería de pyotp.
+Para el deseño de este componente ha sido necesario realizar también cambios en la cabina de votación, puesto que entre los grupos con los que se colabora no hay ningún grupo que se haga cargo de la cabina de votación. Por tanto, el grupo ha asumido que para hacer completamente funcional el componente era necesario modificar la plantilla de autenticación en lo que respecta al inicio de sesión.
+
+
+A continuación, se enumeran explícitamente cuáles han sido los cambios que se han desarrollado para el proyecto:
+1. Formulario de registro de usuarios.
+2. Autenticación por GitHub.
+3. Autenticación por correo electrónico.
+4. 
+5. Autenticación por Google.
+6. Autenticación por Facebook.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
