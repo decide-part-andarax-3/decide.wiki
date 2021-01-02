@@ -122,7 +122,29 @@ A continuación, se enumeran explícitamente cuáles han sido los cambios que se
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+A continuación, se explica cuál es el entorno de desarrollo que se ha usado, indicando las versiones y que pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados. 
+
+#### Instalación del entorno de Decide
+En primer lúgar, es necesario trae a nuestro equipo la aplicación Decide utilizando la intrucción git clone sobre el repositorio.
+Una vez tengamos la aplicación descargada, se creará un entorno virtual de Python, para que las dependencias utilizadas en el proyecto no entren en conflicto con las dependencias del entorno predeterminado de Python.
+
+- Creación de un entorno virtual de Python: `python3 -m venv <myenvname>`
+- Activación del entorno virtual: `source <myenvname>/bin/activate`
+- Desactivación del entorno virtual: `deactivate`
+
+#### Instalación de Visual Studio Code:
+Para la implementación y edición de codigo se ha instalado el entorno de Visual Studio Code con las siguientes extensiones:
+- Python: Extensión que compatibiliza el entorno de Visual Studio Code con el lenguaje Python, para su código mas ligible.
+- Visual Studio IntelliCode: Extensión que provee de una herramienta de autocompletado para facilitar la edición de código.
+- Pylance: Esta extensión junto con IntelliCode buscan enriquicer Visual Studio Code para aumentar la velocidad de desarrollo.
+- Code Runner: Esta extensión permite la ejecución del código en mutiples leguajes de programación entre los cuales se encuentra Python. Además, provee de una herramienta de depuración de código para facilitar la resolución de errores.
+
+
+#### Instalación del entorno de pruebas
+
+#### Instalación del entorno con contenerores
+
+#### Instalación del entorno con máquinas virtuales
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
