@@ -32,7 +32,12 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 
 >Por último, añadir una URL configurable/personalizable a una votación.
 
-Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos adicionales a las votaciones y su configuración.
+Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos nuevos a las votaciones y su configuración para que las votaciones sean más personalizables y den una mayor información a los usuarios y al administrador.
+
+Para disponer de un código  conciso y con una probabilidad de errores baja, se ha utilizado la metodología _Pair Programming_, de forma que, en grupos formados por dos personas del equipo, hemos desarrollado el código. De esta forma, el coódigo escrito queda supervisado y estructurado por una segunda opinión. Las parejas formadas por el módulo de votaciones son las que siguen:
+* Daniel Arellano Martínez y José Manuel Sánchez Ruiz
+* Eduardo Miguel Botía Domingo y Juan Noguerol Tirado
+* Alejandro Sánchez Saavedra y Javier Vázquez Zambrano
 
 ## Indicadores del proyecto
 
@@ -78,10 +83,11 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 
 ## Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+En el módulo de votaciones nos hemos integrado con los siguientes módulos:
+* [Decide-Part-Andarax-Autenticación](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Autenticación))
+* [Decide-Part-Andarax-Postprocesado](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Post-Procesado))
+
+Esta integración resulta en la compartición de un repositorio común, usando técnicas de gestión del código fuente que se explicarán más adelante. Esta integración fue previamente acordada para trabajar en conjunto y tener relación con los módulos mas relacionados con el nuestro de votación. Debido a las nulas posibilidades de reuniones presenciales, se han llevado a cabo conferencias entre varios miembros de cada módulo para llegar a los acuerdos necesarios para la integración, como las tecnologías a usar para la comunicación y la forma de gestionar el repositorio común.
 ___
 # Descripción del sistema
 
