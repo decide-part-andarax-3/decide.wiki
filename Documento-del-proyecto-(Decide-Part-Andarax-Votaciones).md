@@ -104,8 +104,34 @@ ___
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 ___
 # Entorno de desarrollo
+Para desarrollar los incrementos funcionales, así como las pruebas y prácticas, hemos usado distintos entornos de desarrollo para los cuales es necesario una configuración previa a su puesta en marcha.
 
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+El equipo de desarrollo ha usado las siguientes plataformas y tecnologías:
+* SO: [Ubuntu 20.04](https://www.ubuntu.com/download/desktop)
+* Lenguaje de Programación: [Python 3.8](https://www.python.org/downloads/)
+* IDE: [Visual Studio Code](https://code.visualstudio.com/)
+* Framework: [Django 2.0](https://docs.djangoproject.com/en/2.0/)
+
+En los siguientes apartados, se explicarán los pasos a realizar para configurar cada entorno de forma correcta.
+
+### Entorno de Decide
+Para comenzar a usar el entorno, es necesario la creación de un entorno virtual en python para aislar las dependencias dentro de nuestro proyecto y así evitar errores.
+
+* Crear un espacio virtual: `python3 -m venv <myenvname>`
+* Cambiar a un espacio virtual: `source <myenvname>/bin/activate`
+* Desactivar un entorno virtual: `deactivate`
+
+Para la descarga del proyecto desde el repositorio de GitHub, debemos ejecutar el comando `git clone https://github.com/decide-part-andarax/decide.git`. Se recomienda crear el entorno virtual en la misma ruta donde se clone el repositorio.
+
+Abriendo una terminal, y cambiando al entorno virtual, vamos a proceder a instalar los requisitos con `pip install -r requirements.txt`.
+Lo siguiente será configurar el usuario y base de datos que se usará en Decide. 
+```bash
+sudo su - postgres #Acceder al bash de postgres
+psql -c "CREATE USER decide WITH PASSWORD 'decide'" #Creación del usuario
+psql -c "ALTER USER decide CREATEDB" #Otorgamos permisos al usuario
+psql -c "DROP DATABASE IF EXISTS decidedb" #Eliminamos la base de datos si existiese
+psql -c "CREATE DATABASE decidedb OWNER decide" #Creamos la base de datos y la asignamos al usuario
+```
 ___
 ## Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
