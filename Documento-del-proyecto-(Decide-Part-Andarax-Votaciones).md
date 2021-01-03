@@ -23,8 +23,8 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 
 > El primero de ellos es la opción de crear votaciones de Sí/No.
 
-> El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta. El incremento elaborado por Eduardo Miguel Botía Domingo consistió en implementar la funcionalidad para crear votaciones con ordenación de las posibles opciones.
-> Esta funcionalidad, consiste en crear votaciones en las que las respuestas tengan un campo adicional de tipo numérico que puede ser introducido para establecer un orden de preferencia entre las distintas opciones que se le da a la pregunta.
+> El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta. El incremento consistió en implementar la funcionalidad para crear votaciones con ordenación de las posibles opciones.
+> Esta funcionalidad consiste en crear votaciones en las que las respuestas tengan un campo adicional de tipo numérico que puede ser introducido para establecer un orden de preferencia entre las distintas opciones que se le da a la pregunta.
 >
 > Cabe mencionar que este incremento se encuentra implementado en el módulo de votaciones, por lo que solamente es gestionado y administrado desde el panel de administración de Django. Para que este incremento se vea reflejado en todas las áreas de la aplicación el resto de módulos tendrían que trabajar para implementarla.
 >
@@ -34,7 +34,7 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 >
 >En adición, este incremento ha supuesto modificar las pruebas relativas al módulo de votaciones.
 
->Por último, se ha almacenado y comprimido el resultado de los votos en un archivo .tar; en dicho comprimido encontramos un carpeta llamada "voting" que contiene los resultados de cada votación por separado en un fichero .txt. Se podrá comprobar que se ha seguido una estructura clara y concisa para la visualización de los votos. Este comprimido se creará en el directorio "/voting".
+>Por último, se ha almacenado y comprimido el resultado de los votos en un archivo .tar; en dicho comprimido encontramos una carpeta llamada "voting" que contiene los resultados de cada votación por separado en un fichero .txt. Se podrá comprobar que se ha seguido una estructura clara y concisa para la visualización de los votos. Este comprimido se creará en el directorio "/voting".
 
 Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos nuevos a las votaciones y su configuración para que las votaciones sean más personalizables y den una mayor información a los usuarios y al administrador.
 
