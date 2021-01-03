@@ -45,7 +45,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 10 | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve
 [Botía Domingo, Eduardo Miguel] | HH | [XX][commits edubotdom]| YY | ZZ | [II][issues edubotdom] | Posibilidad para crear votaciones ordenadas
-[Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [3][issues juanogtir] | Descripción breve
+[Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Descripción breve
 [Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
 [Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] | Descripción breve
 [Vázquez Zambrano, Javier] | HH | [XX][commits javvazzam]| YY | ZZ | [II][issues javvazzam] | Descripción breve
