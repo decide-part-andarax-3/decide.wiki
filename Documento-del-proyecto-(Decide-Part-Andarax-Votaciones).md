@@ -17,14 +17,14 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 
 # Resumen ejecutivo 
 
-Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adqueridos en prácticas mediante incrementos en el código.
+Este proyecto ha sido llevado a cabo con el fin de poner en práctica los conceptos teóricos vistos en la asignatura relativos a la gestión de un proyecto. Además, se han aplicado los conocimientos adquiridos en prácticas mediante incrementos en el código.
 
-El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían acabo en los siguientes _milestones_. Las modificaciones se han hecho sobre el proyecto existente de [Wadobo](https://github.com/wadobo/decide), una plataforma de voto electrónico educativa.
+El equipo de trabajo del módulo de votaciones decidió antes de la puesta en marcha del proyecto los incrementos de la aplicación que se llevarían a cabo en los siguientes _milestones_. Las modificaciones se han hecho sobre el proyecto existente de [Wadobo](https://github.com/wadobo/decide), una plataforma de voto electrónico educativa.
 
 > El primero de ellos es la opción de crear votaciones de Sí/No.
 
 > El segundo es añadir preferencia a una votación, es decir, definir una ordenación para las opciones de la pregunta. El incremento elaborado por Eduardo Miguel Botía Domingo consistió en implementar la funcionalidad para crear votaciones con ordenación de las posibles opciones.
-> Esta funcionalidad, consiste en crear votaciones en las que las respuestas tengan un campo adicional de tipo numérico que puede ser introducido para establecer un orden de preferencia entre las distintas opciones que se les da a la pregunta.
+> Esta funcionalidad, consiste en crear votaciones en las que las respuestas tengan un campo adicional de tipo numérico que puede ser introducido para establecer un orden de preferencia entre las distintas opciones que se le da a la pregunta.
 >
 > Cabe mencionar que este incremento se encuentra implementado en el módulo de votaciones, por lo que solamente es gestionado y administrado desde el panel de administración de Django. Para que este incremento se vea reflejado en todas las áreas de la aplicación el resto de módulos tendrían que trabajar para implementarla.
 >
@@ -34,7 +34,9 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 
 Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos nuevos a las votaciones y su configuración para que las votaciones sean más personalizables y den una mayor información a los usuarios y al administrador.
 
-Para disponer de un código  conciso y con una probabilidad de errores baja, se ha utilizado la metodología _Pair Programming_, de forma que, en grupos formados por dos personas del equipo, hemos desarrollado el código. De esta forma, el coódigo escrito queda supervisado y estructurado por una segunda opinión. Las parejas formadas por el módulo de votaciones son las que siguen:
+El desarrollo viene acompañado de pruebas para verificar el correcto funcionamiento de la nueva funcionalidad. Así mismo, el proyecto está integrado con [Travis CI](https://travis-ci.com/github/decide-part-andarax/decide) y [Codacy](https://app.codacy.com/gh/decide-part-andarax/decide/dashboard) para automatizar la ejecución de pruebas de la aplicación y mejorar la calidad del código respectivamente.
+
+Para disponer de un código  conciso y con una probabilidad de errores baja, se ha utilizado la metodología _Pair Programming_, de forma que, en grupos formados por dos personas del equipo, hemos desarrollado el código. De esta forma, el código escrito queda supervisado y estructurado por una segunda opinión. Las parejas formadas por el módulo de votaciones son las que siguen:
 * Daniel Arellano Martínez y José Manuel Sánchez Ruiz
 * Eduardo Miguel Botía Domingo y Juan Noguerol Tirado
 * Alejandro Sánchez Saavedra y Javier Vázquez Zambrano
@@ -79,7 +81,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
-### Issues
+### Evidencias de LoC
 
 
 ## Integración con otros equipos
@@ -87,7 +89,7 @@ En el módulo de votaciones nos hemos integrado con los siguientes módulos:
 * [Decide-Part-Andarax-Autenticación](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Autenticación))
 * [Decide-Part-Andarax-Postprocesado](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Post-Procesado))
 
-Esta integración resulta en la compartición de un repositorio común, usando técnicas de gestión del código fuente que se explicarán más adelante. Esta integración fue previamente acordada para trabajar en conjunto y tener relación con los módulos mas relacionados con el nuestro de votación. Debido a las nulas posibilidades de reuniones presenciales, se han llevado a cabo conferencias entre varios miembros de cada módulo para llegar a los acuerdos necesarios para la integración, como las tecnologías a usar para la comunicación y la forma de gestionar el repositorio común.
+Esta integración resulta en la compartición de un repositorio común, usando técnicas de gestión del código fuente que se explicarán más adelante. Esta integración fue previamente acordada para trabajar en conjunto y tener relación con los módulos más relacionados con el nuestro de votación. Debido a las nulas posibilidades de reuniones presenciales, se han llevado a cabo conferencias entre varios miembros de cada módulo para llegar a los acuerdos necesarios para la integración, como las tecnologías a usar para la comunicación y la forma de gestionar el repositorio común.
 ___
 # Descripción del sistema
 
