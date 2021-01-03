@@ -124,6 +124,8 @@ Debe dar una visión general del proceso que ha seguido enlazándolo con las her
 ### Entorno de desarrollo (800 palabras aproximadamente)
 A continuación, se explica cuál es el entorno de desarrollo que se ha usado, indicando las versiones y que pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados. 
 
+El equipo ha acordado una configuración sobre un entorno de Ubuntu 20.04. Sobre el cuál se ha realizado el desarrollo y las pruebas.
+
 #### Instalación del entorno de Decide
 En primer lúgar, es necesario trae a nuestro equipo la aplicación Decide utilizando la intrucción git clone sobre el repositorio.
 Una vez tengamos la aplicación descargada, se creará un entorno virtual de Python, para que las dependencias utilizadas en el proyecto no entren en conflicto con las dependencias del entorno predeterminado de Python.
