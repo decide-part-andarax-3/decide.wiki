@@ -30,7 +30,11 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 >
 > Además de implementar la definición en el modelo, este incremento ha supuesto modificar las pruebas relativas al módulo de votaciones.
 
->Por último, añadir una URL configurable/personalizable a una votación.
+>El tercer incremento ha sido añadir una URL configurable/personalizable a una votación. Esto se ha realizado añadiendo un campo a la hora de crear o actualizar una votación. Para acceder a la URL personalizada se tendrá que acceder desde booth/url/link, siendo "link" el campo a rellenado. 
+>
+>En adición, este incremento ha supuesto modificar las pruebas relativas al módulo de votaciones.
+>
+>Por último, se ha almacenado y comprimido el resultado de los votos en un archivo .tar; en dicho comprimido encontramos un carpeta llamada "voting" que contiene los resultados de cada votación por separado en un fichero .txt. Se podrá comprobar que se ha seguido una estructura clara y concisa para la visualización de los votos. Este comprimido se creará en el directorio "/voting".
 
 Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos nuevos a las votaciones y su configuración para que las votaciones sean más personalizables y den una mayor información a los usuarios y al administrador.
 
@@ -49,8 +53,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Botía Domingo, Eduardo Miguel] | HH | [XX][commits edubotdom]| YY | ZZ | [II][issues edubotdom] | Posibilidad para crear votaciones ordenadas
 [Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
 [Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
-[Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] | Descripción breve
-[Vázquez Zambrano, Javier] | HH | [XX][commits javvazzam]| YY | ZZ | [II][issues javvazzam] | Descripción breve
+[Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] |  URL personalizable y supervisión de almacenamiento y compresión de votos
+[Vázquez Zambrano, Javier] | HH | [XX][commits javvazzam]| YY | ZZ | [II][issues javvazzam] | Almacenamiento y compresión de votos y supervisión de URL personalizable
 **TOTAL** | tHH  | tXX | tYY | tZZ | [tII][issues equipo] | Descripción breve
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
