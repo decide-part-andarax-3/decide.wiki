@@ -132,6 +132,53 @@ Una vez tengamos la aplicación descargada, se creará un entorno virtual de Pyt
 - Activación del entorno virtual: `source <myenvname>/bin/activate`
 - Desactivación del entorno virtual: `deactivate`
 
+Dentro del entorno virtual de Python podemos instalar las de dependencias de proyectos con la instrucción `pip install -r requirements.txt`.
+
+Las siguientes intrucciones indican como inicializar la base de datos `decidedb`, junto a un usuario `decide` con contraseña `complexpassword` y permiso para crear tablas.
+```bash
+sudo su - postgres
+# Creación del usuario
+psql -c "CREATE USER decide WITH PASSWORD 'complexpassword'"
+psql -c "ALTER USER decide CREATEDB"
+
+# Creación de la base de datos
+psql -c "DROP DATABASE IF EXISTS decidedb"
+psql -c "CREATE DATABASE decidedb OWNER decide"
+```
+
+Se utilizara aproximadamente la siguiente configuración en `local_settings.py`:
+
+```python
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decide',
+        'PASSWORD': 'complexpassword',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+```
+
+Una vez realizada esta configuración únicamente es quedará poblar la base de datos con `./manage.py migrate` desde la raíz del proyecto Django.
+
+Para obtener más información entrar en: Para obtener más información entrar en: [Práctica 1](https://1984.lsi.us.es/wiki-egc/index.php/Instalaci%C3%B3n_de_Decide)
+
 #### Instalación de Visual Studio Code:
 Para la implementación y edición de codigo se ha instalado el entorno de Visual Studio Code con las siguientes extensiones:
 - Python: Extensión que compatibiliza el entorno de Visual Studio Code con el lenguaje Python, para su código mas ligible.
@@ -141,10 +188,97 @@ Para la implementación y edición de codigo se ha instalado el entorno de Visua
 
 
 #### Instalación del entorno de pruebas
+A continuación se indica como intalar las dependencias necesarias para empezar a ejecutar las distintas tipos de pruebas existentes para el proyecto.
+
+```bash
+# Dependencia para las pruebas de cobertura
+pip install coverage
+
+# Dependencias para las pruebas de vistas
+sudo apt install chromium-browser chromium-chromedriver
+pip install selenium
+
+# Dependencias para las pruebas de carga
+pip install locust
+pip install requests
+```
+Para obtener más información entrar en: [Práctica 2](https://1984.lsi.us.es/wiki-egc/index.php/Pruebas_de_software)
 
 #### Instalación del entorno con contenerores
+A continuación, se indica paso a paso como instalar podman y docker para poder desplegar la aplicación dentro de contenedores.
+
+```bash
+echo "deb https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/ /" | sudo tee /etc/apt/sources.list.d/devel:kubic:libcontainers:stable.list
+curl -L https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/Release.key | sudo apt-key add -
+
+sudo apt-get update
+sudo apt-get -y upgrade 
+sudo apt-get -y install podman
+
+#Probamos si funciona correctamente con:
+podman run hello-world
+```
+
+```bash
+#Desinstalamos versiones antiguas:
+sudo apt-get remove docker docker-engine docker.io containerd runc
+
+#Instalamos dependencias
+sudo apt-get update
+sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+
+# Instalamos llave de cifrado
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+# Añadimos el repositorio
+sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+
+# Instalamos docker
+sudo apt-get update
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+# Instalamos docker-compose
+sudo apt-get install docker-compose
+
+# Añadimos nuestro usuario al grupo docker
+sudo usermod -aG docker $USER
+# Tenemos que salir de la sesión y volver a entrar para que los cambios tomen efecto
+
+# Probamos que fundiona con:
+docker run hello-world
+```
+
+Para lanzar la aplicación con docker simplemente hay que ejecutar la instrucción `docker-compose up` en el directorio `docker`.
+
+Para obtener más información entrar en: [Práctica 4](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores)
 
 #### Instalación del entorno con máquinas virtuales
+A continuación, se indica paso a paso como instalar vagrant para poder desplegar la aplicación dentro de máquinas virtuales.
+
+```bash
+sudo apt update
+sudo apt install virtualbox vagrant ansible
+
+#Para probar que funciona
+vagrant init ubuntu/trusty32
+vagrant up
+vagrant ssh -c 'hostnamectl'   
+
+#Comparar que devuelve el comando con respecto a ejecutar hostnamectl en local
+vagrant destroy #Para eliminar la imagen y liberar espacio
+```
+
+Para ejecutar decide en vagrant solo es necesario elecutar `vagrant up` sobre el directorio vagrant del proyecto decide.
+
+Para obtener más información entrar en: [Práctica 5](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_M%C3%A1quinas_virtuales)
 
 ### Gestión de incidencias (1.500 palabras aproximadamente)
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
