@@ -180,7 +180,86 @@ datos que utilizaremos:
 ./manage.py createsuperuser #usuario: decide, email: , password: decide2020
 ./manage.py runserver #Ejecutamos la aplicación
 ```
+### Entorno de pruebas
+Para poder ver la covertura de pruebas tendremos que instalar el paquete `coverage`. Posteriormente, `selenium` será necesario junto a los paquetes de `chromium` para las pruebas de vistas. Para las pruebas de estrés necesitaremos `locust`
+```bash
+# Dependencia para las pruebas de cobertura
+pip install coverage
 
+# Dependencias para las pruebas de vistas
+sudo apt install chromium-browser chromium-chromedriver
+pip install selenium
+
+# Dependencias para las pruebas de carga
+pip install locust
+```
+
+### Entorno de Contenedores
+Para usar Podman o Docker, necesitamos instalarlos previamente:
+* Podman: 
+```bash
+echo "deb https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/ /" | sudo tee /etc/apt/sources.list.d/devel:kubic:libcontainers:stable.list
+curl -L https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/Release.key | sudo apt-key add -
+
+sudo apt-get update
+sudo apt-get -y upgrade 
+sudo apt-get -y install podman
+
+#Probamos si funciona correctamente con:
+podman run hello-world
+```
+* Docker:
+```bash
+#Desinstalamos versiones antiguas:
+sudo apt-get remove docker docker-engine docker.io containerd runc
+
+#Instalamos dependencias
+sudo apt-get update
+sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+
+# Instalamos llave de cifrado
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+
+# Añadimos el repositorio
+sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+
+# Instalamos docker
+sudo apt-get update
+sudo apt-get install docker-ce docker-ce-cli containerd.io
+
+# Instalamos docker-compose
+sudo apt-get install docker-compose
+
+# Añadimos nuestro usuario al grupo docker
+sudo usermod -aG docker $USER
+# Tenemos que salir de la sesión y volver a entrar para que los cambios tomen efecto
+
+# Probamos que fundiona con:
+docker run hello-world
+```
+Para desplegar decide, ejecutaremos el comando `docker compose-up` en el directorio [docker](https://github.com/decide-part-andarax/decide/tree/master/docker), donde se encuentra el Dockerfile necesario para construir el contenedor.
+
+### Entorno de máquinas virtuales
+Para ejecutar la aplicación en una máquina virtual, en la carpeta [vagrant](https://github.com/decide-part-andarax/decide/tree/master/vagrant) tenemos el archivo VagrantFile que creará dicha máquina.
+Primero instalamos vagrant:
+```bash
+sudo apt update
+sudo apt install virtualbox vagrant ansible
+
+#Para probar que funciona
+vagrant init ubuntu/trusty32
+vagrant up
+vagrant ssh -c 'hostnamectl'  
+```
+Ejercutando `vagrant up` en el directorio donde se encuentra el archivo VagrantFile será suficiente para desplegar la aplicación.
 ___
 # Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
