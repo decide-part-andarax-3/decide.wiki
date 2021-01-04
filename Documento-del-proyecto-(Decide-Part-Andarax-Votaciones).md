@@ -123,7 +123,7 @@ Para comenzar a usar el entorno, es necesario la creación de un entorno virtual
 
 Para la descarga del proyecto desde el repositorio de GitHub, debemos ejecutar el comando `git clone https://github.com/decide-part-andarax/decide.git`. Se recomienda crear el entorno virtual en la misma ruta donde se clone el repositorio.
 
-Abriendo una terminal, y cambiando al entorno virtual, vamos a proceder a instalar los requisitos con `pip install -r requirements.txt`.
+Abriendo una terminal, y cambiando al entorno virtual, vamos a proceder a instalar los requisitos con `pip install -r requirements.txt` dentro de la carpeta del proyecto Decide.
 Lo siguiente será configurar el usuario y base de datos que se usará en Decide. 
 ```bash
 sudo su - postgres #Acceder al bash de postgres
