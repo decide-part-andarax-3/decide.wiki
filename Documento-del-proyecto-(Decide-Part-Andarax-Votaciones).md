@@ -112,6 +112,7 @@ El equipo de desarrollo ha usado las siguientes plataformas y tecnologías:
 * IDE: [Visual Studio Code](https://code.visualstudio.com/)
 * Framework: [Django 2.0](https://docs.djangoproject.com/en/2.0/)
 
+Para Visual Studio Code se necesitarán extensiones para depurar, interpretar y autocompletar código de python, de forma que sirva como ayuda para los desarrollos posteriores.
 En los siguientes apartados, se explicarán los pasos a realizar para configurar cada entorno de forma correcta.
 
 ### Entorno de Decide
@@ -181,7 +182,7 @@ datos que utilizaremos:
 ```
 
 ___
-## Gestión de incidencias
+# Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
