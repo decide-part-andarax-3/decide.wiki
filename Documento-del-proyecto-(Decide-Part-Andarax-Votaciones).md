@@ -49,7 +49,7 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
-[Arellano Martínez, Daniel] | 10 | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve
+[Arellano Martínez, Daniel] | 30 | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve
 [Botía Domingo, Eduardo Miguel] | 12,5 | [14][commits edubotdom]| 347 | 4 | [5](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas
 [Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
 [Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
