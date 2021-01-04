@@ -120,6 +120,11 @@ Para comenzar a usar el entorno, es necesario la creación de un entorno virtual
 * Crear un espacio virtual: `python3 -m venv <myenvname>`
 * Cambiar a un espacio virtual: `source <myenvname>/bin/activate`
 * Desactivar un entorno virtual: `deactivate`
+Es necesario instalar postgres y git, junto con su configuración:
+`sudo apt install postgresql postgresql-contrib`
+`apt-get install git`
+`git config --global user.name "user_name"`
+`git config --global user.email email@domain.com`
 
 Para la descarga del proyecto desde el repositorio de GitHub, debemos ejecutar el comando `git clone https://github.com/decide-part-andarax/decide.git`. Se recomienda crear el entorno virtual en la misma ruta donde se clone el repositorio.
 
@@ -132,6 +137,49 @@ psql -c "ALTER USER decide CREATEDB" #Otorgamos permisos al usuario
 psql -c "DROP DATABASE IF EXISTS decidedb" #Eliminamos la base de datos si existiese
 psql -c "CREATE DATABASE decidedb OWNER decide" #Creamos la base de datos y la asignamos al usuario
 ```
+En la carpeta decide, tendremos que crear una copia del archivo local_settings.example.py existente llamado local_settings.py con la siguiente información:
+```python
+ALLOWED_HOSTS = ["*"]
+
+# Modules in use, commented modules that you won't use
+MODULES = [ 'authentication', 'base', 'booth', 'census', 'mixnet', 'postproc', 'store', 'visualizer','voting’,]
+
+BASEURL = 'http://localhost:8000'
+
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decide',
+        'PASSWORD': 'decide',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+
+# number of bits for the key, all auths should use the same number of bits
+KEYBITS = 256
+```
+Entramos en la carpeta del proyecto (cd decide) y realizamos la primera migración para preparar la base de
+datos que utilizaremos:
+```bash
+./manage.py migrate
+./manage.py createsuperuser #usuario: decide, email: , password: decide2020
+./manage.py runserver #Ejecutamos la aplicación
+```
+
 ___
 ## Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
