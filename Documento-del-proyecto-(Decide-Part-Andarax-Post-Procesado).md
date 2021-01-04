@@ -78,8 +78,17 @@ Cambios que se han desarrollado para el proyecto:
 
 6. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta y de recuento borda.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+### Visión global del proceso de desarrollo
+Para comprender como ha sido el proceso de desarrollo seguido durante le ejecución del proyecto, se expondrá como ejemplo la implementación del incremento de la ley de d’Hont. Esta nueva funcionalidad consiste en permitir la realización, según el proceso descrito por la ley de d’Hont, de votaciones. Este método está diseñado para ser eficaz a la hora de garantizar la proporcionalidad entre los votos y el número de asientos, o escaños recibidos, en unas elecciones. Para conocer más de la ley de d’Hont pinche aquí: [d'Hont](https://es.wikipedia.org/wiki/Sistema_D%27Hondt).
+
+Como cualquier nueva funcionalidad que se decide añadir al proyecto, se definen las tareas a realizar, las cuales serán: el desarrollo de la nueva funcionalidad en sí misma, y la realización de las múltiples pruebas, que se encargarán de detectar el correcto funcionamiento de la nueva funcionalidad.
+
+Para poder organizar estas tareas, se ha utilizado la herramienta de “issues” proporcionada por GitHub, y a su vez, estas han sido organizadas en el tablero de la sección “projects” asignada a cada equipo. A cada “issue” se le ha asignado una etiqueta que muestra cual es su objetivo: “bug”, “enhancement” o “test”. Una vez creada la “issue”, se le asigna a los miembros del equipo encargados de la misma. Para conocer más sobre la gestión de las “issues” seguida por los miembros del proyecto, pulse aquí: [Gestión de incidencias](https://github.com/decide-part-andarax/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Post-Procesado)#gesti%C3%B3n-de-incidencias-1500-palabras-aproximadamente)
+
+En este caso, para el desarrollo del incremento de la ley de d’Hont, se crearon las "issues": [Aplicar la ley de d’Hont](https://github.com/decide-part-andarax/decide/issues/2) y [Test ley d’Hont](https://github.com/decide-part-andarax/decide/issues/5), las cuales fueron asignadas a los miembros del equipo: Francisco Javier [Francisco Javier](https://github.com/fragonlug) y [Javier](https://github.com/javsolgar).
+
+Una vez asignadas las tareas, se pasó al proceso de programación. Para ello se creó una nueva rama, desde la rama “develop”, en la que poder desarrollar la nueva funcionalidad y se movió la “issue” de “Aplicar la ley de d’Hont” a la columna de “in progress”. Tras esto, se clonó la nueva rama y se comenzó el proceso de programación, el cual se realizó sobre el IDE elegido de cada uno de los miembros asignados.
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
