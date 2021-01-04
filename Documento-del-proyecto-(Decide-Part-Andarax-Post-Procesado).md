@@ -89,6 +89,18 @@ En este caso, para el desarrollo del incremento de la ley de d’Hont, se crearo
 
 Una vez asignadas las tareas, se pasó al proceso de programación. Para ello se creó una nueva rama, desde la rama “develop”, en la que poder desarrollar la nueva funcionalidad y se movió la “issue” de “Aplicar la ley de d’Hont” a la columna de “in progress”. Tras esto, se clonó la nueva rama y se comenzó el proceso de programación, el cual se realizó sobre el IDE elegido de cada uno de los miembros asignados.
 
+En cuanto al desarrollo de la ley de d’Hont, tanto Francisco Javier, como Javier, comenzaron estudiando el funcionamiento de la Ley de d’Hont. Tras comprender su funcionamiento y escribieron entre los dos el algoritmo en pseudocódigo, para asegurarse que comprendían correctamente cual es el funcionamiento de esta Ley. Tras esto, los dos programaron de forma paralela, pero ayudándose mutuamente, de forma que ambos iban solucionando los posibles inconvenientes encontrados durante la programación. Una vez que uno de los dos consiguió una versión completa del código, y libre de bugs, se hizo “commit” y “push” sobre el repositorio, y se comprobó que se pasaban todas las pruebas de Travis hechas hasta el momento. En cuando se consiguió un “commit” funcional, y que pasaba todas las pruebas de Travis, se marcó como finalizada la “issue” con título: “Aplicar la ley de d’Hont”. 
+
+A continuación, se inició el desarrollado de la prueba de la funcionalidad, por lo que se desplazó la “issue” de “test de la ley de d’Hont” a la columna de “in progress”. Seguidamente, los dos participantes de la “issue”, que continúan siendo Francisco Javier, y Javier, debatieron sobre cuales serían las pruebas necesarias, para poder comprobar el correcto funcionamiento del algoritmo desarrollado previamente.
+
+Una vez se decidieron las pruebas a realizar, se siguió un procedimiento parecido anterior, en el cual, tras repartirse las pruebas, cada miembro empezó a desarrollarlas, y tras comprobar el correcto funcionamiento de estas, se hizo “commit” y “push” sobre el repositorio. Cuando se terminó esto, y se comprobó que la rama sobre la que se estaba desarrollando pasaba las todas las pruebas de Travis, se marcó como finalizada la “issue” en cuestión.
+
+Para finalizar, una vez que se tuvo la certeza de que la funcionalidad estaba correctamente desarrollada e integrada con el resto del proyecto, y tomando como referencia las pruebas de Travis, se realizó una “pull request” sobre la rama “develop”. Cuando se comprobó que la “pull request” también cumplía correctamente las pruebas de Travis, y que no se encontraba ningún problema serio respecto al análisis de Codacy, se completó la petición de “pull request”. Al terminar todo este procedimiento, se puede decir que el desarrollo de la funcionalidad en cuestión ha sido finalizado.
+
+En concreto, todo el proceso descrito en esta sección, fue elaborado sobre la rama [/decide/postproc-dhont](https://github.com/decide-part-andarax/decide/tree/postproc-dhont).
+
+En el caso de las "issues" desarrolladas de manera individual, se sigue un proceso similar, solo que se eliminan las interacciones con posibles compañeros de desarrollo, pues el responsable de la misma es una única persona.
+
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
