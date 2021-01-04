@@ -106,8 +106,44 @@ En concreto, todo el proceso descrito en esta sección, fue elaborado sobre la r
 En el caso de las "issues" desarrolladas de manera individual, se sigue un proceso similar, solo que se eliminan las interacciones con posibles compañeros de desarrollo, pues el responsable de la misma es una única persona.
 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+### Entorno de desarrollo
+
+A continuación, se pasará ha comentar el entorno empleado para el desarrollo, tanto las versiones como los pasos seguidos para definirlos.
+
+Cuatro de los miembros hemos utilizado una máquina virtual con el sistema Ubuntu 20.4 Server desplegada en VirtualBox y un cliente SSH llamado PuTTY, con una carpeta compartida entre el sistema anfitrión y la maquina virtual. En cuanto al otro miembro, éste cuenta con una partición con el sistema Ubuntu 20.04.
+
+Primero se explicará lo necesario para preparar el entorno de desarrollo en una máquina virtual.
+
+**Preparación del entorno**
+
+En primer lugar se necesita instalar una versión actualizada del programa VirtualBox, aquí se proporciona un enlace donde obtenerlo: https://www.virtualbox.org/wiki/Downloads 
+
+También se necesitará disponer de una imagen del sistema operativo antes mencionado, Ubuntu 20.04 Server, a continuación un el enlace donde se puede obtener: https://ubuntu.com/download/server
+
+Una vez instalada y desplegada la máquina se pasará a instalar un cliente SSH, en este caso se utilizará PuTTY el cual se podrá obtener aquí: https://www.putty.org/. Ya instalado el programa antes de arrancarlo debemos configurar una apertura entre la máquina virtual y la anfitriona, para ello abriremos la configuración de puertos de la máquina virtual y colocaremos lo siguiente:
+
+_Para el SSH se indica el puerto 22 en la máquina y el 2223 en el anfitrión._
+_Para el despliegue de la aplicación decide se empleará el puerto 8000 en ambos sistemas._
+
+A parte de estas configuraciones en la máquina virtual se deberá configurar en PuTTY lo siguiente:
+
+_Host: localhost_
+_Port: 2223_
+
+Ya conectado se nos pedirá el usuario y contraseña de nuestro sistema, una vez aceptada está listo para utilizarse. 
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
 En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, el problema que surja debe estar originado en nuestro módulo, mientras que en el segundo caso, el problema debe de tener origen en algún módulo externo al nuestro, causando problemas en el nuestro.
