@@ -50,7 +50,7 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 10 | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve
-[Botía Domingo, Eduardo Miguel] | 12,5 | [14][commits edubotdom]| 347 | 4 | [4](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas
+[Botía Domingo, Eduardo Miguel] | 12,5 | [14][commits edubotdom]| 347 | 4 | [5](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas
 [Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
 [Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
 [Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] |  URL personalizable y supervisión de almacenamiento y compresión de votos
@@ -285,10 +285,13 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de la con
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
 * Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+
+
 ___
 # Gestión de liberaciones, despliegue y entregas
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
+* Proceso definido para las liberaciones
+* Licencia de software
 * Proceso definido para el despliegue
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
