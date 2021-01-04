@@ -50,7 +50,7 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 10 | [XX][commits danaremar] | YY | ZZ | [II][issues danaremar] | Descripción breve
-[Botía Domingo, Eduardo Miguel] | 12,5 | [14][commits edubotdom]| 347 | 4 | [4][assignee edubotdom] | Posibilidad para crear votaciones ordenadas
+[Botía Domingo, Eduardo Miguel] | 12,5 | [14][commits edubotdom]| 347 | 4 | [4][issues assignee edubotdom] | Posibilidad para crear votaciones ordenadas
 [Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
 [Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
 [Sánchez Saavedra, Alejandro] | HH | [XX][commits alesansaa]| YY | ZZ | [II][issues alesansaa] |  URL personalizable y supervisión de almacenamiento y compresión de votos
