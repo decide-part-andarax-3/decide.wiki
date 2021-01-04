@@ -262,18 +262,46 @@ vagrant ssh -c 'hostnamectl'
 Ejercutando `vagrant up` en el directorio donde se encuentra el archivo VagrantFile será suficiente para desplegar la aplicación.
 ___
 # Gestión de incidencias
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+En este apartado se describirá el proceso de gestión de incidencias. Desarrollaremos, por un lado, cómo se han gestionado las incidencias internas, propias del equipo, y por otro, cómo se han gestionado y el protocolo seguido para la gestión de incidencias externas, tanto las recibidas como las reportadas a otros subsistemas.
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+* Gestión de incidencias internas:
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+Para que se trate de una incidencia interna, el fallo, error, o bug encontrado debe afectar solo y exclusivamente al módulo de votaciones dentro del proyecto de decide. El proceso seguido para cualquier incidencia interna se describe a continuación:
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+1.	La persona que está trabajando en el proyecto reportará una incidencia cuando se encuentre con alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error relacionado con el estado interno del sistema. Una vez localizado y detectado el problema y estando seguro de qué es lo que está ocurriendo, se creará una issue en GitHub dentro de nuestro proyecto (en nuestro caso decide-part-andarax-votaciones) con el estado To Do y el tipo de problema obtenido, indicándolo así en la configuración de esta en Labels (por ejemplo, bug). En el caso de que algún commit esté involucrado tendrá que indicarlo. Dicha issue tendrá que contener en el cuerpo:
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+	* Error encontrado y traza del error
+	* Pasos seguidos para encontrar el error
+	* Motivo del error, y que se busca para dar el problema como solucionado
+
+2.	Una vez emitida la issue, se le asignará a un miembro del equipo en concreto que se encargará de resolverla, y la issue pasará a estado In Progress. Este miembro tiene la tarea de reproducir y diagnosticar el problema para confirmarlo, y por último arreglarlo; y en el caso de que requiera algún cambio en el proyecto, actualizarlo. En el caso de que algún commit esté involucrado tendrá que indicarlo. Posteriormente responderá a la issue anterior con la siguiente información:
+
+	* Diagnóstico del problema
+	* Cambios realizados para solucionar el problema
+	* Una muestra de que el problema ha dejado de persistir si se considera oportuno.
+
+3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto correctamente. Una vez hecho esto, dejará el estado de la issue a Done y la cerrará.
+En nuestro caso, no se ha dado ninguna incidencia interna, por lo tanto, no podemos reflejar que se han seguido estos pasos; sin embargo, en el caso de que surgiera una incidencia este sería el procedimiento seguido por el equipo.
+
+* Gestión de incidencias externas
+
+El proceso seguido para las incidencias externas será compartido por los dos módulos independientes al nuestro (módulo de autenticación y postprocesado), el cuál se describe a continuación:
+
+1.	La persona que está trabajando en el proyecto reportará una incidencia cuando se encuentre con alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error relacionado con el estado interno del sistema. Una vez localizado y detectado el problema y estando seguro de qué es lo que está ocurriendo, se creará una issue en el repositorio común de GitHub (decide-part-andarax) con el tipo de problema obtenido, indicándolo así en la configuración de esta en Labels (por ejemplo, bug). En el caso de que algún commit esté involucrado tendrá que indicarlo. Dicha ‘issue’ tendrá que contener en el cuerpo:
+
+	* Error encontrado y traza del error
+	* Pasos seguidos para encontrar el error
+	* Motivo del error, y que se busca para dar el problema como solucionado
+
+2.	Una vez emitida la issue, se le asignará a un miembro en concreto que se encargará de resolverla. Este miembro tiene la tarea de reproducir y diagnosticar el problema para confirmarlo, y por último arreglarlo; y en el caso de que requiera algún cambio en el proyecto, actualizarlo. En el caso de que algún commit esté involucrado tendrá que indicarlo. Posteriormente responderá a la issue anterior con la siguiente información:
+
+	* Diagnóstico del problema
+	* Cambios realizados para solucionar el problema
+	* Una muestra de que el problema ha dejado de persistir si se considera oportuno.
+
+3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto y finalmente la cerrará.
+
+En el siguiente enlace se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
 ___
 # Gestión del código fuente
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
