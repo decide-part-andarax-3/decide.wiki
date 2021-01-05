@@ -309,10 +309,75 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 ___
 # Gestión de la construcción e integración continua
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+
+### Introducción y propósito
+Desde el comienzo del ciclo de vida del proyecto, tuvimos la intención de implementar un procedimiento de construcción e integración continua con el fin de establecer un proceso que evitase los errores y conflictos que pudiesen surgir al realizar la integración en un proceso de desarrollo que involucre a 18 desarrolladores pertenecientes a 3 grupos de trabajo distintos, en un único repositorio de código común a todos ellos. 
+Las razones que nos llevaron a tomar esta decisión, y los objetivos que nos marcamos al trabajar esta estrategia, fue:
+* Automatizar el proceso de despliegue
+* Simular el comportamiento de la aplicación mediante pruebas al correrlo sobre el entorno sobre el que se ejecutará el proyecto
+* Automatizar el proceso de construcción para que a cada incremento desarrollado por cada individuo, se realicen todas las pruebas pertinentes y ver que no se han cometido errores o conflictivos, para controlar el estado del proyecto en todo momento.
+* Realizar revisiones de estilo y formas del código fuente para mantener una estética limpia del código y reducir su complejidad.
+
+### Herramientas
+Las herramientas que hemos empleado a lo largo de todo el ciclo de vida del proyecto para elaborar las prácticas que hemos diseñado para implementar Integración Continua, han sido herramientas la mayoría especializadas para facilitar la labor en estos casos, pero cuidadosamente configuradas para poder extraer su máximo rendimiento. En nuestro caso, seleccionamos las más destacadas:
+* __Travis CI__: Herramienta que utilizaremos para crear entornos a medida sobre los que ejecutar todas las pruebas diseñadas por el equipo de desarrollo y que será ejecutado automáticamente por cada _commit_ empleado a cualquier rama del proyecto, así como las peticiones de _merge_ entre ramas para comprobar si la integración entre ellas no genera errores o conflictos. El objetivo para esta herramienta es comprobar el funcionamiento de la aplicación y sus pruebas tras realizar cada aportación, desplegándola.
+Podemos acceder a la documentación, y más información acerca de la herramienta desde el siguiente [enlace](https://docs.travis-ci.com/), con una completa guía acerca de su uso.
+* __Codacy__: Herramienta especializada en controlar atributos para controlar la complejidad, legibilidad, importaciones sin utilizar, así como otros estándares de codificación para determinar la calidad del código. Será ejecutada automáticamente cuando se realicen operaciones de integración sobre la rama principal _master_ y la rama de desarrollo, _develop_. Su empleo resulta del intento por mantener unas buenas prácticas y reducir la complejidad del código desarrollado, fundamental para equipos tan grandes de trabajo como el que contamos.
+Podemos acceder a la documentación, y más información acerca de la herramienta desde el siguiente [enlace](https://docs.codacy.com)
+* __GitHub__ : Se trata del servidor de control de versiones sobre el que trabajaremos, y que, gracias al mismo, determinadas operaciones desencadenarán los procesos de integración continua que han sido implantados.
+Podemos acceder a la documentación, y más información acerca de la herramienta desde el siguiente [enlace](https://docs.github.com/es)
+* __Heroku__ : Se trata de un servidor de despliegue de aplicaciones, que hemos seleccionado por su flexibilidad. Lo incluimos en este proceso, porque en el proceso de construcción automatizado por Travis CI, en las ramas destinadas al despliegue, hemos realizado su integración para que, al realizar cambios en dichas ramas, el proceso de despliegue sea automatizado, por lo que consideramos que pertenece a esta mecánica.
+Podemos acceder a la documentación, y más información acerca de la herramienta desde el siguiente [enlace](https://devcenter.heroku.com/categories/reference)
+
+### Componentes que participan en el proceso
+Diseñamos un proceso de integración continua con una arquitectura concreta, en el que intervienen varios componentes:
+* __Entorno de desarrollo de cada individuo__ _Máquina virtual, WLS, Linux_
+* __Servidor de control de versiones__ _GitHub_
+* __Servidor de Integración Continua 1__ _Construcción – Travis CI_
+* __Servidor de Integración Continua 2__ _Estilo – Codacy_
+* __Servidor de despliegue__ _Heroku_
+* __Ficheros de configuración o scripts de construcción__ – Serán determinantes para configurar de forma adecuada los entornos de construcción automatizados, para adecuarlos al entorno que deseamos probar.
+* __Informe de calidad de código__ – Liberado por Codacy. Incluye las sugerencias y cambios que deben realizarse para estar de acuerdo con los estándares preconfigurados. Además, ofrece un panel de visualización con información con varios indicadores acerca de la calidad del código.
+* __Informe resultado de ejecución de pruebas y entorno del proyecto__ – Liberado por Travis CI. Incluye la traza completa desde el arranque del servidor hasta el resultado de las pruebas, si han llegado a realizarse, así como el resultado del despliegue automatizado, si aplica.
+
+### Procedimiento empleado
+Con todas estas herramientas, el procedimiento diseñado cautelosamente y acordado por todos los grupos participantes en este proyecto, es:
+1. El individuo realiza una operación de _commit_ sobre el repositorio de código, con el fin de incluir sus aportaciones al código almacenado en el repositorio.
+2. El servidor de integración continua, Travis CI, tras haber procesado el fichero de configuración diseñado para preparar el entorno sobre el que se ejecutará, compilará de forma remota la aplicación, la iniciará, y correrá todas las pruebas. Tras ello, generará un informe que será remitido a los miembros del equipo de trabajo. Además, realizará el despliegue automatizado, si procede por la rama que se está tratando.
+3. El servidor de integración continua de análisis de código, Codacy, realizará un análisis de la calidad del código, y generará un informe favorable o desfavorable al respecto.
+
+### Respuesta a informes
+Los miembros del equipo de desarrollo deberán atender al informe resultado de estos análisis, con el fin de dar respuesta a los mismos, y solucionar los problemas o conflictos que puedan ocasionar informes desfavorables, tanto a nivel de pruebas, como realizar las modificaciones relativas a estilos que sean oportunas. Tras realizar cambios, volverá a iniciarse el proceso de Integración Continua tras realizar un _commit_, por lo que retroalimentará la dinámica de trabajo del miembro del equipo de desarrollo.
+
+### Factores de calidad destacados
+Cuando analizamos términos relativos a la calidad del software que desarrollamos, desde nuestro equipo de trabajo hemos tenido en cuenta ciertas métricas y el resultado del análisis de los procesos de integración continua reflejados en informes que nos devuelven las herramientas que hemos utilizado. En particular, hemos tenido en cuenta algunos datos que nos ha aportado la aplicación Codacy. Los que destacamos, son:
+* __Issues__. Se trata de una estadística que refleja la evolución del proyecto a lo largo de su ciclo de vida de desarrollo, y que se nos presenta en diferentes categorías, que presentamos a continuación, según el área sobre el que tienen impacto, y según su gravedad y tipología.
+* Incidencias por categorías
+		* Seguridad: Exponen vulnerabilidades por problemas de seguridad, o dependencias inseguras.
+		* Malas prácticas: Exponen en el código malas prácticas que pueden inducir a errores.
+		* Compatibilidad: Puede provocar problemas en otras versiones del o en casos de implementar aplicaciones multiplataforma, como es el caso.
+		* Código no en uso: Código que no se utiliza en ningún momento y que no es útil.
+		* Rendimiento: Código ineficiente que resta eficiencia a la ejecución.
+
+ * Incidencias por gravedad
+		* Informativa: No suelen revestir gravedad, pero se incentiva solucionarlas, como los errores de estilo de código.
+		* Peligro: pueden revestir gravedad, y normalmente hacen referencia a infracciones de estándares de calidad o convenciones que pueden derivar en problemas más serios. Deben solucionarse, aunque su criticidad no es la más alta.
+		* Error: Los más graves, pueden inducir a errores de todo tipo y que pueden causar tendencia a fallos, deficiencias de seguridad y compatibilidad. Deben solucionarse con urgencia y sin excepción.
+Este factor, ha sido tenido ampliamente en cuenta por los miembros del equipo durante el periodo de desarrollo, y ha constituido el factor al que más relevancia se ha aportado por su importancia. La mayor parte de los miembros del equipo, han intentado no crear ninguna incidencia superior a la que se encontró previamente a trabajar en el área que le corresponda, asignándole urgencia mayor a los análisis con deficiencias graves que a los informativos, aunque por una cuestión de legibilidad y estilos, también se ha buscado perfeccionar la calidad y estilos del código.
+* __Complejidad__. Se trata de una estadística que refleja la evolución del proyecto a lo largo de su ciclo de vida con respecto a la complejidad ciclomática. Este término hace referencia a establecer una medida para la complejidad lógica de un programa. Es ampliamente aceptada por su independencia con respecto al lenguaje de programación, y se basa en el conjunto de posibles caminos independientes que puede tener un programa informático en su ejecución.
+En concreto, la herramienta Codacy, ofrece un extenso informe tras realizar su análisis, que puede ser consultado fichero por fichero, en el que se puede acceder a un registro con la complejidad calculada por cada uno de ellos, pudiendo definirse un valor por defecto sobre el que comparar para obtener su desviación, además de obtener un registro histórico con la evolución según han ido sucediéndose los cambios.
+En nuestro grupo de trabajo, la complejidad ha sido utilizada como medida para averiguar si las soluciones o métodos desarrollados como solución a los problemas o propósitos que nos hemos propuesto por cada individuo cumplen con los estándares que se han propuesto, o si por lo contrario, podría mejorarse su desempeño analizando los métodos o partes del código fuente más conflictivas para implementar una modificación si fuese necesaria para reducir su complejidad.
+* __Duplicación__. Se trata de una estadística que refleja la evolución del proyecto a lo largo de su ciclo de vida con respecto a la repetición de líneas de código en diferentes ficheros que podrían reaprovecharse, con el fin de simplificar los ficheros y de reducir la carga de trabajo cuando se deba realizar una modificación en el desarrollo o mantenimiento, para no modificarla en cada uno de los lugares en los que se encuentra esas líneas. 
+En nuestro caso, la herramienta de análisis de calidad del código, Codacy, se ha encargado de buscar en todo el código fuente casos en los que se hayan producido estas duplicidades, y crea un informe por fichero en el que se puede localizar cada uno de esos casos para solventarlos, si aplica. Por otra parte, muestra una gráfica en el estado de este parámetro a lo largo del ciclo de vida del proyecto. 
+Esa ha sido la prioridad por parte del equipo de desarrollo, que lo ha considerado como un factor con impacto reducido con respecto a otros con mayor relevancia, pero de cierta importancia, hemos tenido en cuenta sus indicaciones a la hora de reaprovechar código y no duplicarlo, por todas las ventajas que puede acarrear.
+* __Cobertura de código__. Se trata de una estadística que refleja la evolución del proyecto a lo largo del ciclo de vida del proyecto con respecto a las líneas que han sido recorridas al ejecutar las pruebas embebidas en el sistema. Resulta de un parámetro de gran importancia para nosotros, ya que como desarrolladores pretendemos cubrir la mayor parte de casos posibles que puedan sucederse dentro del ámbito de la aplicación, para evitar posibles futuros errores, y monitorizar si puede derivarse una nueva excepción o errores debidos a la integración con nuevas funcionalidades o modificaciones de las mismas.
+En nuestro caso, la herramienta de análisis de calidad del código, Codacy, se ha encargado de registrar en todo el código fuente las líneas que han sido recorridas durante la ejecución de las pruebas, y crea un informe por fichero en el que se puede localizar aquellas partes que no han sido probadas, con el fin de implementar pruebas para ellos, si aplica. Por otra parte, muestra una gráfica en el estado de este parámetro a lo largo del ciclo de vida del proyecto.
+Este factor ha sido crucial para los miembros del equipo de desarrollo, ya que pretendemos implementar pruebas que abarquen la mayor parte de casos posibles en cada uno de los métodos de la aplicación, y han sido estudiados los análisis aportados por la herramienta Codacy como soporte para tenerlo en cuenta. Junto con las incidencias, ha sido el parámetro más tenido en cuenta durante el desarrollo para estudiar el estado del proyecto en todo momento.
+* __Resultado del conjunto de pruebas realizadas por el servidor de integración y construcción continua__.En este caso, atendemos a un conjunto de factores aportados por el servidor que realiza la integración y construcción continua, que pueden indicarnos algunos aspectos que deben ser tenidos en cuenta por parte del equipo de desarrollo. 
+Pese a no estar incluidos en un reporte de calidad que pueda ofrecer la herramienta que realiza esta labor, Travis CI, en su panel de administrador con los resultados por cada una de las ramas del proyecto, puede ofrecernos el resultado de realizar las pruebas en el entorno preconfigurado. 
+A simple vista, que el resultado de las pruebas sea satisfactorio, o no, es un gran indicador para conocer si estas han sido mal diseñadas, el entorno diseñado no se encuentra preparado para ejecutarlas, o si en el caso más relevante, se ha producido un error de programación o de integración que debe hacer saltar las alarmas al equipo de desarrollo para darle solución al mismo, ya que pruebas que no pasen, puede ser indicativo de una incidencia interna que pueda lastrar o imposibilitar la experiencia de un usuario sobre el sistema. 
+Por otra parte, podemos apreciar otro aspecto como es el número de pruebas, aunque este se encuentre condicionado al contexto, ya que preferimos un número más reducido, que abarque más, que un número exageradamente alto que no abarque la mayor parte de la aplicación y deje casos sin estudiar, y aumente el tiempo de ejecución de las pruebas.
+Acerca de este punto, consideramos su importancia ya que indubitablemente muestra como el volumen de las pruebas aumenta la complejidad para ejecutar las pruebas haciéndolas contraproducentes o ineficientes para el contexto que se quiera trazar. La longitud de la ejecución debe ser indicativo de varios aspectos de la aplicación que debemos tener en cuenta.
 
 
 ___
