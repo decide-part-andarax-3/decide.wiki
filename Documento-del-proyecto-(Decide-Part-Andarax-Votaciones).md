@@ -307,9 +307,35 @@ El proceso seguido para las incidencias externas será compartido por los dos m�
 En el siguiente [enlace](https://github.com/decide-part-andarax/decide/issues/67) se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
 ___
 # Gestión del código fuente
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+
+Para llevar a cabo una correcta gestión del código fuente del proyecto desarrollado, se han aplicado una serie de directrices definidas entre todos los miembros del grupo. Estas se han aplicado con el fin de hacer que la gestión del código sea sencilla y permita controlar el desarrollo de los distintos miembros del grupo con facilidad.
+
+En primer lugar, destacamos que varias decisiones se han tomado de forma conjunta entre Decide Part Andarax Autenticación, Decide Part Andarax Post Procesado y este grupo (Decide Part Andarax Votaciones). Debido a que trabajamos de forma conjunta entre tres grupos (lo que se traduce en un trabajo en el que participan 18 personas), hemos pensado que la forma más sencilla de integrar el código de todos los grupos era usando un mismo repositorio para los tres. La plataforma elegida para alojar el repositorio ha sido GitHub, ya que todos los participantes la habían usado anteriormente y se adaptaba a nuestras necesidades. Usamos Git como sistema de control de versiones.
+
+En el repositorio existe una rama master y una rama develop comunes para todos los grupos. La rama develop solo será usada para subir cambios realizados que estén completos, una vez que los encargados de estos cambios comprueben su correcto funcionamiento. Los pull request a esta rama pueden hacerse una vez terminado el desarrollo e implementada la funcionalidad o, si ningún miembro a parte de los encargados de dicha funcionalidad necesita ese código, se puede hacer pull request una vez esté también terminadas las pruebas correspondientes. Aquí tenemos algunos ejemplos de pull requests a la rama develop, en los que se muestran los dos casos mencionados anteriormente:
+
+[Pull requests de funcionalidad](https://github.com/decide-part-andarax/decide/pull/15)
+
+[Pull requests con pruebas](https://github.com/decide-part-andarax/decide/pull/78)
+
+De forma excepcional y siempre que sea con el fin de corregir algún error, se pueden hacer commit directamente a develop, como el que presentamos a continuación:
+
+[Commit de corrección de errores](https://github.com/decide-part-andarax/decide/commit/2e1bc99cbc9c64a8f61c6795173bdc9e9c4eae63)
+
+La rama master solo podrá ser usado por un coordinador de alguno de los grupos, siempre y cuando se consulte con anterioridad al resto de grupos. Se deberá informar de qué se quiere introducir en la rama master y con que fin. Se hará solo cuando sea necesario y deberá ser aprobado por todos los grupos.
+
+Para desarrollar el código necesario, se crearán distintas ramas desde develop, una por cada incremento que se vaya a realizar  (los encargados de más de un incremento pueden realizarlos en la misma rama). Estas ramas pueden usarse para realizar las pruebas de los incrementos desarrollados o, por el contrario, se puede crear una nueva rama si se estima necesario.
+
+Las ramas deben tener un nombre descriptivo, que incluya el nombre del módulo al que pertenecen y el incremento que se va a realizar, resumido en una o dos palabras clave.
+
+Aquí tenemos ejemplos de algunas ramas:
+
+[Rama de URL configurable, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-url)
+
+[Rama de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-ordering)
+
+[Rama de test de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-ordering_tests)
+
 ___
 # Gestión de la construcción e integración continua
 
