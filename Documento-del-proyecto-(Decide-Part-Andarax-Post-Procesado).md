@@ -41,7 +41,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Solís García, Javier](https://github.com/javsolgar) | 4'5 | 16 | 210 | 6 | 4 | Ley de d'Hont e implementación de pruebas automáticas de Selenium en Travis
+[Solís García, Javier](https://github.com/javsolgar) | HH | 16 | 210 | 6 | 4 | Ley de d'Hont e implementación de pruebas automáticas de Selenium en Travis
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
