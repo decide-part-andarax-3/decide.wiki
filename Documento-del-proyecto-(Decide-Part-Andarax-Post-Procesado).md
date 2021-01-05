@@ -191,7 +191,9 @@ Esta manera de organización ha sido llevada a cabo por todos los subgrupos de d
 Sobre los commits, se dejó un poco de libertad personal en cuanto a cuándo hacer commit, pero se estableció una nomenclatura en cuanto a la información que debía contener, acordando que debían tener un título en el que se reflejase lo realizado en ese commit. Esto incluye también commits en los que se hayan tenido que corregir errores o hacer pequeñas adiciones a las funcionalidades. Al contrario que para el merge, no era necesario tener toda la funcionalidad perfectamente implementada para hacer los distintos commits, y tampoco había que dar una descripción detallada de lo realizado.
 
 [Commit normal](https://github.com/decide-part-andarax/decide/commit/ca07c6c34dc3b6705c04e5bbc0255a5a986bc3f5)
+
 [Commit corrigiendo errores](https://github.com/decide-part-andarax/decide/commit/1f64c06b6ad975151496cff307b33688a0a16683)
+
 [Commit añadiendo tests](https://github.com/decide-part-andarax/decide/commit/630ae63db5e5d0554a4def24b6ec88d04da97f45)
 
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
