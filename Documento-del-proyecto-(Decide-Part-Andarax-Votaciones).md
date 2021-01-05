@@ -53,8 +53,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Botía Domingo, Eduardo Miguel] | 26,5 | [16][commits edubotdom]| 363 | 4 | [7](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
 [Noguerol Tirado, Juan] | HH | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
 [Sánchez Ruiz, José Manuel] | HH | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
-[Sánchez Saavedra, Alejandro] | HH | [20][commits alesansaa]| 400 | 5 | [II][issues alesansaa] |  URL personalizable y supervisión de almacenamiento y compresión de votos
-[Vázquez Zambrano, Javier] | 31 | [20][commits javvazzam]| 400 | 5 | [5][issues javvazzam] | Almacenamiento y compresión de votos y supervisión de URL personalizable
+[Sánchez Saavedra, Alejandro] | HH | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y supervisión de almacenamiento y compresión de votos
+[Vázquez Zambrano, Javier] | 33 | [22][commits javvazzam]| 411 | 5 | [6][issues javvazzam] | Almacenamiento y compresión de votos y supervisión de URL personalizable
 **TOTAL** | tHH  | tXX | tYY | tZZ | [tII][issues equipo] | Descripción breve
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
@@ -283,7 +283,8 @@ Para que se trate de una incidencia interna, el fallo, error, o bug encontrado d
 	* Una muestra de que el problema ha dejado de persistir si se considera oportuno.
 
 3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto correctamente. Una vez hecho esto, dejará el estado de la issue a Done y la cerrará.
-En nuestro caso, no se ha dado ninguna incidencia interna, por lo tanto, no podemos reflejar que se han seguido estos pasos; sin embargo, en el caso de que surgiera una incidencia este sería el procedimiento seguido por el equipo.
+
+La siguiente [incidencia](https://github.com/decide-part-andarax/decide/issues/86) refleja el proceso seguido para la gestión de incidencias internas aquí descrito. Cada vez que se realizaba un recuento de votos se almacena un archivo .tar dentro del módulo de votings; además este archivo no estaba añadido a gitignore para no subirlo al repositorio. Por tanto se requería cambiar la ruta en la que se generaba este archivo y añadir dicha ruta a gitignore para ordenar de forma correcta el proyecto y no subir archivos innecesarios. Se comprobó que finalmente que se realizó todo lo necesario y se cerró la issue.
 
 * Gestión de incidencias externas
 
@@ -303,7 +304,7 @@ El proceso seguido para las incidencias externas será compartido por los dos m�
 
 3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto y finalmente la cerrará.
 
-En el siguiente enlace se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
+En el siguiente [enlace](https://github.com/decide-part-andarax/decide/issues/67) se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
 ___
 # Gestión del código fuente
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
