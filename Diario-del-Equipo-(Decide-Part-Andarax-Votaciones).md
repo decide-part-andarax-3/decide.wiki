@@ -47,3 +47,9 @@
 * Acuerdos tomados:
   * Acuerdo 2020-03-01: Se establece el formato textual para indicar el procedimiento para crear solicitudes para incorporar cambios al repositorio común entre todos los miembros.
   * Acuerdo 2020-03-02: Se establece crear una única rama de desarrollo denominada como "develop", con la idea de que sea común para todos los equipos del trabajo, y sobre la que sean actualizados todos los incrementos realizados.
+
+## ACTA 2021-01
+
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Antonio Suárez Bono, Javier Navarro Pliego, Fco. Javier González Lugo y María Laso Escot
+* Acuerdos tomados:
+  * Acuerdo 2021-01-01: Se realiza un acuerdo para realizar el traslado del repositorio a la organización decide-part-andarax-2, con el fin de restablecer el servicio de la herramienta Travis CI.
