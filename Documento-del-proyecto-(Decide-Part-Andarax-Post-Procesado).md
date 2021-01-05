@@ -40,7 +40,7 @@ Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 7 | YY | 2 | 4 | Implementación de algoritmo de recuento borda y una prueba 
 [Solís García, Javier](https://github.com/javsolgar) | HH | 16 | 210 | 6 | 4 | Ley de d'Hont e implementación de pruebas automáticas de Selenium en Travis
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
@@ -171,9 +171,21 @@ A continuación se expondrá el proceso que se debe seguir para lograr resolver 
 En nuestro caso no ha surgido ningún problema de este tipo con lo que lamentablemente no podemos ofrecer un caso de la aplicación de este proceso. 
 
 ### Gestión del código fuente (1.500 palabras aproximadamente)
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+#### Herramientas utilizadas
+Hemos usado [Github](https://github.com/) para alojar el proyecto, usando [Git](https://git-scm.com/) como sistema de control de versiones. Para la edición del texto, hemos usado distintos entornos, como [Visual Studio Code](https://code.visualstudio.com/) o [PyCharm](https://www.jetbrains.com/es-es/pycharm/).
+
+####Organización del repositorio
+Para llevar a cabo la gestión del código se decidió en su día organizarlo de la siguiente manera:
+A parte de la rama master, hay otra rama principal, develop, que es compartida por todos los subgrupos del repositorio decide-part-andarax. Solo se trabajará sobre ésta si se ha consultado previamente con TODOS los miembros del repositorio y éstos dan su aprobación, y será para llevar a cabo acciones relacionada con la configuración de otras herramientas, como Travis.
+Dentro del repositorio hay tres proyectos dintintos con sus respectivas issues para cada uno de los subgrupos. Éstos son gestionados por los miembros de cada subgrupo, que deben otorgarle a cada issue un título, una descripción (si procede) la persona o personas encargadas de llevarla a cabo y una etiqueta para saber por qué se ha creado. Aquí la vista de los tres [projects](https://github.com/decide-part-andarax/decide/projects) y de una [issue](https://github.com/decide-part-andarax/decide/issues/3).
+Para llevar a cabo las funcionalidades sobre el proyecto, se sacarán las ramas de la rama develop, adoptando la siguiente nomenclatura que fue consensuada en su momento: nombreMódulo-nombreIncremento, donde nombreMódulo es el nombre del módulo (voting, authentication, postproc) y nombreIncremento serán una o dos palabras que reflejen el incremento que se va a llevar a cabo en esa rama. A excepción de esto, si dos módulos tienen que integrarse y quieren realizar pruebas, crearán una rama cuyo nombre será nombreMódulo1-nombreMódulo2. Ejemplo de [rama normal](https://github.com/decide-part-andarax/decide/tree/postproc-borda) y de [rama de integración](https://github.com/decide-part-andarax/decide/tree/voting-postproc).
+A la hora de hacer merge de las ramas creadas con develop, primero se deberán ejecutar todos los tests en local y comprobar que corren de manera satisfactoria, sin ocasionar nuevos errores. Si esto ocurre, podrá crear una pull request, en la que se deberá dar información de lo realizado en esa rama mediante un título y una breve descripción más explicativa. Aquí un ejemplo de una [pull request](https://github.com/decide-part-andarax/decide/pull/14).
+Esta manera de organización ha sido llevada a cabo por todos los subgrupos de decide-part-andarax, por tanto, para nuestro subgrupo se aplica de la misma forma. La única diferencia con otros módulos ha sido que nosotros, decide-part-andarax-postprocesado ha realizado los tests sobre la misma rama de la funcionalidad, a diferencia de otros compañeros que han creado ramas para realizar los tests. Esto quiere decir que nosotros, antes de subir las implementaciones a la rama develop, ya estábamos probando que nuestros tests se ejecutasen bien en conjunto con los demás y asegurándonos de que la funcionalidad siguiera el comportamiento esperado. De esta manera nos evitábamos crear ramas adicionales y hacer el repositorio más simple.
+####Commits
+Sobre los commits, se dejó un poco de libertad personal en cuanto a cuándo hacer commit, pero se estableció una nomenclatura en cuanto a la información que debía contener, acordando que debían tener un título en el que se reflejase lo realizado en ese commit. Esto incluye también commits en los que se hayan tenido que corregir errores o hacer pequeñas adiciones a las funcionalidades. Al contrario que para el merge, no era necesario tener toda la funcionalidad perfectamente implementada para hacer los distintos commits, y tampoco había que dar una descripción detallada de lo realizado.
+[Commit normal](https://github.com/decide-part-andarax/decide/commit/ca07c6c34dc3b6705c04e5bbc0255a5a986bc3f5)
+[Commit corrigiendo errores](https://github.com/decide-part-andarax/decide/commit/1f64c06b6ad975151496cff307b33688a0a16683)
+[Commit añadiendo tests](https://github.com/decide-part-andarax/decide/commit/630ae63db5e5d0554a4def24b6ec88d04da97f45)
 
 ### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
