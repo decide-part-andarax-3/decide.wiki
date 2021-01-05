@@ -94,6 +94,8 @@ En el módulo de votaciones nos hemos integrado con los siguientes módulos:
 * [Decide-Part-Andarax-Postprocesado](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Post-Procesado))
 
 Esta integración resulta en la compartición de un repositorio común, usando técnicas de gestión del código fuente que se explicarán más adelante. Esta integración fue previamente acordada para trabajar en conjunto y tener relación con los módulos más relacionados con el nuestro de votación. Debido a las nulas posibilidades de reuniones presenciales, se han llevado a cabo conferencias entre varios miembros de cada módulo para llegar a los acuerdos necesarios para la integración, como las tecnologías a usar para la comunicación y la forma de gestionar el repositorio común.
+
+De igual forma, se han realizado colaboraciones entre los equipos de desarrollo para realizar integraciones de funcionalidades que pudiesen aportar valor a la aplicación, ya que por separado tenían un sentido, pero integrándolas cobran aún más y las hacen más útiles. Un ejemplo, es la integración que se ha producido entre nuestro equipo y el de postprocesado, para realizar la integración de la funcionalidad de ordenar votaciones con el postprocesado de Borda.
 ___
 # Descripción del sistema
 
