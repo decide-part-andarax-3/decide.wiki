@@ -336,6 +336,8 @@ Aquí tenemos ejemplos de algunas ramas:
 
 [Rama de test de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-ordering_tests)
 
+A las ramas creadas para el desarrollo de código, se hará commit siempre que los encargados de dicha rama estimen necesario, manteniendo cierta constancia en estos. Es decir, cada vez que se termine la implementación de un cambio en el código y se compruebe su correcto funcionamiento, este deberá ser subido a la rama correspondiente.
+
 ___
 # Gestión de la construcción e integración continua
 
