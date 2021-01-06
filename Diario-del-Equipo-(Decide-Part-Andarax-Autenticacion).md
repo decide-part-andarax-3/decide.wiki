@@ -61,3 +61,9 @@ Cabe mencionar que debido a la situación actual, ocasionada por la pandemia mun
 * Acuerdos tomados:
   * Acuerdo 2020-04-01: Se establece el formato a seguir para subir cambios al repositorio.
   * Acuerdo 2020-04-02: Se establece crear una única rama "develop" común para todos los equipos del trabajo. 
+
+## **ACTA 2021-05**
+
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Antonio Suárez Bono, Javier Navarro Pliego, Fco. Javier González Lugo y María Laso Escot
+* Acuerdos tomados:
+  * Acuerdo 2021-05-01: Se realiza un acuerdo para realizar el traslado del repositorio a la organización decide-part-andarax-2, con el fin de restablecer el servicio de la herramienta Travis CI.
