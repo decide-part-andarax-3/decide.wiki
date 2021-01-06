@@ -22,9 +22,9 @@ Este es un documento en el que se van reflejando todas las decisiones importante
 
 * Total de reuniones: 2
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 2
+* Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 2 horas y 34 minutos
+* Total de tiempo empleado en reuniones virtuales: 6 horas
 
 Cabe mencionar que debido a la situación actual, ocasionada por la pandemia mundial del Covid-19, las reuniones presenciales nos es imposible llevarlas a cabo, siguiendo las leyes de confinamiento de municipios que actualmente tienen vigor.
 
