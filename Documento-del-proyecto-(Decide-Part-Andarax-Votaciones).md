@@ -50,7 +50,7 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 68 | [XX][commits danaremar] | YY | 12 | [9][issues danaremar] | Descripción breve
-[Botía Domingo, Eduardo Miguel] | 71 | [16][commits edubotdom]| 363 | 6 | [8](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
+[Botía Domingo, Eduardo Miguel] | 71 | [18][commits edubotdom]| 420 | 6 | [8](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
 [Noguerol Tirado, Juan] | 69 | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [XX][commits jossanrui5]| YY | ZZ | [II][issues jossanrui5] | Descripción breve
 [Sánchez Saavedra, Alejandro] | 61 | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
