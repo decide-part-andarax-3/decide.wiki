@@ -20,7 +20,7 @@ Este es un documento en el que se van reflejando todas las decisiones importante
 
 # **Resumen de total de reuniones empleadas en el equipo**
 
-* Total de reuniones: 2
+* Total de reuniones: 5
 * Total de reuniones presenciales: 0
 * Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0
