@@ -43,13 +43,13 @@ A continuación, haremos una pequeña descripción de nuestros incrementos y en 
 -	_Autenticación mediante GitHub_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta de GitHub, sin necesidad de estar registrados en el sistema.
 
 
--	_Autenticación mediante correo electrónico_: Los usuarios tendrán la posibilidad de hacer login mediante su correo electrónico, sin necesidad de estar registrados en el sistema.
+-	_Autenticación mediante correo electrónico_: Los usuarios tendrán la posibilidad de hacer login mediante un enlace enviado a su correo electrónico, sin necesidad de introducir su nombre de usuario ni contraseña.
 
 -	_Autenticación mediante Facebook_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en la red social de Facebook, sin necesidad de estar registrados en el sistema.
 
 -	_Autenticación mediante Google_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en Google, sin necesidad de estar registrados en el sistema.
 
--	_Autenticación de dos factores_: **FALTA POR HACER**
+-	_Autenticación de dos factores_: Los usuarios tendrán la posibilidad de acceder al sistema mediante un código QR, siempre y cuando previamente en el registro de usuarios se haya especificado.  
 
 Nuestro objetivo con estos incrementos es crear una plataforma mucho más robusta en cuanto al tema de autenticación, es decir, poder ofrecer al usuario muchas más posibilidades a la hora de poder participar en la aplicación.
 
