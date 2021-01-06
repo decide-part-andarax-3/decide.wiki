@@ -49,7 +49,7 @@ A continuación, haremos una pequeña descripción de nuestros incrementos y en 
 
 -	_Autenticación mediante Google_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en Google, sin necesidad de estar registrados en el sistema.
 
--	_Autenticación mediante email_: **FALTA POR HACER**
+-	_Autenticación de dos factores_: **FALTA POR HACER**
 
 Nuestro objetivo con estos incrementos es crear una plataforma mucho más robusta en cuanto al tema de autenticación, es decir, poder ofrecer al usuario muchas más posibilidades a la hora de poder participar en la aplicación.
 
@@ -76,8 +76,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Gámez Larrad, Jesús](https://github.com/jesgamlar) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
 [Gómez Rodríguez, Julián](https://github.com/JulianGR) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
-[Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
-[Suárez Bono, Antonio](https://github.com/antsuabon) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y **FALTA**
+[Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y Autenticación de dos factores 
+[Suárez Bono, Antonio](https://github.com/antsuabon) | 67 | 21 | 381 | 14 | 9 | Autenticación mediante correo electrónico y Autenticación de dos factores
 [Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 66 | 63 | 371 | 18 | 6 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 [Soult Toscano, Julia](https://github.com/julsoutos) | 66 | 63 | 371 | 18 | 10 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII 
@@ -114,7 +114,7 @@ A continuación, se enumeran explícitamente cuáles han sido los cambios que se
 1. Formulario de registro de usuarios.
 2. Autenticación por GitHub.
 3. Autenticación por correo electrónico.
-4. 
+4. Autenticación de dos factores.
 5. Autenticación por Google.
 6. Autenticación por Facebook.
 
@@ -209,6 +209,7 @@ Para obtener más información entrar en: [Práctica 2](https://1984.lsi.us.es/w
 #### Instalación del entorno con contenerores
 A continuación, se indica paso a paso como instalar podman y docker para poder desplegar la aplicación dentro de contenedores.
 
+* Podman:
 ```bash
 echo "deb https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/ /" | sudo tee /etc/apt/sources.list.d/devel:kubic:libcontainers:stable.list
 curl -L https://download.opensuse.org/repositories/devel:/kubic:/libcontainers:/stable/xUbuntu_20.04/Release.key | sudo apt-key add -
@@ -221,6 +222,7 @@ sudo apt-get -y install podman
 podman run hello-world
 ```
 
+* Docker:
 ```bash
 #Desinstalamos versiones antiguas:
 sudo apt-get remove docker docker-engine docker.io containerd runc
