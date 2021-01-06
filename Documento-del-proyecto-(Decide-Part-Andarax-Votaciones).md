@@ -103,7 +103,24 @@ se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 ___
 # Visión global del proceso de desarrollo
 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
+Con el fin de explicar de manera clara y concisa el proceso de desarrollo, se usará como ejemplo la implementación del incremento correspondiente a las preguntas de tipo si/no, perteneciente al módulo de voting del proyecto.
+
+En primer lugar, se expondrá en que consiste el incremento de ejemplo. Se pretende implementar la posibilidad de hacer preguntas cuyas opciones de respuesta sean si y no. Estas preguntas deben crearse de forma sencilla por el admin, haciendo click sobre una checkbox. Sobre este tipo de preguntas no se pueden añadir más opciones (a parte de si y no).
+
+Una vez descrito el incremento que se quiere realizar, procedemos a describir el procedimiento que se llevará a cabo.
+
+Primero, se definen la tarea o tareas necesarias en el tablero del proyecto correspondiente, en la plataforma de GitHub. Dado que en este caso los tres equipos que participan comparten el repositorio de GitHub, se tienen tres tableros de proyectos diferentes (cada uno correspondiente a un equipo). En el caso de nuestro ejemplo, se estimó que era necesaria una sola tarea para la implementación del incremento. Esta tarea se asignó a dos miembros del grupo que trabajarían en pareja: Daniel Arellano Martínezy José Manuel Sánchez Ruiz.
+
+A continuación, los encargados del incremento crean una rama desde develop donde realizar las tareas necesarias. Esta rama debe tener un nombre descriptivo. Dicho nombre debe empezar por el nombre del módulo al que pertenece el incremento seguido de una o dos palabras claves que describan de forma suficientemente clara en que consiste el incremento. En nuestro ejemplo, se creo una rama con el nombre del módulo de voting y las palabras yes-no como palabras clave descriptivas. El nombre completo de la rama fue el siguiente: voting-yes-no.
+
+Los miembros encargados del incremento realizarán las tareas necesarias. Los miembros se pueden organizar de la manera que estimen oportuna. Si hay más de un miembro asignado en una tarea, estos pueden trabajar en pareja. El código que se vaya desarrollando deberá ser introducido en la rama correspondiente mediante commits. En el ejemplo presentado, los miembros Daniel Arellano Martínez y José Manuel Sánchez Ruiz trabajaron de forma conjunta en pareja. Para realizar el incremento, ambos investigaron las distintas posibilidades y se informaron de como hacerlo. Compartieron lo que sabían en todo momento y completaron el desarrollo de manera conjunta.
+
+El código desarrollado debe de ser probado mediate test. Como se explica en el apartado de ‘gestión del código fuente’, los test pueden hacerse en la misma rama en la que se hizo el desarrollo o en una rama a parte, eso será decisión de los encargados de ese incremento. En el ejemplo del incremento de las preguntas de tipo si/no, se estimó oportuno realizar las pruebas en la misma rama que el desarrollo. Estas pruebas intentan cubrir el código desarrollado y numerosos casos de uso que pueden darse. Se probó, por ejemplo, que el checkbox mediante el cuál se creaban las preguntas de si/no funcionaba correctamente, que al deseleccionar el checkbox se eliminasen las opciones de si y no, que no se pudiesen añadir más opciones a las preguntas marcadas como tipo si/no, etc.
+
+Una vez se realizan las pruebas y habiendo mergeado el código en la rama develop, se da por finalizado el desarrollo de ese incremento y sus pruebas.
+
+Una vez todos los incrementos determinados se hayan completado y se encuentren en la rama develop, los distintos grupos que participan deberán comprobar el correcto funcionamiento de todo el código que hay en la rama develop. Si este comportamiento es correcto, se hará merge a la rama master y se podrá poner esa versión del proyecto desarrollado en producción.
+
 ___
 # Entorno de desarrollo
 Para desarrollar los incrementos funcionales, así como las pruebas y prácticas, hemos usado distintos entornos de desarrollo para los cuales es necesario una configuración previa a su puesta en marcha.
