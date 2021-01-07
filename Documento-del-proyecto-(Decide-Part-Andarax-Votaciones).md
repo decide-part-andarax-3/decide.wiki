@@ -478,12 +478,77 @@ Acerca de este punto, consideramos su importancia ya que indubitablemente muestr
 
 ___
 # Gestión de liberaciones, despliegue y entregas
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones
-* Licencia de software
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+
+LIBERACIONES Y ENTREGAS
+Usando el modelo de un desarrollo continuo tal y como se ha explicado anteriormente, se va a definir la liberación como una versión completamente funcional del código, la cuál va a hacerse pública. Estas liberaciones se realizarán con una anterioridad de hasta 2 días como máximo antes de las entregas a realizar.
+Para realizar versionado, debemos de tener en cuenta que la rama “develop” es la que se va a ir desarrollando el código de manera constante a lo largo del proceso de desarrollo, y justo cuando vaya a producirse la liberación, esta rama se juntará con la rama “master”, y se creará una nueva release asociada. 
+
+Para ello, deberemos de dirigirnos a la zona de “Releases” y generar una nueva release pulsando sobre “Create a new release”.
+![](https://ibb.co/jVsSXSd)
+
+Después se indicará la versión sobre el tag y la branch será “master” en todo momento, ya que así viene definido en muchos estándares impuestos de facto sobre software libre. Deberá de añadirse un título a la versión, así como una descripción que lo acompañe con las características de dicha versión.
+![](https://ibb.co/2kJQbsL)
+
+Por cada entregable se irá aumentando una versión, empezando con la versión v1.0 y sumando progresivamente al primer número un número entero con respecto a la versión liberada anteriormente. Las versiones v0.X.X y vX.X.X (siendo la X cualquier número entero, superior a 0), se consideran versiones de prueba o versiones alpha para validar el correcto funcionamiento de la aplicación, así como la puesta a punto de esta misma.
+
+Una vez se ha realizado la liberación, esta deberá de ser accesible para su uso de forma gratuita ante el público, siempre y cuando no incumpla la licencia que se ha propuesto. Esto además generará una entrega con el código comprimido en los formatos .zip y .gz, asociado junto a la versión correspondiente.
+![](https://ibb.co/9pCb4xC)
+
+Tras una serie de decisiones con nuestro equipo de ingerieros/desarrolladores software, hemos optado por elegir una licencia AGPLv3 de tipo GNU. Esta decisión ha sido tomada por los factores principalmente:
+* Es licencia de uso público, que permite incorporar una licencia sin necesidad de abonar una cantidad para usar registrar/usar una licencia propietaria.
+* Otorga la libertad de usar, estudiar, compartir (copiar) y modificar el software por parte de terceros, independientemente de su uso. Esto permite que tenga un posible mayor éxito con respecto alguna alternativa de software propietario.
+Por otra parte, dado que actualmente somos estudiantes y estamos bajo la jurisdicción de la Universidad de Sevilla, en caso de percibir beneficios, la mitad de estos deberían de aportarse ante esta entidad, haciendo que nosotros no seamos beneficiarios directos de dichas ganancias. Por lo que vemos necesario aportar alguna cosa que beneficie a la sociedad en conjunto sin esperar beneficio ninguno, por lo que nos decantamos por su uso libre.
+* Uso de copyleft, permitiendo que el desarrollo del software nunca se quede estancado y no progrese a lo largo del tiempo, obligando a aquellas entidades y/o personas que lo quieran distribuir a contribuir con dicha aplicación sobre gestión de encuestas. Además, se garantiza el reconocimiento perpetuo de los fundadores de dicha aplicación, siendo nuestro equipo de desarrolladores junto con el equipo que creó la base de decide como los autores de dicho producto.
+* Uso de licencia heredada de la base de decide, permitiendo que no haga falta solicitar cambiar de licencia a los autores de dicha base de licencia AGPLv3. Además, esta licencia es similar a la licencia GPL (por no decir la que más se usa en el mundo del software libre), pero con un ligero cambio en una cláusula que obliga a distribuir el software si este se ejecuta para ofrecer servicios a través de una red.
+* Exime a los desarrolladores de garantías y de responsabilidad.
+
+DESPLIEGUES
+En cuanto al despliegue, se realizará de 3 formas distintas en función del uso que se vaya a usar:
+* LOCAL
+Se usará principalmente para visualizar el funcionamiento del sistema web a desarrollar de manera que los desarrolladores puedan observar sus cambios sin necesidad de que esté subido en el cloud. Como prerrequisito es necesario que esté instalados los complementos/programas indicados en el “requirements.txt” y tener configurada la base de datos, así como el respectivo “local_settings.py” perfectamente configurado como se ha explicado previamente.
+Para desplegarlo de manera local es necesario que se sigan los siguientes pasos:
+1. Inicializar el entorno de Python, una vez nos encontramos sobre la raíz (si no se encuentra en raíz usaremos “cd $” o “cd” para regresar a la raíz):
+```bash
+source python3EnvDec/bin/activate
+```
+
+2. Moverse a la ruta donde se ubica manage.py dentro del proyecto:
+```bash
+cd ./ruta/
+```
+
+3. Comprobar si hay nuevas migraciones:
+```bash
+python ./manage.py migrate
+```
+
+4. Migrar los nuevos cambios sobre la base de datos:
+```bash
+python ./manage.py makemigrations
+```
+
+5. Arrancar el servidor/desplegarlo finalmente:
+```bash
+python ./manage.py runserver 0:8000
+```
+
+* DOCKER
+Su uso es similar con respecto al despliegue en local, con la diferencia que este podría ser exportado en un futuro ante servicios cloud como los que ofrecen Amazon Web Services o Google Cloud Platform como alternativa a Heroku.
+Para realizar el despligue basta simplemente con situarnos sobre la ruta base de decide y usar los siguientes comandos:
+```bash
+# moverse a la carpeta de docker
+cd docker
+
+# crea la imagen de docker y la lanza
+docker-compose up -d
+
+# para el contenedor
+docker-compose down
+```
+
+* HEROKU
+Se usará integración contínua sobre Heroku y Travis para realizar despliegues en la nube, haciéndose de manera automática sobre la rama master.
+
 ___
 # Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
