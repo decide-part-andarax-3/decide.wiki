@@ -479,7 +479,7 @@ Acerca de este punto, consideramos su importancia ya que indubitablemente muestr
 ___
 # Gestión de liberaciones, despliegue y entregas
 
-LIBERACIONES Y ENTREGAS
+**LIBERACIONES Y ENTREGAS**
 Usando el modelo de un desarrollo continuo tal y como se ha explicado anteriormente, se va a definir la liberación como una versión completamente funcional del código, la cuál va a hacerse pública. Estas liberaciones se realizarán con una anterioridad de hasta 2 días como máximo antes de las entregas a realizar.
 Para realizar versionado, debemos de tener en cuenta que la rama “develop” es la que se va a ir desarrollando el código de manera constante a lo largo del proceso de desarrollo, y justo cuando vaya a producirse la liberación, esta rama se juntará con la rama “master”, y se creará una nueva release asociada. 
 
@@ -502,7 +502,8 @@ Por otra parte, dado que actualmente somos estudiantes y estamos bajo la jurisdi
 * Uso de licencia heredada de la base de decide, permitiendo que no haga falta solicitar cambiar de licencia a los autores de dicha base de licencia AGPLv3. Además, esta licencia es similar a la licencia GPL (por no decir la que más se usa en el mundo del software libre), pero con un ligero cambio en una cláusula que obliga a distribuir el software si este se ejecuta para ofrecer servicios a través de una red.
 * Exime a los desarrolladores de garantías y de responsabilidad.
 
-DESPLIEGUES
+
+**DESPLIEGUES**
 En cuanto al despliegue, se realizará de 3 formas distintas en función del uso que se vaya a usar:
 * LOCAL
 Se usará principalmente para visualizar el funcionamiento del sistema web a desarrollar de manera que los desarrolladores puedan observar sus cambios sin necesidad de que esté subido en el cloud. Como prerrequisito es necesario que esté instalados los complementos/programas indicados en el “requirements.txt” y tener configurada la base de datos, así como el respectivo “local_settings.py” perfectamente configurado como se ha explicado previamente.
