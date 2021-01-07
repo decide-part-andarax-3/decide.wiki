@@ -479,7 +479,7 @@ Acerca de este punto, consideramos su importancia ya que indubitablemente muestr
 ___
 # Gestión de liberaciones, despliegue y entregas
 
-**LIBERACIONES Y ENTREGAS**
+## LIBERACIONES Y ENTREGAS
 Usando el modelo de un desarrollo continuo tal y como se ha explicado anteriormente, se va a definir la liberación como una versión completamente funcional del código, la cuál va a hacerse pública. Estas liberaciones se realizarán con una anterioridad de hasta 2 días como máximo antes de las entregas a realizar.
 Para realizar versionado, debemos de tener en cuenta que la rama “develop” es la que se va a ir desarrollando el código de manera constante a lo largo del proceso de desarrollo, y justo cuando vaya a producirse la liberación, esta rama se juntará con la rama “master”, y se creará una nueva release asociada. 
 
@@ -503,9 +503,10 @@ Por otra parte, dado que actualmente somos estudiantes y estamos bajo la jurisdi
 * Exime a los desarrolladores de garantías y de responsabilidad.
 
 
-**DESPLIEGUES**
+## DESPLIEGUES
 En cuanto al despliegue, se realizará de 3 formas distintas en función del uso que se vaya a usar:
-* LOCAL
+
+### LOCAL
 Se usará principalmente para visualizar el funcionamiento del sistema web a desarrollar de manera que los desarrolladores puedan observar sus cambios sin necesidad de que esté subido en el cloud. Como prerrequisito es necesario que esté instalados los complementos/programas indicados en el “requirements.txt” y tener configurada la base de datos, así como el respectivo “local_settings.py” perfectamente configurado como se ha explicado previamente.
 Para desplegarlo de manera local es necesario que se sigan los siguientes pasos:
 1. Inicializar el entorno de Python, una vez nos encontramos sobre la raíz (si no se encuentra en raíz usaremos “cd $” o “cd” para regresar a la raíz):
@@ -533,7 +534,7 @@ python ./manage.py makemigrations
 python ./manage.py runserver 0:8000
 ```
 
-* DOCKER
+### DOCKER
 Su uso es similar con respecto al despliegue en local, con la diferencia que este podría ser exportado en un futuro ante servicios cloud como los que ofrecen Amazon Web Services o Google Cloud Platform como alternativa a Heroku.
 Para realizar el despligue basta simplemente con situarnos sobre la ruta base de decide y usar los siguientes comandos:
 ```bash
@@ -547,7 +548,7 @@ docker-compose up -d
 docker-compose down
 ```
 
-* HEROKU
+### HEROKU
 Se usará integración contínua sobre Heroku y Travis para realizar despliegues en la nube, haciéndose de manera automática sobre la rama master.
 
 ___
