@@ -99,7 +99,55 @@ De igual forma, se han realizado colaboraciones entre los equipos de desarrollo 
 ___
 # Descripción del sistema
 
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+El sistema _Decide Part Andarax_ se basa en una aplicación de votaciones, donde unos usuarios proponen unas preguntas al público y otros usuarios las responden aportando su propia opinión. Las votaciones pueden abrirse y cerrarse cuando el propietario lo desee y posteriormente se puede hacer un recuento de los resultados.
+
+El funcionamiento del sistema se basa en el uso de módulos o aplicaciones interrelacionadas entre sí. Dichos módulos están desarrollados en el _framework_ de Django. La aplicación se ha diseñado principalmente en lenguaje de programación Python. También se usa JavaScript en el procesado de vistas, y HTML como lenguaje de marcado.
+
+Los diferentes módulos que componen la aplicación son los siguientes:
+* Autenticación: Permite el registro de nuevos usuarios, así como el acceso a la aplicación y a las votaciones.
+* Base: Este módulo contiene información básica del modelo de la base de datos como las claves y las autenticaciones de votación.	
+* Cabina: Con esta aplicación se pueden realizar los votos en la aplicación, accediendo a las votaciones mediante un enlace.
+* Censo: Los censos permiten determinar qué usuarios pueden votar en determinadas votaciones y quienes no.
+* Gateway: Un módulo que ofrece un servicio de API de la aplicación de Decide.
+* Mixnet: Aplicación que ofrece servicios de encriptado y desencriptado de votos, para mantener los votantes en el anonimato.
+* Post-procesado: Permite realizar un recuento de los votos para obtener los resultados finales de una votación.
+* Almacenamiento: Aquí se mantienen guardados todos los votos de la aplicación.
+* Visualización: Este módulo ofrece una representación de los votos en una tabla, para saber la opción ganadora.
+* Votación: Contiene la información relativa a las votaciones y a las preguntas que se realizan en ellas.
+
+Cada módulo de los descritos anteriormente se encuentra en una carpeta diferente del proyecto, que es como se suelen desarrollar las aplicaciones en Django.
+
+El funcionamiento de Decide se centra principalmente en el módulo de votación, que permite crearlas, modificarlas y recolectar los resultados, con la ayuda de los demás módulos. Mediante una cuenta de administrador se pueden consultar todos los elementos existentes en la base de datos (preguntas, autenticaciones, usuarios, votaciones, censos, etc.), así como crearlos, editarlos y eliminarlos. Un administrador puede dar permisos a otros usuarios para realizar dichas acciones.
+
+La relación entre los distintos componentes del sistema se puede describir explicando el ciclo de creación de una votación. Este proceso, que constituye uno de los servicios principales de Decide, se describe a continuación.
+
+Cuando un usuario se ha registrado, y tiene los permisos suficientes, puede crear una autenticación. Las autenticaciones sirven para alojar la votación en una URL proporcionada por el usuario.
+
+Una vez obtenida una autenticación, se debe crear una pregunta. Las preguntas son los elementos que se muestran en las votaciones y que deben responder los demás usuarios. Posee una cuestión en la que opinar, y tres o más opciones a elegir. Con estos dos elementos, es posible crear una votación, que no es más que un contenedor de la pregunta para que el usuario decida cuándo hacerla disponible para los votantes. Esto hace posible que una misma pregunta pueda ser reutilizada en diferentes votaciones.
+
+Cuando la votación ha sido iniciada, se puede acceder a ella desde la cabina. Consiste en una URL que contiene el ID de la votación, por lo que debe proporcionarla el creador de la misma. No obstante, no todos los votantes pueden dar su opinión en una pregunta. Deben existir censos, que relacionan una votación con un usuario, de forma que tiene permisos para votar. Esto debe establecerlo el creador de la votación.
+
+Si se considera que ya han votado suficientes personas, o que ha transcurrido el tiempo suficiente, el usuario que creó la votación puede cerrarla para que no puedan responder más votantes. Sólo cuando se ha cerrado la votación se puede hacer un recuento de los resultados.
+
+El recuento de los resultados, una vez procesados, se pueden comprobar en el visualizador. Al igual que la cabina, se necesita el ID para acceder a los resultados. En esta vista se muestra el total de votos de cada opción disponible en la pregunta seleccionada.
+
+Como resumen del funcionamiento de los distintos módulos:
+
+* El módulo de autenticación es necesario para que los usuarios accedan al sistema, creen votaciones y voten.
+* Las votaciones precisan de una pregunta, incluida en el módulo de votaciones, y una autenticación. Por tanto, el proceso de creación requiere el módulo base.
+* Para establecer quién puede o no votar, se necesita el módulo de censos, y así determinar los votantes objetivo.
+* Las votaciones, una vez abiertas, hacen uso del módulo de cabina para recibir las respuestas de los votantes.
+* Para el recuento de resultados, el sistema hace uso de la aplicación de post-procesado. Después, se guarda la información de los mismos en el sistema con el módulo de almacenamiento.
+* Finalmente, para la representación de los resultados, se usa el módulo de visualización de votos.
+
+El equipo de proyecto ha desarrollado funcionalidades adicionales a la aplicación, que se han integrado una vez diseñadas las pruebas correspondientes. Dichos cambios son:
+
+* **Creaciones de preguntas Sí/No**: Se ha implementado un sistema simple de votaciones con dos respuestas, una afirmativa y otra negativa, para preguntas que requieran menos de tres opciones. Para ello, debe marcar la checkbox correspondiente en el formulario de creación de una pregunta. De esta forma, el usuario no tiene que ocuparse de diseñar las respuestas.
+* **Orden de preferencia en una votación**: Se han implementado un tipo de votación que permite ordenar las respuestas de una pregunta por orden de preferencia. No obstante, esta implementación se ha diseñado en el módulo de votaciones, por lo que sólo es accesible desde el panel de administración. Para votar con este sistema el equipo encargado del módulo de cabina debe implementar dicho cambio.
+* **URL de votación personalizable**: A la hora de crear una votación, se puede especificar una cadena de texto que se utilizará para acceder a la votación mediante la URL, en lugar de usar el ID. Dicho enlace es "/booth/url/{link}", donde _link_ es la cadena de texto introducida.
+* **Almacenado y compresión de resultado de los votos**: Cuando una votación se cierra y se realiza un recuento de los votos, se genera automáticamente un archivo de texto con los resultados, comprimido en un fichero con extensión _.tar_. Si se hace un recuento de varias votaciones simultáneamente, el archivo de texto de cada votación se incluirá en el fichero. Se encuentra en el directorio del módulo de votaciones, en una carpeta llamada _results_.
+
+Estos cambios se han realizado en el módulo de votaciones, del cual se encarga este equipo de proyecto. Para consultar las modificaciones realizadas en otros módulos, consulte el apartado [Integración con otros equipos](#integración-con-otros-equipos) de esta sección.
 ___
 # Visión global del proceso de desarrollo
 
