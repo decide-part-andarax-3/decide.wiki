@@ -553,7 +553,7 @@ Se usará integración contínua sobre Heroku y Travis para realizar despliegues
 
 ___
 # Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Dado que todas las preguntas y votos son con un usuario registrado, proponemos permitir una opción que permita realizar un voto sin necesidad de estar registrado. Esto lo vemos algo indispensable porque puede ayudar a diversos alumnos y/o profesores a realizar encuestas a otras personas ajenas al entorno estudiantil, por ejemplo de trabajos de investigación.
 ___
 
 # Conclusiones y trabajo futuro
