@@ -20,11 +20,11 @@ Este es un documento en el que se mostrarán las decisiones importantes realizad
 
 # **Resumen de total de reuniones empleadas en el equipo**
 
-* Total de reuniones: 4
+* Total de reuniones: 5
 * Total de reuniones presenciales: 0
-* Total de reuniones virtuales: 4
+* Total de reuniones virtuales: 5
 * Total de tiempo empleado en reuniones presenciales: 0
-* Total de tiempo empleado en reuniones virtuales: 3 horas y 15 minutos
+* Total de tiempo empleado en reuniones virtuales: 5 horas y 35 minutos
 
 Hasta que las restricciones sanitarias lo permitan, las reuniones permanecerán únicamente en formato online.
 
@@ -35,7 +35,7 @@ Hasta que las restricciones sanitarias lo permitan, las reuniones permanecerán 
 * Asistentes: María Laso Escot, Fco. Javier González Lugo, Alfonso González Fernández, Javier Solís García, Rafael Salas Castizo y Antonio Rosado Barrera.
 * Acuerdos tomados:
   * Acuerdo 2020-01-01: Se establece el nombre del equipo como "decide-part-andarax-postprocesado".
-  * Acuerdo 2020-01-02: Se establecen Rafael Salas Castizo y María Laso Escot como coordinadores.
+  * Acuerdo 2020-01-02: Se establecen Fco. Javier González Lugo y María Laso Escot como coordinadores.
   * Acuerdo 2020-01-03: Se establecen Whatsapp y Discord como los medios de comunicación entre los miembros del equipo.
   * Acuerdo 2020-01-04: Se han establecido una serie de criterios de calidad para el trabajo entregado por cada miembro. 
   * Acuerdo 2020-01-05: Se han establecido una serie de posibles conflictos y su correspondiente respuesta. 
@@ -53,15 +53,19 @@ Hasta que las restricciones sanitarias lo permitan, las reuniones permanecerán 
 
 * Asistentes: María Laso Escot, Fco. Javier González Lugo, Alfonso González Fernández, Javier Solís García, Rafael Salas Castizo y Antonio Rosado Barrera.
 * Acuerdos tomados:
-  * Acuerdo 2020-01-01: Se establece el reparto de tareas a realizar en el incremento por miembro del equipo.
+  * Acuerdo 2020-03-01: Se establece el reparto de tareas a realizar en el incremento por miembro del equipo.
 
 ## **ACTA 2020-04**
 
 * Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Julia Soult Toscano, Fco. Javier González Lugo, María Laso Escot y Juan Noguerol Tirado.
 * Acuerdos tomados:
-  * Acuerdo 2020-01-01: Se establece el formato a seguir para subir cambios al repositorio.
-  * Acuerdo 2020-01-02: Se establece crear una única rama "develop" para el trabajo.
+  * Acuerdo 2020-04-01: Se establece el formato a seguir para subir cambios al repositorio.
+  * Acuerdo 2020-04-02: Se establece crear una única rama "develop" para el trabajo.
 
+## **ACTA 2021-05**
 
+* Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Antonio Suárez Bono, Javier Navarro Pliego, Fco. Javier González Lugo y María Laso Escot
+* Acuerdos tomados:
+  * Acuerdo 2021-05-01: Se realiza un acuerdo para realizar el traslado del repositorio a la organización decide-part-andarax-2, con el fin de restablecer el servicio de la herramienta Travis CI.
 
 
