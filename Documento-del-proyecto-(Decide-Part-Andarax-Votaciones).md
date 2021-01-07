@@ -52,7 +52,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Arellano Martínez, Daniel] | 65 | [12][commits danaremar] | 327 | 12 | [9][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [8](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
 [Noguerol Tirado, Juan] | 69 | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
-[Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [9][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
+[Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [8][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 61 | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
 [Vázquez Zambrano, Javier] | 63 | [22][commits javvazzam]| 411 | 5 | [6][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
 **TOTAL** | tHH  | tXX | tYY | tZZ | [tII][issues equipo] | Descripción breve
