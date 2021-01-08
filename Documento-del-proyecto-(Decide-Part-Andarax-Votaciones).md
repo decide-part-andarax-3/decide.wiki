@@ -38,7 +38,7 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 
 Con estos incrementos funcionales se pretende agregar valor, además de funcionalidades adicionales para la creación de votaciones, ya que se agregan varios elementos nuevos a las votaciones y su configuración para que las votaciones sean más personalizables y den una mayor información a los usuarios y al administrador.
 
-El desarrollo viene acompañado de pruebas para verificar el correcto funcionamiento de la nueva funcionalidad. Así mismo, el proyecto está integrado con [Travis CI](https://travis-ci.com/github/decide-part-andarax/decide) y [Codacy](https://app.codacy.com/gh/decide-part-andarax/decide/dashboard) para automatizar la ejecución de pruebas de la aplicación y mejorar la calidad del código respectivamente.
+El desarrollo viene acompañado de pruebas para verificar el correcto funcionamiento de la nueva funcionalidad. Así mismo, el proyecto está integrado con [Travis CI](https://travis-ci.com/github/decide-part-andarax-2/decide) y [Codacy](https://app.codacy.com/gh/decide-part-andarax-2/decide/dashboard) para automatizar la ejecución de pruebas de la aplicación y mejorar la calidad del código respectivamente.
 
 Para disponer de un código  conciso y con una probabilidad de errores baja, se ha utilizado la metodología _Pair Programming_, de forma que, en grupos formados por dos personas del equipo, hemos desarrollado el código. Se ha trabajado a través de sesiones mediante la herramienta Live Share de Visual Studio Code con el objetivo de poder compartir el código, y compartiendo pantalla para visualizar al mismo tiempo los resultados en el entorno ejecutado. Por lo tanto, se considera que la carga de trabajo ha sido la misma para cada miembro de la pareja (independientemente de quién haya hecho cada commit). De esta forma, el código escrito queda supervisado y estructurado por una segunda opinión. Las parejas formadas por el módulo de votaciones son las que siguen:
 * Daniel Arellano Martínez y José Manuel Sánchez Ruiz
@@ -50,8 +50,8 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 65 | [12][commits danaremar] | 327 | 12 | [9][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
-[Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [8](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
-[Noguerol Tirado, Juan] | 69 | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
+[Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [8][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
+[Noguerol Tirado, Juan] | 69 | [14][commits juanogtir] | 379 | 7 | [6][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [8][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 61 | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
 [Vázquez Zambrano, Javier] | 63 | [22][commits javvazzam]| 411 | 5 | [6][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
@@ -64,20 +64,20 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Sánchez Saavedra, Alejandro]:https://github.com/alesansaa
 [Vázquez Zambrano, Javier]:https://github.com/javvazzam
 
-[commits danaremar]:https://github.com/decide-part-andarax/decide/commits/develop?author=danaremar
-[commits edubotdom]:https://github.com/decide-part-andarax/decide/commits/develop?author=edubotdom
-[commits juanogtir]:https://github.com/decide-part-andarax/decide/commits/develop?author=juanogtir
-[commits jossanrui5]:https://github.com/decide-part-andarax/decide/commits/develop?author=jossanrui5
-[commits alesansaa]:https://github.com/decide-part-andarax/decide/commits/develop?author=alesansaa
-[commits javvazzam]:https://github.com/decide-part-andarax/decide/commits/develop?author=javvazzam
+[commits danaremar]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=danaremar
+[commits edubotdom]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=edubotdom
+[commits juanogtir]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=juanogtir
+[commits jossanrui5]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=jossanrui5
+[commits alesansaa]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=alesansaa
+[commits javvazzam]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=javvazzam
 
-[issues danaremar]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Adanaremar
-[issues edubotdom]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Aedubotdom
-[issues juanogtir]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajuanogtir
-[issues jossanrui5]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajossanrui5
-[issues alesansaa]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Aalesansaa
-[issues javvazzam]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+assignee%3Ajavvazzam
-[issues equipo]:https://github.com/decide-part-andarax/decide/issues?q=is%3Aissue+project%3Adecide-part-andarax%2Fdecide%2F4+
+[issues danaremar]:https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Adanaremar
+[issues edubotdom]:https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Aedubotdom
+[issues juanogtir]:https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Ajuanogtir
+[issues jossanrui5]:https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Ajossanrui5
+[issues alesansaa]:https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Aalesansaa
+[issues javvazzam]:https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Ajavvazzam
+[issues equipo]:https://github.com/decide-part-andarax-2/decide/issues?q=project%3Adecide-part-andarax-2%2Fdecide%2F4+
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
@@ -90,8 +90,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 
 ## Integración con otros equipos
 En el módulo de votaciones nos hemos integrado con los siguientes módulos:
-* [Decide-Part-Andarax-Autenticación](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Autenticación))
-* [Decide-Part-Andarax-Postprocesado](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Post-Procesado))
+* [Decide-Part-Andarax-Autenticación](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Autenticación))
+* [Decide-Part-Andarax-Postprocesado](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Post-Procesado))
 
 Esta integración resulta en la compartición de un repositorio común, usando técnicas de gestión del código fuente que se explicarán más adelante. Esta integración fue previamente acordada para trabajar en conjunto y tener relación con los módulos más relacionados con el nuestro de votación. Debido a las nulas posibilidades de reuniones presenciales, se han llevado a cabo conferencias entre varios miembros de cada módulo para llegar a los acuerdos necesarios para la integración, como las tecnologías a usar para la comunicación y la forma de gestionar el repositorio común.
 
@@ -194,7 +194,7 @@ Es necesario instalar postgres y git, junto con su configuración:
 `git config --global user.name "user_name"`
 `git config --global user.email email@domain.com`
 
-Para la descarga del proyecto desde el repositorio de GitHub, debemos ejecutar el comando `git clone https://github.com/decide-part-andarax/decide.git`. Se recomienda crear el entorno virtual en la misma ruta donde se clone el repositorio.
+Para la descarga del proyecto desde el repositorio de GitHub, debemos ejecutar el comando `git clone https://github.com/decide-part-andarax-2/decide.git`. Se recomienda crear el entorno virtual en la misma ruta donde se clone el repositorio.
 
 Abriendo una terminal, y cambiando al entorno virtual, vamos a proceder a instalar los requisitos con `pip install -r requirements.txt` dentro de la carpeta del proyecto Decide.
 Lo siguiente será configurar el usuario y base de datos que se usará en Decide. 
@@ -312,10 +312,10 @@ sudo usermod -aG docker $USER
 # Probamos que fundiona con:
 docker run hello-world
 ```
-Para desplegar decide, ejecutaremos el comando `docker compose-up` en el directorio [docker](https://github.com/decide-part-andarax/decide/tree/master/docker), donde se encuentra el Dockerfile necesario para construir el contenedor.
+Para desplegar decide, ejecutaremos el comando `docker compose-up` en el directorio [docker](https://github.com/decide-part-andarax-2/decide/tree/master/docker), donde se encuentra el Dockerfile necesario para construir el contenedor.
 
 ### Entorno de máquinas virtuales
-Para ejecutar la aplicación en una máquina virtual, en la carpeta [vagrant](https://github.com/decide-part-andarax/decide/tree/master/vagrant) tenemos el archivo VagrantFile que creará dicha máquina.
+Para ejecutar la aplicación en una máquina virtual, en la carpeta [vagrant](https://github.com/decide-part-andarax-2/decide/tree/master/vagrant) tenemos el archivo VagrantFile que creará dicha máquina.
 Primero instalamos vagrant:
 ```bash
 sudo apt update
@@ -349,7 +349,7 @@ Para que se trate de una incidencia interna, el fallo, error, o bug encontrado d
 
 3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto correctamente. Una vez hecho esto, dejará el estado de la issue a Done y la cerrará.
 
-La siguiente [incidencia](https://github.com/decide-part-andarax/decide/issues/86) refleja el proceso seguido para la gestión de incidencias internas aquí descrito. Cada vez que se realizaba un recuento de votos se almacena un archivo .tar dentro del módulo de votings; además este archivo no estaba añadido a gitignore para no subirlo al repositorio. Por tanto se requería cambiar la ruta en la que se generaba este archivo y añadir dicha ruta a gitignore para ordenar de forma correcta el proyecto y no subir archivos innecesarios. Se comprobó que finalmente que se realizó todo lo necesario y se cerró la issue.
+La siguiente [incidencia](https://github.com/decide-part-andarax-2/decide/issues/86) refleja el proceso seguido para la gestión de incidencias internas aquí descrito. Cada vez que se realizaba un recuento de votos se almacena un archivo .tar dentro del módulo de votings; además este archivo no estaba añadido a gitignore para no subirlo al repositorio. Por tanto se requería cambiar la ruta en la que se generaba este archivo y añadir dicha ruta a gitignore para ordenar de forma correcta el proyecto y no subir archivos innecesarios. Se comprobó que finalmente que se realizó todo lo necesario y se cerró la issue.
 
 * Gestión de incidencias externas
 
@@ -369,7 +369,7 @@ El proceso seguido para las incidencias externas será compartido por los dos m�
 
 3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto y finalmente la cerrará.
 
-En el siguiente [enlace](https://github.com/decide-part-andarax/decide/issues/67) se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
+En el siguiente [enlace](https://github.com/decide-part-andarax-2/decide/issues/67) se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
 ___
 # Gestión del código fuente
 
@@ -379,13 +379,13 @@ En primer lugar, destacamos que varias decisiones se han tomado de forma conjunt
 
 En el repositorio existe una rama master y una rama develop comunes para todos los grupos. La rama develop solo será usada para subir cambios realizados que estén completos, una vez que los encargados de estos cambios comprueben su correcto funcionamiento. Los pull request a esta rama pueden hacerse una vez terminado el desarrollo e implementada la funcionalidad o, si ningún miembro a parte de los encargados de dicha funcionalidad necesita ese código, se puede hacer pull request una vez esté también terminadas las pruebas correspondientes. Aquí tenemos algunos ejemplos de pull requests a la rama develop, en los que se muestran los dos casos mencionados anteriormente:
 
-[Pull requests de funcionalidad](https://github.com/decide-part-andarax/decide/pull/15)
+[Pull requests de funcionalidad](https://github.com/decide-part-andarax-2/decide/pull/15)
 
-[Pull requests con pruebas](https://github.com/decide-part-andarax/decide/pull/78)
+[Pull requests con pruebas](https://github.com/decide-part-andarax-2/decide/pull/78)
 
 De forma excepcional y siempre que sea con el fin de corregir algún error, se pueden hacer commit directamente a develop, como el que presentamos a continuación:
 
-[Commit de corrección de errores](https://github.com/decide-part-andarax/decide/commit/2e1bc99cbc9c64a8f61c6795173bdc9e9c4eae63)
+[Commit de corrección de errores](https://github.com/decide-part-andarax-2/decide/commit/2e1bc99cbc9c64a8f61c6795173bdc9e9c4eae63)
 
 La rama master solo podrá ser usado por un coordinador de alguno de los grupos, siempre y cuando se consulte con anterioridad al resto de grupos. Se deberá informar de qué se quiere introducir en la rama master y con que fin. Se hará solo cuando sea necesario y deberá ser aprobado por todos los grupos.
 
@@ -395,11 +395,11 @@ Las ramas deben tener un nombre descriptivo, que incluya el nombre del módulo a
 
 Aquí tenemos ejemplos de algunas ramas:
 
-[Rama de URL configurable, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-url)
+[Rama de URL configurable, módulo de voting]( https://github.com/decide-part-andarax-2/decide/tree/voting-url)
 
-[Rama de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-ordering)
+[Rama de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax-2/decide/tree/voting-ordering)
 
-[Rama de test de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax/decide/tree/voting-ordering_tests)
+[Rama de test de preguntas con opciones de orden, módulo de voting]( https://github.com/decide-part-andarax-2/decide/tree/voting-ordering_tests)
 
 A las ramas creadas para el desarrollo de código, se hará commit siempre que los encargados de dicha rama estimen necesario, manteniendo cierta constancia en estos. Es decir, cada vez que se termine la implementación de un cambio en el código y se compruebe su correcto funcionamiento, este deberá ser subido a la rama correspondiente.
 
