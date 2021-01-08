@@ -51,7 +51,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 65 | [12][commits danaremar] | 327 | 12 | [9][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [8](https://github.com/decide-part-andarax/decide/issues?q=assignee%3Aedubotdom) | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
-[Noguerol Tirado, Juan] | 69 | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas y validaciones
+[Noguerol Tirado, Juan] | 69 | [11][commits juanogtir] | 240 | 7 | [5][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [8][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 61 | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
 [Vázquez Zambrano, Javier] | 63 | [22][commits javvazzam]| 411 | 5 | [6][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
@@ -95,7 +95,7 @@ En el módulo de votaciones nos hemos integrado con los siguientes módulos:
 
 Esta integración resulta en la compartición de un repositorio común, usando técnicas de gestión del código fuente que se explicarán más adelante. Esta integración fue previamente acordada para trabajar en conjunto y tener relación con los módulos más relacionados con el nuestro de votación. Debido a las nulas posibilidades de reuniones presenciales, se han llevado a cabo conferencias entre varios miembros de cada módulo para llegar a los acuerdos necesarios para la integración, como las tecnologías a usar para la comunicación y la forma de gestionar el repositorio común.
 
-De igual forma, se han realizado colaboraciones entre los equipos de desarrollo para realizar integraciones de funcionalidades que pudiesen aportar valor a la aplicación, ya que por separado tenían un sentido, pero integrándolas cobran aún más y las hacen más útiles. Un ejemplo, es la integración que se ha producido entre nuestro equipo y el de postprocesado, para realizar la integración de la funcionalidad de ordenar votaciones con el postprocesado de Borda.
+De igual forma, se han realizado colaboraciones entre los equipos de desarrollo para realizar integraciones de funcionalidades que pudiesen aportar valor a la aplicación, ya que por separado tenían un sentido, pero integrándolas cobran aún más y las hacen más útiles. Un ejemplo, es la integración que se ha producido entre nuestro equipo y el de postprocesado, para realizar la integración de la funcionalidad de ordenar votaciones con el postprocesado de Borda. De forma paralela, también se han coordinado los equipos de votación y postprocesado para decidir definir previamente el tipo de recuento que usará una votación.
 ___
 # Descripción del sistema
 
