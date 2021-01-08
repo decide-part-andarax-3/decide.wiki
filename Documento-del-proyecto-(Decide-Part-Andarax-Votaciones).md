@@ -50,7 +50,7 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 65 | [12][commits danaremar] | 327 | 12 | [9][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
-[Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [8][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
+[Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [9][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
 [Noguerol Tirado, Juan] | 69 | [14][commits juanogtir] | 379 | 7 | [6][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [8][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 61 | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
