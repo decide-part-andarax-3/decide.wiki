@@ -82,7 +82,16 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Soult Toscano, Julia](https://github.com/julsoutos) | 66 | 35 | 331 | 9 | 11 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII 
 
+Para contabilizar los commits y las líneas de código exactas se han utilizado los siguientes comandos en consola:
+```
+git shortlog -s -n --all : Para contar los commits por usuario.
+git ls-files -z | xargs -0n1 git blame -w | perl -n -e '/^.*\((.*?)\s*[\d]{4}/; print $1,"\n"' | sort -f | uniq -c | sort -n : Para contar las líneas de código por usuario.
+```
+
+El resto de indicadores (horas, pruebas e issues) se han contabilizado de forma manual.
+
 A la vista de los resultados de la tabla anterior, cabe comentar que como hay parejas que han trabajado de forma simultánea (Pablo y Julia), el número de pruebas y líneas de código se han sumado las de ambos y luego dividido entre dos, porque se han elaborado conjuntamente. Otras parejas han trabajado de forma equitativa pero no simultánea y por tanto cada uno tiene sus propios datos.
+
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
