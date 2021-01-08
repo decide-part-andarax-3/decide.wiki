@@ -79,22 +79,22 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y Autenticación de dos factores 
 [Suárez Bono, Antonio](https://github.com/antsuabon) | 67 | 21 | 381 | 14 | 9 | Autenticación mediante correo electrónico y Autenticación de dos factores
 [Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 66 | 28 | 331 | 9 | 8 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
-[Soult Toscano, Julia](https://github.com/julsoutos) | 66 | 35 | 331 | 9 | 11 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
+[Soult Toscano, Julia](https://github.com/julsoutos) | 66 | 35 | 331 | 9 | 10 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII 
 
 Para comprobar los commits (de forma detallada) e issues de cada miembro, podemos acceder a estos enlaces:
 * [Commits Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/commits/develop?author=jesgamlar)
-* [Issues Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+assignee%3Ajesgamlar)
+* [Issues Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajesgamlar)
 * [Commits Julián Gómez Rodríguez](https://github.com/decide-part-andarax-2/decide/commits/develop?author=JulianGR)
-* [Issues Julián Gómez Rodríguez ](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+assignee%3AJulianGR)
+* [Issues Julián Gómez Rodríguez ](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3AJulianGR)
 * [Commits Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/commits/develop?author=javnavpli)
-* [Issues Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+assignee%3Ajavnavpli) 
+* [Issues Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajavnavpli) 
 * [Commits Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/commits/develop?author=antsuabon)
-* [Issues Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+assignee%3Aantsuabon)
+* [Issues Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Aantsuabon)
 * [Commits Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/commits/develop?author=PabloRodriguezGarrido11)
-* [Issues Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+assignee%3APabloRodriguezGarrido11)
+* [Issues Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3APabloRodriguezGarrido11)
 * [Commits Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/commits/develop?author=julsoutos)
-* [Issues Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+assignee%3Ajulsoutos)
+* [Issues Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajulsoutos)
 
 Para contabilizar los commits y las líneas de código exactas se han utilizado los siguientes comandos en consola:
 ```
