@@ -53,8 +53,8 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Botía Domingo, Eduardo Miguel] | 71 | [22][commits edubotdom]| 420 | 6 | [9][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
 [Noguerol Tirado, Juan] | 69 | [14][commits juanogtir] | 379 | 7 | [6][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [8][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
-[Sánchez Saavedra, Alejandro] | 61 | [22][commits alesansaa]| 411 | 5 | [II][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
-[Vázquez Zambrano, Javier] | 63 | [22][commits javvazzam]| 411 | 5 | [6][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
+[Sánchez Saavedra, Alejandro] | 63 | [16][commits alesansaa]| 235 | 7 | [10][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
+[Vázquez Zambrano, Javier] | 66 | [19][commits javvazzam]| 353 | 8 | [13][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
 **TOTAL** | tHH  | tXX | tYY | tZZ | [tII][issues equipo] | Descripción breve
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
