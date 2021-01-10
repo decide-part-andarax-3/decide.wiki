@@ -75,7 +75,7 @@ Para cumplir con las normas del proyecto, cada pareja ha implementado dos increm
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Gámez Larrad, Jesús](https://github.com/jesgamlar) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
-[Gómez Rodríguez, Julián](https://github.com/JulianGR) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
+[Gómez Rodríguez, Julián](https://github.com/JulianGR) | 69 | 25 | 305 | 3 | 6 | Autenticación mediante Facebook y Autenticación mediante Google. 
 [Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y Autenticación de dos factores 
 [Suárez Bono, Antonio](https://github.com/antsuabon) | 67 | 21 | 381 | 14 | 9 | Autenticación mediante correo electrónico y Autenticación de dos factores
 [Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 66 | 28 | 331 | 9 | 8 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
