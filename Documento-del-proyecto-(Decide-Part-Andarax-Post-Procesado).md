@@ -10,6 +10,7 @@ De forma resumida podemos establecer que nuestro incremento consiste en:
 * **Aplicar el algoritmo de mayoría absoluta**: consiste en un algoritmo el cual nos devuelve el ganador de una votación si alguna de las opciones posee más del 50% de los votos.
 * **Aplicar el algoritmo de mayoría relativa**: se trata de una versión más compleja del algoritmo previo, la diferencia es que es capaz de ir eliminando las opciones menos votadas y de descontar sus votos del total, quedándonos al final la opción con más de l 50% de los votos.
 * Soportar diferentes tipos de votación: lograr que el módulo de postprocesado sea capaz de procesar distintas votaciones, haciendo uso de los diversos algoritmos previos demostrando su versatilidad. 
+* **Aplicar el algoritmo de Webster**: se trata de una versión similar al algoritmo de dhont, la diferencia es que los divisores utilizados en esye caso son impares. Este método está diseñado para disminuir la función de prioridad de los partidos con más votos a medida que consiguen escaños, de una manera más drástica que en el caso de los divisores naturales. El método tiende a favorecer a los partidos con menor número de votantes.
 
 Establecer que nuestro objetivo final es ofrecer un módulo de post procesado lo más versátil posible para que los equipos que trabajen con el módulo de votación, cuenten con numerosas opciones para crear diversas votaciones.
 
@@ -25,7 +26,8 @@ Para entrar en más detalle respecto a los incrementos realizados por el resto d
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 7 | YY | 2 | 4 | Implementación de algoritmo de recuento borda y una prueba 
+[González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 7 | YY | 2 | 4 | Implementación de algoritmo de recuento borda y una prueba
+[Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 9 | YY | 5 | 5 | Implementación de algoritmo de webster y recuento de borda, e implementación de pruebas
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
@@ -62,7 +64,9 @@ El algoritmo de recuento borda es un sistema de proceso electoral en el que las 
 
 Sobre la implementación del algoritmo de recuento borda se encuentra en la función con su mismo nombre. Para acceder a esta función, el parámetro "type" del "data" debe ser "BORDA" y la longitud del parámetro "order_options", que es donde se encuentras los resultados de las votaciones, tiene que ser mayor que 0. El método "borda(self, order_options)" recibe como parámetro esas opciones ordenadas que contiene una lista de diccionarios con los nombres, identificadores, posición y votos para cada opción, es decir, con 3 opciones recibiríamos 3*3 líneas en order_options. Por tanto, para dar el resultado, haremos que solo aparezcan una ocurrencia por opción, de manera que para 3 opciones, tengamos 3 líneas en la salida, una por opción. Para calcular las puntuaciones vamos a explicarlo con la "Opción1", y será aplicable al resto de opciones. Se multiplicarán los votos de Opción1 en primera posición (es decir, el número de personas que lo han puesto en primera posición) por n, siendo n el número total de opciones. A ese número obtenido se le sumará los votos de Opción1 en segunda posición multiplicados por n-1, y así sucesivamente. La puntuación final de cada opción se almacena en la variable "postproc" que añadimos al diccionario. Para la salida, ordenaremos las opciones de mayor a menor atendiendo a esa nueva variable. 
 
+El algoritmo de Webster es un método similar al de d'Hont, varía en los divisores que emplea al asignar escaños, este algoritmo hace uso de divisores impares a diferencia del algoritmo de d'Hont. Este método está diseñado para disminuir la función de prioridad de los partidos con más votos a medida que consiguen escaños, de una manera más drástica que en el caso de los divisores naturales. El método tiende a favorecer a los partidos con menor número de votantes. Para conocer más sobre el método Webster pinche: [aquí](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB).
 
+En cuanto a su implementación, se encuentra en la función webster(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo repartirá los escaños según los pasos definidos en el algoritmo de [Webster](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB), y una vez obtenidos los resultados, el algoritmo responderá con un una lista de diccionarios, en la que vendrán las opciones por el número de escaños obtenidos. El diccionario de cada opción contendrá su nombre, su número, el número de votos y el número de escaños obtenidos, que estará definido en la variable 'postproc'.
 
 Cambios que se han desarrollado para el proyecto:
 
@@ -75,6 +79,8 @@ Cambios que se han desarrollado para el proyecto:
 4. Aplicar el algoritmo de recuento borda.
 
 5. Aplicar el algoritmo de mayoría absoluta.
+
+5. Aplicar el algoritmo de webster.
 
 6. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta y de recuento borda.
 
