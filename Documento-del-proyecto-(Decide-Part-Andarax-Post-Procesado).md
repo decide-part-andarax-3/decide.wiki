@@ -1,37 +1,22 @@
-El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases.
-
-Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1 o 2, mañana o tarde), curso académico, nombre del proyecto (deliberaciones, almacenamiento,...) e ID de ópera. Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
-
-Debe ser un documento elaborado en formato [wiki]. 
-
-Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. 
-
-Tenga en cuenta los siguientes comentarios generales: 
-
-* Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-* Todas las figuras deben tener una leyenda y deben ser referenciadas y explicadas en el cuerpo del texto del documento
-* Evitar repetir la misma información en varios sitios. En un informe técnico se debe intentar contar las cosas en un solo sitio salvo el resumen, introducción y conclusiones en donde es frecuente repetir información y, en caso de tener que repetir algo para aclarar la lectura del texto se debe poner una referencia al sitio principal donde se dan detalles del asunto en cuestión. Ejemplo: Como se explica en la Sección X, el entorno de desarrollo que se usa en el proyecto es ZZZZ.
-
-* Debe quedar clara, en cada bloque, la diferencia entre:
-  * el **proceso abstracto** de gestión definido
-  * la **herramienta** que da soporte e implementa  dicho proceso y cómo se usa dicha herramienta
-  * la posible descripción de la **instalación** de dicha herramienta si es que fuera relevante y necesario. En muchos casos podría ser más práctico poner un vídeo y poner un enlace al mismo describiendo estos pasos.
-  * **evidencias** de que ha seguido el proceso descrito con las herramientas descritas en su propio proyecto 
-  * lecciones aprendidas si las hubiera. En este apartado se pueden poner reflexiones y lecciones aprendidas. Se hizo algo de una forma y se ha visto que, tal vez, hubiera sido mejor hacerlo de otro modo, por ejemplo. 
-
-En el proceso abstracto se define la norma de uso del proceso sin especificar nada concreto con respecto a una herramienta determinada (e.g. Git). En la parte de cómo dar soporte a ese proceso con una herramienta determinada se especifican detalles de cómo dar soporte al proceso abstracto con la herramienta. Por último, en las evidencias se deben enlazar a partes del repositorio de su proyecto donde se pueda ver que ha seguido los procesos y herramientas descritos. Recuerde que **Las herramientas son medios que dan soporte a un proceso, no son el proceso**.
-
-* Pensar en todo momento que el documento debería ser comprensible por otros compañeros vuestros que no hayan hecho el 
-trabajo. En muchos los casos esto no suele ser así y el documento suele dar por asumidos muchos conocimientos y  no pone referencias a dónde buscar más información.
-
-# Apartados del documento 
-
-El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
+
+El proyecto realizado consiste en realizar un incremento en el proyecto Decide, en concreto nuestro equipo se ha encargado de realizar un incremento en el módulo de post procesado, añadir que en nuestro caso hemos trabajado en conjunto a otros dos equipos, quienes se han encargado de realizar un incremento en los módulos de autenticación y votación. El proyecto base de decide ofrecido por la asignatura ([EGC](https://github.com/EGCETSII/decide) consiste en una serie de módulos que, trabajando en equipo, ofrecen una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como administrador.
+
+De forma resumida podemos establecer que nuestro incremento consiste en:
+* **Aplicar paridad a los resultados**: en concreto se aplica paridad a los resultados del algoritmo de la ley de D'hont, siendo este el que asigna escaños y el más apto para aplicarle paridad, asignando los escaños de una opción de la forma más equilibrada posible entre hombres y mujeres.
+* **Aplicar la ley de D'hont**: se trata de un algoritmo que asigna de forma proporcional unos escaños haciendo uso de los votos que recibe cada opción.
+* **Aplicar el algoritmo de recuento borda**: se trata de un algoritmo el cual hace uso de un tipo en concreto de votación, la ordenada, la cual nos ofrece el orden de preferencia de las opciones de una votación de un usuario. Con ello el algoritmo nos devuelve una lista ordenada de mayor a menor en base a una puntuación, la cual se 
+* **Aplicar el algoritmo de mayoría absoluta**: consiste en un algoritmo el cual nos devuelve el ganador de una votación si alguna de las opciones posee más del 50% de los votos.
+* **Aplicar el algoritmo de mayoría relativa**: se trata de una versión más compleja del algoritmo previo, la diferencia es que es capaz de ir eliminando las opciones menos votadas y de descontar sus votos del total, quedándonos al final la opción con más de l 50% de los votos.
+* Soportar diferentes tipos de votación: lograr que el módulo de postprocesado sea capaz de procesar distintas votaciones, haciendo uso de los diversos algoritmos previos demostrando su versatilidad. 
+
+Establecer que nuestro objetivo final es ofrecer un módulo de post procesado lo más versátil posible para que los equipos que trabajen con el módulo de votación, cuenten con numerosas opciones para crear diversas votaciones.
+
+Hemos usado otras herramientas para la integración continua con otros equipos (Travis CI) y el análisis de la calidad del código (Codacy CI), detalladas más adelante. Estas herramientas además están preparadas para analizar automáticamente cada push hecho a nuestro repositorio, así podremos asegurar la integridad del repositorio durante el desarrollo. Además se ha utilizado el Projects ofrecido por GitHub para poder manejar nuestras Issues y organizar correctamente las tareas, 
+
+Para entrar en más detalle respecto a los incrementos realizados por el resto de equipos, más adelantes se aportará la documentación de su incremento.
+
 
 ### Indicadores del proyecto
 
@@ -52,10 +37,11 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 ### Integración con otros equipos
-Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
-* [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración 
+
+* [Decide Part Andarax Votaciones](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Votaciones)): con este equipo ha sido con el que más nos hemos podido integrar con lo que respecta a código y funcionalidades, en concreto la integración entre ambos módulos surge debido a que su módulo es el encargado de enviarnos los datos a procesar y hemos trabajado en conjunto para ofrecer un selector en la creación de las votaciones para escoger el algoritmo que se quiere usar, lamentablemente no se ha contemplado escoger los algoritmos que más modificación requieren en el módulo de votaciones.
+* [Decide Part Andarax Autenticación](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Autenticaci%C3%B3n)): debido a la naturaleza del modulo de autenticación, no ha habido integración directa entre ambos módulos más allá de que siempre esta presente la opción de login en la página, reservando la integración entre equipos a un aspecto más de organización.
+
+La integración entre equipos se ha dado en gran medida en la organización entre los numerosos miembros, mostrando en el diario del equipo las reuniones donde establecemos decisiones importantes para todos los equipos. Además que, siempre ha habido una comunicación fluida entre los miembros de los equipos para asegurar la correcta evolución del proyecto pero, debido a la emergencia sanitaria, esta comunicación se ha realizado de forma telemática para asegurar la salud de los miembros del equipo********.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
