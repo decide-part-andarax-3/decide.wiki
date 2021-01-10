@@ -3,15 +3,15 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 1. [Resumen ejecutivo](#resumen-ejecutivo-bar_chart)
     * [Indicadores del proyecto](#indicadores-del-proyecto)
     * [Integración con otros equipos](#integración-con-otros-equipos)
-2. [Descripción del sistema](#descripción-del-sistema)
-3. [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
-4. [Entorno de desarrollo](#entorno-de-desarrollo)
-5. [Gestión de incidencias](#gestión-de-incidencias)
-6. [Gestión del código fuente](#gestión-del-código-fuente)
-7. [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
-8. [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
-9. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
-10. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
+2. [Descripción del sistema](##descripción-del-sistema-information_source)
+3. [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo-earth_africa)
+4. [Entorno de desarrollo](#entorno-de-desarrollo-computer)
+5. [Gestión de incidencias](#gestión-de-incidencias-warning)
+6. [Gestión del código fuente](#gestión-del-código-fuente-fountain)
+7. [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua-construction)
+8. [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas-white_check_mark)
+9. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio-arrows_clockwise)
+10. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro-checkered_flag)
 
 ***
 
@@ -134,11 +134,15 @@ A continuación, se enumeran explícitamente cuáles han sido los cambios que se
 4. Autenticación de dos factores.
 5. Autenticación por Google.
 6. Autenticación por Facebook.
+ 
+***
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+# Visión global del proceso de desarrollo :earth_africa:
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+***
+
+# Entorno de desarrollo :computer:
 A continuación, se explica cuál es el entorno de desarrollo que se ha usado, indicando las versiones y que pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados. 
 
 El equipo ha acordado una configuración sobre un entorno de Ubuntu 20.04. Sobre el cuál se ha realizado el desarrollo y las pruebas.
