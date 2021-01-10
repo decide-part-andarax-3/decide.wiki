@@ -1,3 +1,24 @@
+https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
+# Índice
+1. [Resumen ejecutivo](#resumen-ejecutivo)
+    * [Indicadores del proyecto](#indicadores-del-proyecto)
+    * [Integración con otros equipos](#integración-con-otros-equipos)
+2. [Descripción del sistema](#descripción-del-sistema)
+3. [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo)
+4. [Entorno de desarrollo](#entorno-de-desarrollo)
+5. [Gestión de incidencias](#gestión-de-incidencias)
+6. [Gestión del código fuente](#gestión-del-código-fuente)
+7. [Gestión de la construcción e integración continua](#gestión-de-la-construcción-e-integración-continua)
+8. [Gestión de liberaciones, despliegue y entregas](#gestión-de-liberaciones-despliegue-y-entregas)
+9. [Ejercicio de propuesta de cambio](#ejercicio-de-propuesta-de-cambio)
+10. [Conclusiones y trabajo futuro](#conclusiones-y-trabajo-futuro)
+
+***
+
+
+
+
+
 # Resumen ejecutivo
 
 Nuestro proyecto consiste en mejorar el sistema de Decide proporcionado por la asignatura (https://github.com/EGCETSII/decide) a través de incrementos funcionales en el módulo de autenticación. Además, como veremos en la sección “Integración con otros equipos”, el proyecto contendrá mejoras en los módulos de voting y post-procesado. 
@@ -30,7 +51,7 @@ Respecto a los equipos con los que nos hemos integrado, ellos detallarán sus in
 Detallaremos a continuación en los siguientes apartados aún más a fondo la forma en la que el equipo se ha compenetrado él mismo y con el resto de los equipos elegidos.
  
 
-# Indicadores del proyecto
+## Indicadores del proyecto
 
 En nuestro equipo nos hemos organizado en parejas para poder llevar a cabo la práctica de "Programación en Pareja" y con la idea de poder reducir así el número de posibles errores cometidos. Las parejas establecidas han sido:
 
@@ -82,7 +103,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
-# Integración con otros equipos
+## Integración con otros equipos
 Hemos decidido integrarnos con los siguientes equipos:  
 
 * [Decide-Part-Andarax-Votaciones](https://github.com/decide-part-andarax/decide/wiki/Portada-(Decide-Part-Andarax-Votaciones))
@@ -92,6 +113,7 @@ Esta integración se ha dado por la relación ya establecida anteriormente entra
 
 En una de las reuniones iniciales se estableció la forma de trabajar juntos: se ha creado una organización común para los tres equipos en Github, se han creado proyectos diferentes para cada equipo, para gestionar así las issues correspondientes solo a su equipo. Respecto al código, se ha creado una rama develop común a todos los equipos, donde se unirán cada incremento junto a sus pruebas que se encotrarán en distintas ramas. Una vez el develop se compruebe que funciona correctamente, se unirán los cambios definitivos a la rama master.
 
+***
 
 # Descripción del sistema
 En este apartado se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas.
@@ -279,6 +301,8 @@ Para ejecutar decide en vagrant solo es necesario elecutar `vagrant up` sobre el
 
 Para obtener más información entrar en: [Práctica 5](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_M%C3%A1quinas_virtuales)
 
+***
+
 # Gestión de incidencias
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
@@ -293,10 +317,14 @@ Céntrese en los aspectos particulares de su proyecto en concreto:
 
 En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
 
+***
+
 # Gestión del código fuente 
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+
+***
 
 # Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
 
@@ -365,6 +393,7 @@ Hemos visto el caso de los espacios sobrantes, y de por qué son mala práctica,
 * [https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua](https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua)
 * [https://devcenter.heroku.com/categories/reference](https://devcenter.heroku.com/categories/reference)
 
+***
 
 # Gestión de liberaciones, despliegue y entregas
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
@@ -373,8 +402,12 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 * Proceso definido para las entregas
 * Política de nombrado e identificación de los entregables
 
+***
+
 # Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+***
 
 # Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
