@@ -334,20 +334,68 @@ se explicarán los procesos, técnicas y herramientas para la gestión del códi
 
 #### Introducción
 
-#### Introducción
-#### Introducción
-#### Introducción
+La gestión de la integración continua es una importante parte del proyecto, pues cada vez que alguien hace commit, se ejecutan una serie de comandos y pasos que aseguran que el software tenga una calidad determinada. La integración continua es el proceso de fusionar (o mergear) código en pequeños incrementos (cada commit) en vez de hacerlo todo al final del ciclo de desarrollo. Esto ayuda a que el software final tena una mejor calidad, y que el proceso de integración sea más llevadero. 
+
+#### Proceso
+
+1. Un desarrollador hace commit a su rama
+2. Travis y Codacy empiezan a ejecutarse en esa rama
+3. Si las builds fallan, el desarrollador tendrá que hacer los cambios oportunos. En el caso de que no fallen...
+4. Se abre Pull Request de su rama a la rama develop, que es la rama que tiene todos los incrementos funcionales
+
+
+#### Componentes
+
+
+* **Entorno local**: Linux o máquina virtual con Linux
+* **Control de versiones**: git y GitHub
+* **Integración continua**: Travis para pruebas y Codacy para calidad
+* **Despliegue**: Heroku
+* Por supuesto también se necesitan los **archivos de configuración** de las distintas plataformas
+
+
+#### herramientas
+
+* **Git y Github**: Para la gestión del código fuente (explicado en previos apartados) se usa el sistema de git. Brevemente, este sistema, inventado por Linus Tordvals, permite que los desarrolladores trabajen sobre la misma base de código simultáneamente, permitiendo resolver los conflictos que puedan aparecer en la integración, llevando un control de versiones. En nuestro caso, todo el proceso de git se hace en la plataforma Github, la cual nos permite que se enlace con otras plataformas de integración continua, como Travis.
+
+* **Travis**: Travis es el componente encargado de comprobar que el código pase los tests correspondientes. Travis se enlaza con el repositorio, y las pruebas corren en una máquina externa, totalmente automatizada, que ejecuta todas las pruebas cada vez que algún desarrollador hace commit. Esto se puede ver en cualquier rama que se ejecute, en la que a la izquierda del número de commit, aparece un tick verde, indicando que ha pasado la build, o una cruz roja, indicando que no ha pasado la build. 
+
+El proceso que sigue Travis es el siguiente: Travis clona el repositorio de Github y empieza a correr las pruebas. Este proceso se llama Job, y si funciona todo, devuelve el código 0. Los pasos que sigue este Job se llama Phase, y hay varias, como por ejemplo install, script o deploy. A varios Jobs se les llama build, y son el conjunto de todos los pasos que da Travis.
+
+
+Un ejemplo del log que genera Travis de la build se encuentra en [https://travis-ci.com/github/decide-part-andarax-2/decide/builds/212496965](https://travis-ci.com/github/decide-part-andarax-2/decide/builds/212496965) . Estos logs son muy útiles a la hora de ver dónde ha fallado Travis, y sirven para arreglar lo que falle para la siguiente build.
+
+Todos estos pasos se pueden (y deben) configurar en un fichero que acompaña al repositorio, llamado _.travis.yml_, en formato de especificación YAML, que además de poder ser leídos por máquinas, facilita la lectura a los humanos por su sintaxis, en opocisión a formatos de especificación con más sintaxis como JSon. En el caso de nuestro repositorio, tenemos una fase de before_script, la cual se encarga de simular la instalación del entorno de desarrollo local que cada desarrollador tiene instalado (por ejemplo, creadno la base de datos, instalando el driver de Chrome para las pruebas de Selenium...); también tenemos una fase de script, que simularían los comandos que nosotros tenemos que ejecutar en local para correr los tests; y por último, una fase de deploy, en la que se ha enlazado con Heroku, nuestra plataforma de despliegue. Además, se han configurado notificaciones por email para cuando fallen las builds.
 
 
 
+* **Codacy**: Codacy es la herramienta que se encarga de controlar la calidad del código. Se ejecuta automáticamente cuando se hace un commit, a la ver que Travis. Codacy sirve para asegurarnos de que la calidad del software que se desarrolla tenga unos mínimos. Esta calidad viene indicada por los factores de calidad, explicados en futuros apartados.
 
 
 
+* **Heroku**: Heroku es la plataforma que se usa para desplegar nuestra aplicación. Esta plataforma se ofrece como "PaaS", es decir, plataforma como servicio, y nos provee del entorno de despliegue entero, pudiéndonos despreocupar así del hardware, del mantenimiento o de la administración de servidores. En nuestro caso, la aplicación se despliega desde el fichero de travis, en el que se le indica a heroku que tiene que desplegar la rama master. También tiene una api key encriptada.
+
+#### Factores de calidad
 
 
+* **Issues de Codacy**: En el caso de Codacy, cada vez que se hace un commit, se ejecuta Codacy para ver la calidad del código. Tomemos por ejemplo el caso de los "Trailing spaces", o espacios sobrantes al final de cada línea. Cada vez que se hace un commit con un espacio sobrante al final de la línea, en Codacy aparece como un issue que debe ser resuelto. En este caso en particular, los espacios sobrantes al final de cada línea suponen una mala práctica porque aumentan el ruido del commit, es decir, información que no aporta nada. Además, cuando hay literales de cadena repartidos en varias líneas, si hay un espacio de por medio, el literal contendrá el espacio, y si no se quiere que se incluya el espacio, puede ser difícil detectarlo.
+
+Hemos visto el caso de los espacios sobrantes, y de por qué son mala práctica, pero hay muchos más (duplicaciones de línea, importaciones que no se usan, variables no usadas y que ocupan memoria...). Todos estas malas prácticas se notifican por medio de un informe del análisis, y el desarrollador es el encargado de mejorar la calidad de su próximo commit, atendiendo a estas indicaciones que aparecen en el informe. 
+
+* **Cobertura de código**: La cobertura del código también está recogida en los informes de Codacy, y refleja cuántos casos posible están recogidos en las pruebas, o lo que es lo mismo, cuánta porción del código está incluida en un test. Es una métrica importante, porque en nuestro proyecto pretendemos que la mayor parte del código posible esté incluida en los tests, para minimizar la probabilidad de que hayan comportamientos no deseados. Esta cobertura se puede ver en [https://app.codacy.com/gh/decide-part-andarax-2/decide/dashboard?utm_source=github.com&utm_medium=referral&utm_content=decide-part-andarax-2/decide&utm_campaign=Badge_Coverage](https://app.codacy.com/gh/decide-part-andarax-2/decide/dashboard?utm_source=github.com&utm_medium=referral&utm_content=decide-part-andarax-2/decide&utm_campaign=Badge_Coverage), en las que se crean diferentes gráficas que indican cuál es la evolución de esta cobertura.
+
+* **Número de pruebas fallidas**: El número de pruebas fallidas es otro factor de calidad a tener en cuenta, esta vez dado por parte de Travis. El factor es simple de entender, pero no tan simple de ejecutar: si hay aunque sea solo 1 prueba que no pase, el código de la rama no se mergeará a la rama develop. Este estándar es muy importante y estricto, puesto que no se acepta código cuyas pruebas no pasen la build de Travis, para evitar que una funcionalidad que no está depurada y pulida del todo se propague a los repositorios de desarrolladores que están trabajando con la rama de develop suponiendo que todo el código de esa rama funciona todo correctamente. Antes de hacer merge y de abrir Pull Request, cada desarrollador es el responsable de que en local al menos, los tests se ejecuten sin ningún fallo.
+
+* **Número de funcionalidades**: Otro factor de calidad del software que desarrollamos. En el caso de la asignatura, se nos exije un mínimo de 1 incremento por participante del equipo. En el caso de autenticación somos 6 componentes, así que tenemos que desarrollar 6 funcionalidades. No se admite que la versión final del software tenga menos de 6 funcionalidades correctamente funcionando, ya que entonces estaríamos dando como producto final un software con menos funcionalidades de las que se nos requiere, dando así un software una calidad más pobre del que se daría si diéramos uno con todas las funcionadlidades exigidas.
 
 
+* **Issues de Gituhb resueltas con respecto a las abiertas**: Las issues de Github son diferentes a las issues de Codacy. Las de Codacy, se ven en un aplicación web, y las de Github, en la página del repositorio. Al final del proyecto se espera que haya un total de 0 issues abiertas (quizás alguna por descuido de algún miembro de algún equipo, pero nada que no esté resuelto). Durante el proyecto, se van creando issues, que son útiles reflejando la evolución del proyecto. Estos issues no se limitan solo a resolver bugs (aunque son la mayoría), sino también a hacer documentación, o a agregar funcionalidades nuevas, marcadas como "enhancements". Los issues se intentan resolver lo más rápido posible, y al final de proyecto no debería haber ninguno abierto.
 
+**Fuentes**:
+
+* [https://docs.travis-ci.com/user/for-beginners](https://docs.travis-ci.com/user/for-beginners)
+* [https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua](https://1984.lsi.us.es/wiki-egc/index.php/Travis_CI_para_integraci%C3%B3n_continua)
+* [https://devcenter.heroku.com/categories/reference](https://devcenter.heroku.com/categories/reference)
 
 
 ### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
