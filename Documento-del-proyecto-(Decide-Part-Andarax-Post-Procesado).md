@@ -198,11 +198,7 @@ Sobre los commits, se dejó un poco de libertad personal en cuanto a cuándo hac
 
 [Commit añadiendo tests](https://github.com/decide-part-andarax/decide/commit/630ae63db5e5d0554a4def24b6ec88d04da97f45)
 
-### Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso de integración continua que usa
-* Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+### Gestión de la construcción e integración continua
 
 Al tener la intención de realizar un proceso de desarrollo dónde estaríamos tres grupos de seis miembros cada uno involucrados implementamos un procedimiento de construcción e integración continua para poder evitar conflictos que pudieran aparecer por el trabajo conjunto de varios equipos con módulos distintos, ya que esto a su vez exige una buena coordinación. Por ello las razones que nos llevaron a establecer un procedimiento de construcción e integración continua fueron la automatización del proceso de despliegue y el proceso de ejecución, que nos ayudaría controlar e identificar los errores o conflictos que puedan aparecer mediante la ejecución de todas las pruebas necesarias. 
 Por ello será necesaria la implementación de pruebas que nos ayuden a identificar esos errores simulando el entorno en el cual el proyecto va a estar sometido. También será necesario realizar un análisis y revisión del código para poder establecer una monotonía en la estructura y estética del código fuente y eliminar posibles líneas que aumenten su complejidad.
