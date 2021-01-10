@@ -11,7 +11,7 @@ De forma resumida podemos establecer que nuestro incremento consiste en:
 * **Aplicar el algoritmo de mayoría relativa**: se trata de una versión más compleja del algoritmo previo, la diferencia es que es capaz de ir eliminando las opciones menos votadas y de descontar sus votos del total, quedándonos al final la opción con más de l 50% de los votos.
 * Soportar diferentes tipos de votación: lograr que el módulo de postprocesado sea capaz de procesar distintas votaciones, haciendo uso de los diversos algoritmos previos demostrando su versatilidad. 
 * **Aplicar el algoritmo de Webster**: se trata de una versión similar al algoritmo de dhont, la diferencia es que los divisores utilizados en este caso son impares. Este método está diseñado para disminuir la función de prioridad de los partidos con más votos a medida que consiguen escaños, de una manera más drástica que en el caso de los divisores naturales. El método tiende a favorecer a los partidos con menor número de votantes.
-* **Aplicar el algoritmo de votación por sustracción**: se trata de un tipo de votación en el que cada persona sigue teniendo un único voto, pero puede decidir si lo usa de forma aditiva, sumando el voto a otro partido, o de forma sustractiva, restandole un punto a otro partido. Este sistema de voto se ha planteado como una opción con mayor capacidad de definir los sentimientos de los votantes, lo que podría incrementar también la participación en las elecciones. Este sistema de voto se ha implementado junto al algoritmo de la d'Hont, dandole a este la opción votar sustractivamente. Para conocer más sobre este sistema pinche aquí: [Voto sustractivo](https://es.wikipedia.org/wiki/Voto_sustractivo)
+* **Aplicar el algoritmo de votación por sustracción**: se trata de un tipo de votación en el que cada persona sigue teniendo un único voto, pero puede decidir si lo usa de forma aditiva, sumando el voto a otro partido, o de forma sustractiva, restandole un punto a otro partido. Este sistema de voto se ha planteado como una opción con mayor capacidad de definir los sentimientos de los votantes, lo que podría incrementar también la participación en las elecciones. Para conocer más sobre este sistema pinche aquí: [Voto sustractivo](https://es.wikipedia.org/wiki/Voto_sustractivo)
 
 Establecer que nuestro objetivo final es ofrecer un módulo de post procesado lo más versátil posible para que los equipos que trabajen con el módulo de votación, cuenten con numerosas opciones para crear diversas votaciones.
 
@@ -70,6 +70,9 @@ El algoritmo de Webster es un método similar al de d'Hont, varía en los diviso
 
 En cuanto a su implementación, se encuentra en la función webster(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo repartirá los escaños según los pasos definidos en el algoritmo de [Webster](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB), y una vez obtenidos los resultados, el algoritmo responderá con un una lista de diccionarios, en la que vendrán las opciones por el número de escaños obtenidos. El diccionario de cada opción contendrá su nombre, su número, el número de votos y el número de escaños obtenidos, que estará definido en la variable 'postproc'.
 
+El algoritmo de voto por sustracción permite la realización de votos sustractivos, votos que restarán a los partidos elegidos. Este tipo de votación ha sido diseñada como una alternativa a las votaciones aditivas que se utilizan en las democracias actuales, ya que este método permitiría representar de una mejor forma los pensamientos de los votantes. Este tipo de voto podría aumentar la participación de la población en las elececciones, ya que habría más personas que podrían representar sus pensamientos gracias a este nuevo sistema. Este sistema de voto se ha implementado junto al algoritmo de la d'Hont, dandole a este la opción votar sustractivamente. Para conocer más sobre este sistema pinche aquí: [Voto sustractivo](https://es.wikipedia.org/wiki/Voto_sustractivo)
+
+En cuanto a su implementación, se encuentra en la función subtrac(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo calculará cual es la cantidad de votos finales de cada opción, es decir, sumará y restará los votos a cada opción según los resultados que hayan obtenido en las elecciones. Tras esto, el algoritmo llamara a la función dhont(), a la cuál le pasará la variable seats y la suma final de cada opción en la variable options. Finalmente, será la función dhont() la encargada de generar el resultado final de las elecciones.
 Cambios que se han desarrollado para el proyecto:
 
 1. Aplicar paridad a los resultados.
@@ -82,9 +85,11 @@ Cambios que se han desarrollado para el proyecto:
 
 5. Aplicar el algoritmo de mayoría absoluta.
 
-5. Aplicar el algoritmo de webster.
+6. Aplicar el algoritmo de webster.
 
-6. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta y de recuento borda.
+7. Aplicar el algoritmo de substracción.
+
+8. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta, de recuento borda y votación por substracción.
 
 ### Visión global del proceso de desarrollo
 Para comprender como ha sido el proceso de desarrollo seguido durante le ejecución del proyecto, se expondrá como ejemplo la implementación del incremento de la ley de d’Hont. Esta nueva funcionalidad consiste en permitir la realización, según el proceso descrito por la ley de d’Hont, de votaciones. Este método está diseñado para ser eficaz a la hora de garantizar la proporcionalidad entre los votos y el número de asientos, o escaños recibidos, en unas elecciones. Para conocer más de la ley de d’Hont pinche aquí: [d'Hont](https://es.wikipedia.org/wiki/Sistema_D%27Hondt).
