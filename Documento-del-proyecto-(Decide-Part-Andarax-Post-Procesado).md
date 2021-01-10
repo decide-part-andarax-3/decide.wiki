@@ -26,6 +26,7 @@ Para entrar en más detalle respecto a los incrementos realizados por el resto d
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[Laso Escot, María](https://github.com/marlasesc) | HH | 6 | YY | 6 | 10 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, e implementación de las pruebas de carga.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 7 | YY | 2 | 4 | Implementación de algoritmo de recuento borda y una prueba
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 9 | YY | 5 | 5 | Implementación de algoritmo de webster y recuento de borda, e implementación de pruebas
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
