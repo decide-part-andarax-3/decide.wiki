@@ -2,7 +2,6 @@
 
 - Visión global del proceso de desarrollo (1.5k palabras)
 - Gestión de incidencias (1.5k palabras)
-- Gestión del código fuente (1.5k palabras)
 - Ejercicio de propuesta de cambio (1.5k palabras)
 - Conclusiones y trabajo futuro (1.5k palabras)
 
@@ -339,9 +338,39 @@ En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que
 ***
 
 # Gestión del código fuente :fountain:
-se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
-* _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
+
+Nuestra organización optó finalmente por trabajar en un único repositorio común, por el que se han compartido las ramas develop y máster y desde el que se puede acceder a todas las ramas de funcionalidades creadas por los tres módulos. Esto ha supuesto una constante comprobación del funcionamiento de las ramas principales al momento de sufrir un cambio por la integración de nuevo código.
+
+#### Flujo de trabajo
+
+Tras una reunión donde participaron algunos organizadores de los tres equipos, se llegó a un consenso en el que los commits deberían contener un mensaje breve, pero con el que se pudiese identificar el motivo del commit. La organización ha usado la metodología Git Flow para el desarrollo del código del proyecto. 
+
+La rama `master` se trata de la rama principal, estable y completamente funcional del proyecto, común a todos los equipos. Esta es la rama que procederá a desplegarse en remoto y con la que se llevará a cabo el versionado de releases. La rama `develop`, también común a todos los equipos, es en la que se irán mergeando todas las funcionalidades para comprobar que se integren correctamente con el resto del código. Una vez se hayan incorporado todas las funcionalidades y se verifique que pasan los tests de Travis y de Codacy, se procede a realizar una pull request hacia la rama `master`, que será gestionada por los organizadores y contendrá un mensaje aclaratorio sobre aquello que se integra. Por último, encontramos las ramas de tareas, que serán creadas para cada funcionalidad o corrección a realizar. El nombre de estas ramas deberá cumplir el formato `<módulo>-<breve nombre de la tarea>`. Cuando una rama esté totalmente funcional, y tras haber pasado sus pruebas, deberá hacerse una pull request hacia `develop`, que incluirá una descripción de lo que se está añadiendo o cambiando.
+
+Nuestro equipo, el módulo Autenticación, ha usado la programación en pareja, como ya se ha comentado en [Indicadores del proyecto](#indicadores-del-proyecto). Debido a esto, las ramas que se han ido creado de nuestro equipo han podido ser trabajadas de forma conjunta, pero siempre cumpliendo que se tratase de una rama para una funcionalidad. Cada incremento y sus pruebas han sido trabajados en la misma rama, además de haberse creado dos nuevas para realizar un cambio visual a un incremento tras el consejo dado por nuestro tutor en la sesión de seguimiento.
+
+Un caso práctico en nuestro grupo de trabajo donde se puede ver un correcto flujo de trabajo es el siguiente:
+1. Con el repositorio y las ramas principales (`master` y `develop`) creadas, una pareja crea la rama `autenticación-registro`.
+2. Desarrollan la funcionalidad y verifican que pasen sus tests.
+3. Crean una pull request hacia `develop` que pasa las pruebas de Travis y Codacy, así que mergean los cambios con la rama.
+4. Repetido el proceso con las otras parejas y los otros módulos, teniendo un gran porcentaje de incrementos implementados, se crea una pull request de develop hacia `master`, que se mergea una vez pasadas las pruebas, con al menos un representante de cada módulo.
+5. Se realiza el seguimiento del proyecto el día 7 de enero y el profesor propone un cambio visual en dicha funcionalidad.
+6. Otra persona crea la rama `autenticacion-formateo-visual` para cambiar el estilo css del registro. Comprueba que sigue pasando los tests a los que podía afectar y realiza la pull request hacia `develop`.
+7. Cuando `develop` ya ha sufrido un mayor número de cambios, se vuelven a reunir algunos representantes de los módulos y realizan la pull request hacia master.
+
+#### Commits
+
+Sobre cuándo hacer commits, la organización no puso ninguna restricción, así que cada grupo ha podido organizarse como quisiese. En nuestro grupo, por ejemplo, se decidió que se haría un commit cada vez que se modificase un conjunto de tareas relacionadas con una funcionalidad: por ejemplo, en el desarrollo de un incremento se haría un commit con todos los archivos modificados para su correcto funcionamiento, mientras que los tests de la misma irían en un nuevo commit. Al trabajar en pareja, también se han realizado commits si alguien de la pareja quería que su compañero revisase y corrigiese su trabajo, aunque siempre se ha tratado de trabajar con un plugin de código colaborativo o compartiendo pantalla, para reducir al mínimo la cantidad de dichos commits. Sí ha sido importante establecer que los commits únicamente afectasen a una funcionalidad, aunque se tratase de la funcionalidad de una persona y la de su pareja, para tener un mejor control y facilitar la reversión del código si se comprobase que cierto commit produce algún fallo relevante. [Aquí](https://github.com/decide-part-andarax-2/decide/commit/532b9a791b9cacbf24c3c8bc12b49ec0c0d0ef02) se puede ver el ejemplo de un commit de nuestro grupo.
+
+A pesar de la inexperiencia del equipo con la línea de comandos de git, decidimos realizar toda la gestión del código usándola de cara a conocerla mejor para el examen de la asignatura y nuestro futuro laboral, por lo que hemos observado la importancia de su conocimiento para realizar acciones que con interfaces gráficas no podríamos llegar a hacer. 
+
+#### Pull request
+
+Cuando hacer una pull request hacia las ramas master y develop ya se ha comentado anteriormente. Ahora vamos a ver cómo decidimos hacerlas. La rama desde la que se vaya a realizar la pull request debe ser totalmente funcional y probar que los tests de su modulo pasan correctamente, y entonces ya podrá realizarse la petición. Para poder mergearla con la de destino, debe esperarse que pase las pruebas de Codacy y Travis. En caso de no pasarlas, se observará el log para identificar el fallo, pudiendo encontrarnos en dos escenarios: si Travis no ha aceptado la petición por fallos de nuestro módulo, la pareja responsable de la rama debe corregir dichos fallos y volver a hacer un commit a su rama para que se resetee la comprobación de Travis y dé el visto bueno; si el fallo corresponde a código de los otros módulos, dicho error se notificará a dicho módulo y se esperará una respuesta para proceder a mergear los cambios. También se han ido aceptando finalmente algunas pull request a pesar de fallar Travis con algunas pruebas del módulo votación, porque se descubrió que dichas pruebas podían pasar o no sin haberle encontrado un motivo. 
+
+Por otra parte, cuando observamos los detalles de Codacy tras una mala pull request, decidimos dejar pasar ciertas anotaciones de mala praxis que notificaba un fallo de seguridad con los códigos de seguridad de nuestro incremento, ya que esto facilitaba la aceptación del build de Travis, pero sí decidimos intentar mejorar la calidad de nuestro código con los otros tipos de errores, por lo que el autor de dicho código debería hacer un nuevo commit a su rama con los cambios pertinentes para que se reseteen la build de Travis. En todo momento se ha intentado evitar nuevas build de Travis y Codacy aplicando los fallos de otras pull request anteriores, para que los créditos de la cuenta de Travis no llegasen a su límite, como nos pasó en nuestra primera organización que tuvimos que migrar. En caso de encontrarnos con un error mergeando a la rama develop o master, como [en este caso](https://github.com/decide-part-andarax-2/decide/pull/95), el autor de dicha pull request debía revertir los cambios de la misma y volverla a lanzar, de [esta misma forma](https://github.com/decide-part-andarax-2/decide/pull/98). Tras cada pull request, los usuarios serán los encargados de cerrar las issues que estuviesen relacionadas con la misma. 
+
+[Aquí](https://github.com/decide-part-andarax-2/decide/pull/55) se puede observar una pull request de una rama de nuestro módulo autenticación hacia develop.
 
 ***
 
