@@ -202,7 +202,30 @@ Sobre los commits, se dejó un poco de libertad personal en cuanto a cuándo hac
 Se explicarán los procesos, técnicas y herramientas para la gestión de la construcción e integración continua del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso de integración continua que usa
 * Herramientas que está usando para dar soporte a ese proceso
-* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto. 
+* Cuáles son los (al menos) 5 indicadores de calidad de los builds que ha utilizado para guiar su proceso. De detalles sobre este aspecto.
+
+Al tener la intención de realizar un proceso de desarrollo dónde estaríamos tres grupos de seis miembros cada uno involucrados implementamos un procedimiento de construcción e integración continua para poder evitar conflictos que pudieran aparecer por el trabajo conjunto de varios equipos con módulos distintos, ya que esto a su vez exige una buena coordinación. Por ello las razones que nos llevaron a establecer un procedimiento de construcción e integración continua fueron la automatización del proceso de despliegue y el proceso de ejecución, que nos ayudaría controlar e identificar los errores o conflictos que puedan aparecer mediante la ejecución de todas las pruebas necesarias. 
+Por ello será necesaria la implementación de pruebas que nos ayuden a identificar esos errores simulando el entorno en el cual el proyecto va a estar sometido. También será necesario realizar un análisis y revisión del código para poder establecer una monotonía en la estructura y estética del código fuente y eliminar posibles líneas que aumenten su complejidad.
+
+Para poder hacer efectivo todos estos objetivos marcados y poder hacer una buena implementación de un proceso de construcción e integración continua ha sido necesario la utilización de varias herramientas que faciliten este trabajo.
+
+* **Travis CI**: Esta herramienta la emplearemos para ejecución de pruebas a medida que hacemos commits para poder identificar fallos en el nuevo código implementado por los miembros de los equipos en los commits o en las peticiones de merge entre las ramas, y así poder evitar conflictos. Podemos acceder a la documentación en este [enlace](https://docs.travis-ci.com/).
+
+* **Codacy**: Esta herramienta se encarga en controlar la complejidad, legibilidad y líneas de código inutilizadas, y también controlar y supervisar que se cumplan estándares de codificación de código para supervisar la calidad del código. Esta herramienta se utilizará y ejecutará automáticamente cuando se haga merge sobre la rama master y la rama de desarrollo, develop. Esta herramienta nos facilitará el empleo de buenas prácticas y r4educir la complejidad en el código fuente. Para obtener más información acerca de esta herramienta consultar este [enlace](https://docs.codacy.com/).
+
+* **GitHub**: Esta herramienta se encarga del control de versiones sobre la que vamos a ir desarrollando todo el código fuente todos los miembros de los equipos de los distintos modulos. También servirá para hacer un seguimiento de las tareas que estén acabadas y por hacer, y quién o quienes tienen asignadas esas tareas haciendo uso de la pizarra de proyectos To do/In progress/Done. Para más información consultar este [enlace](https://docs.github.com/es).
+
+* **Heroku**: Se trata de un servidor de despliegue de aplicaciones, que hemos elegido tanto por su flexibilidad como su uso gratuito como por la experiencia que tienen el equipo con él. Esta herramienta nos automatizará el proceso del despliegue. Podemos consultar más información [aquí](https://devcenter.heroku.com/).
+ 
+Una vez explicadas las herramientas que vamos a utilizar para el proceso de construcción e integración continua el procedimiento que vamos a utilizar es el siguiente:
+
+Cualquier miembro hará un commit en el repositorio de GitHub para incluir en el mismo los avances producidos por el mismo y quedando guardados en el repositorio.
+Travis CI, al hacer commit, se encargará de comprobar al compilar de forma remota la aplicación, la iniciará y ejecutará todas las pruebas, tras esto Travis CI generará un informe para comprobar el estado del código implementado y si hay existencia de conflictos o errores. Además, se hará el despliegue automatizado, si procede por la rama en la que se ha producido el commit.
+Por último Codacy hará un análisis de la calidad del código, y generará un informe detallado sobre la calidad del código implementado.
+Por último si es necesario o se ha terminado o empezado una tarea deberá de cerrarse o mover de columna la issue correspondiente, para informar del estado de esa tarea al resto del equipo.
+
+Indicadores de calidad
+
 
 ### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
