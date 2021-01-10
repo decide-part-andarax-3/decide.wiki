@@ -19,7 +19,7 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 
 
 
-# Resumen ejecutivo
+# Resumen ejecutivo :bar_chart:
 
 Nuestro proyecto consiste en mejorar el sistema de Decide proporcionado por la asignatura (https://github.com/EGCETSII/decide) a través de incrementos funcionales en el módulo de autenticación. Además, como veremos en la sección “Integración con otros equipos”, el proyecto contendrá mejoras en los módulos de voting y post-procesado. 
 
@@ -115,7 +115,7 @@ En una de las reuniones iniciales se estableció la forma de trabajar juntos: se
 
 ***
 
-# Descripción del sistema
+# Descripción del sistema :information_source:
 En este apartado se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas.
 
 * **Autenticación por correo electrónico**: Este componente se ha diseñado para un usuario que tenga configurado previamente su dirección de correo electrónico. En funcionamiento general del componente se puede resumir en 2 partes. En la primera parte, un formulario en cabina de votación que permita enviar el correo electrónico al usuario (para ello el servidor almacena una clave secreta otp que es válida durante una hora y envía el correo electrónico al usuario con el enlace). La segunda parte consiste en un enlace que redirige al usuario a la vista de votación concediéndole la sesión de usuario. Para el envío de correos electrónicos, se ha utilizado las funciones de correo del framework de django. Además, ha sido necesario configurar una cuenta de Google de prueba (permitiendo conexiones no seguras) como servidor SMTP. Para la generación de claves otp se ha utilizado la librería de pyotp.
@@ -303,7 +303,7 @@ Para obtener más información entrar en: [Práctica 5](https://1984.lsi.us.es/w
 
 ***
 
-# Gestión de incidencias
+# Gestión de incidencias :warning:
 se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
 
 La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
@@ -319,14 +319,14 @@ En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que
 
 ***
 
-# Gestión del código fuente 
+# Gestión del código fuente :fountain:
 se explicarán los procesos, técnicas y herramientas para la gestión del código del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Guía de cómo y cuándo hacer _commits_: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías. 
 * _Usage model_ del repositorio: ¿cómo se gestiona el repositorio tanto del proyecto general como de su subproyecto?
 
 ***
 
-# Gestión de la construcción e integración continua (1.500 palabras aproximadamente)
+# Gestión de la construcción e integración continua :construction:
 
 #### Introducción
 
@@ -395,7 +395,7 @@ Hemos visto el caso de los espacios sobrantes, y de por qué son mala práctica,
 
 ***
 
-# Gestión de liberaciones, despliegue y entregas
+# Gestión de liberaciones, despliegue y entregas :white_check_mark:
 Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
 * Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
 * Proceso definido para el despliegue
@@ -404,10 +404,10 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 
 ***
 
-# Ejercicio de propuesta de cambio
+# Ejercicio de propuesta de cambio :arrows_clockwise:
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 ***
 
-# Conclusiones y trabajo futuro
+# Conclusiones y trabajo futuro :checkered_flag:
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
