@@ -1,3 +1,21 @@
+# **//TODO**
+
+- [] [Visión global del proceso de desarrollo (1.5k palabras)](https://github.com/decide-part-andarax-2/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticaci%C3%B3n)#visi%C3%B3n-global-del-proceso-de-desarrollo-earth_africa)
+- [] [Gestión de incidencias (1.5k palabras)](
+https://github.com/decide-part-andarax-2/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticaci%C3%B3n)#gesti%C3%B3n-de-incidencias-warning)
+- [] [Gestión del código fuente (1.5k palabras)](https://github.com/decide-part-andarax-2/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticaci%C3%B3n)#gesti%C3%B3n-del-c%C3%B3digo-fuente-fountain)
+- [] [Ejercicio de propuesta de cambio (1.5k palabras)](
+https://github.com/decide-part-andarax-2/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticaci%C3%B3n)#ejercicio-de-propuesta-de-cambio-arrows_clockwise)
+- [] [Conclusiones y trabajo futuro (1.5k palabras)](
+https://github.com/decide-part-andarax-2/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticaci%C3%B3n)#conclusiones-y-trabajo-futuro-checkered_flag
+
+BORRAR CUANDO TODO ESTÉ HECHO
+
+
+
+***
+
+
 https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 # Índice
 1. [Resumen ejecutivo](#resumen-ejecutivo-bar_chart)
