@@ -1,6 +1,6 @@
 https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 # Índice
-1. [Resumen ejecutivo](#resumen-ejecutivo)
+1. [Resumen ejecutivo](#resumen-ejecutivo-bar_chart)
     * [Indicadores del proyecto](#indicadores-del-proyecto)
     * [Integración con otros equipos](#integración-con-otros-equipos)
 2. [Descripción del sistema](#descripción-del-sistema)
