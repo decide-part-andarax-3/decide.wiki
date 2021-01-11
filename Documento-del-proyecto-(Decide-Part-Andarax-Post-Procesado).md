@@ -243,19 +243,19 @@ Indicadores de calidad
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 
-###Proceso definido para las liberaciones
+### Proceso definido para las liberaciones
 
 En principio solo se contempla una única liberación, que se realizará a partir de la rama master una vez todos los incrementos funcionales de todos los grupos de decide-andarax estén operativos en la rama develop. Se espera que esto ocurra con suficiente antelación a la fecha establecida en el entregable M3. Solo entonces, y previamente a comprobar que no hay fallos, se mergeará la rama develop a master y, tras comprobar una vez más que no hay errores, se realizará la liberación 1.0.
 
 También queda contemplada la posibilidad de que se realicen liberaciones posteriores en caso de que no se supere la defensa del M3, y por tanto se haga necesario otra entrega para el M4. En ese caso, el procedimiento a seguir será idéntico, es decir, todas las modificaciones se harán en ramas a partir de develop, y cuando todo este listo se mergeará a master y se hará un nuevo release
 
 
-###Elección de la licencia de Software
+### Elección de la licencia de Software
 
 Entre todos los grupos de decide-andarax se acordó que la licencia fuera AGPL, para mantenerla consistente con la licencia original de la aplicación decide. 
 
 
-###Procesos definidos para el despliegue
+### Procesos definidos para el despliegue
 
 Se han establecido tres formas distintas de despliegue, en coordinación con los grupos de decide-andarax. 
 
@@ -265,13 +265,13 @@ En segundo lugar, el despliegue remoto se realizará mediante heroku. Para ello 
 
 En tercer lugar, como alternativa al despliegue local en entorno virtual, se establece también el despliegue en contenedores con docker. Para ello se usará el comando docker-compose y la configuración de docker que decide ya incluye por defecto.
 
-###Proceso definido para las entregas
+### Proceso definido para las entregas
 
 Las entregas se establecen en función del calendario de la asignatura. Se realizará una única entrega antes del 18 de Enero. Solo en caso de tener que presentarse al M4 se realizará una segunda entrega antes del 4 de Febrero. 
 
 En las entregas, el código fuente estará disponible en el repositorio de decide-andarax, y la dcumentación correspondiente estará disponible en la wiki asociada a ese mismo repositorio
 
-###Política de nombrado e identifiación de los entregables
+### Política de nombrado e identifiación de los entregables
 
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
