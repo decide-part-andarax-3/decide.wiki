@@ -49,7 +49,7 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
-[Arellano Martínez, Daniel] | 65 | [12][commits danaremar] | 327 | 12 | [9][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
+[Arellano Martínez, Daniel] | 65 | [10][commits danaremar] | 327 | 12 | [9][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Botía Domingo, Eduardo Miguel] | 71 | [23][commits edubotdom]| 485 | 9 | [10][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
 [Noguerol Tirado, Juan] | 69 | [14][commits juanogtir] | 379 | 7 | [6][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [9][commits jossanrui5]| 360 | 10 | [8][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
