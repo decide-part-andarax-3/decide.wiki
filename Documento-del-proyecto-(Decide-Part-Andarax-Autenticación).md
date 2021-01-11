@@ -444,11 +444,63 @@ Hemos visto el caso de los espacios sobrantes, y de por qué son mala práctica,
 ***
 
 # Gestión de liberaciones, despliegue y entregas :white_check_mark:
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+
+## Gestión de despliegue
+
+La gestión de despliegue tiene relación con el apartado de integración contínua, ya que se explica en parte ahí. En el caso de nuestro proyecto, hay 3 maneras de conseguir que el código funcione:
+
+#### Local
+ 
+Para el despliegue en local se usan entornos virtuales de Python3 (venv). Estos entornos son muy útiles para trabajar con librerías y módulos de pip, ya que no se instalan directamente sobre la máquina, permitiendo reducir el número de conflictos entre las depedencias del sistema operativo que estemos usando y las dependencias del proyecto. Para desplegar en local, habrá que seguir los siguientes pasos:
+
+```
+#creación del entorno
+python 3 -m venv /ruta/del/nuevo/entorno/virtual
+
+#activar y usar el entorno virtual
+source /ruta/del/nuevo/entorno/virtual
+
+git clone URL_del_repo
+cd /ruta/hacia/proyecto
+
+#una vez dentro del proyecto, se instalarán las dependencias, 
+#   usando --no-cache-dir para que no use los paquetes
+#   cacheados, sino que se descargue todo cada vez
+pip3 install -r requirements.txt --no-cache-dir
+
+cd decide/
+
+#copiamos y pegamos en la misma carpeta el local_settings.example.py y
+# lo renombramos a local_settings.py
+# también escribimos en él nuestra configuración personal
+
+#para crear la base de datos de Postgres
+sudo su - postgres
+psql -c "create user decide with password 'decide'"
+psql -c "create database decide owner decide"
+
+
+#para hacer las migraciones de la bbdd
+# makemigrations es para generar los comandos SQL
+# migrate es para ejecutar esos comandos
+
+python3 ./manage.py makemigrations
+python3 ./manage.py migrate
+
+#para crear el superuser que administre Django
+pyhton3 ./manage.py createsuperuser
+
+python3 ./manage.py runserver
+```
+
+Siguiendo el script de arriba deberíamos poder haber conseguido desplegar la aplicación en local. Para acceder, simplemente hay que copiar la URL que aparece en la consola, que será hhtp://127.0.0.1:8000, la URL de localhost.
+
+
+#### Docker
+
+#### Heroku
+
+
 
 ***
 
