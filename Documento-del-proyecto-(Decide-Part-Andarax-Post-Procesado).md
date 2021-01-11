@@ -27,6 +27,7 @@ Para entrar en más detalle respecto a los incrementos realizados por el resto d
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
+[González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 13 | 417 | 10 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta
 [Laso Escot, María](https://github.com/marlasesc) | HH | 6 | YY | 6 | 10 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, e implementación de las pruebas de carga.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 7 | YY | 2 | 4 | Implementación de algoritmo de recuento borda y una prueba
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 9 | YY | 5 | 5 | Implementación de algoritmo de webster y recuento de borda, e implementación de pruebas
@@ -39,6 +40,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+La aportación de **Fco. Javier González Lugo** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Afragonlug+), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas.
 
 ### Integración con otros equipos
 
