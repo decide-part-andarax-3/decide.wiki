@@ -94,7 +94,9 @@ Cambios que se han desarrollado para el proyecto:
 
 7. Aplicar el algoritmo de substracción.
 
-8. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta, de recuento borda y votación por substracción.
+8. Aplicar el algoritmo de hamilton.
+
+9. Soportar diferentes tipos de votación: el módulo de postprocesado dispone de las opciones de votación según la ley D’Hondt (con o sin paridad), algoritmo de mayoría relativa, absoluta, de recuento borda y votación por substracción.
 
 ### Visión global del proceso de desarrollo
 Para comprender como ha sido el proceso de desarrollo seguido durante le ejecución del proyecto, se expondrá como ejemplo la implementación del incremento de la ley de d’Hont. Esta nueva funcionalidad consiste en permitir la realización, según el proceso descrito por la ley de d’Hont, de votaciones. Este método está diseñado para ser eficaz a la hora de garantizar la proporcionalidad entre los votos y el número de asientos, o escaños recibidos, en unas elecciones. Para conocer más de la ley de d’Hont pinche aquí: [d'Hont](https://es.wikipedia.org/wiki/Sistema_D%27Hondt).
