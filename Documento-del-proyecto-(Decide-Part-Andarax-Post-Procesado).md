@@ -241,14 +241,39 @@ Por último si es necesario o se ha terminado o empezado una tarea deberá de ce
 Indicadores de calidad
 
 
-### Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
-Se explicarán los procesos, técnicas y herramientas para la gestión de las liberaciones, despliegue y entregas del proyecto. Evite poner información de las herramientas en sí que se pueda encontrar en fuentes bibliográficas o internet. Si es del caso haga referencia a ellas. Céntrese en los aspectos particulares de su proyecto en concreto: 
-* Proceso definido para las liberaciones con un apartado explícito de cómo ha elegido la licencia de software para su proyecto
-* Proceso definido para el despliegue
-* Proceso definido para las entregas
-* Política de nombrado e identificación de los entregables
+## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 
-### Ejercicio de propuesta de cambio
+###Proceso definido para las liberaciones
+
+En principio solo se contempla una única liberación, que se realizará a partir de la rama master una vez todos los incrementos funcionales de todos los grupos de decide-andarax estén operativos en la rama develop. Se espera que esto ocurra con suficiente antelación a la fecha establecida en el entregable M3. Solo entonces, y previamente a comprobar que no hay fallos, se mergeará la rama develop a master y, tras comprobar una vez más que no hay errores, se realizará la liberación 1.0.
+
+También queda contemplada la posibilidad de que se realicen liberaciones posteriores en caso de que no se supere la defensa del M3, y por tanto se haga necesario otra entrega para el M4. En ese caso, el procedimiento a seguir será idéntico, es decir, todas las modificaciones se harán en ramas a partir de develop, y cuando todo este listo se mergeará a master y se hará un nuevo release
+
+
+###Elección de la licencia de Software
+
+Entre todos los grupos de decide-andarax se acordó que la licencia fuera AGPL, para mantenerla consistente con la licencia original de la aplicación decide. 
+
+
+###Procesos definidos para el despliegue
+
+Se han establecido tres formas distintas de despliegue, en coordinación con los grupos de decide-andarax. 
+
+En primer lugar, el despliegue local, que se usa principalmente para desarrollo en cada rama. Dicho despliegue se realiza mediante un entorno virtual de python, en el cual se deben instalar los requisitos de decide contenidos en al archivo requiretements.txt. Además se debe levantar una base de datos con postgres y crear usuarios con los permisos correspondientes. También hay que modificar el archivo local-settings según sea necesario. Tras esto se pueden ejecutar las diversas opciones del archivo manage.py de decide.
+
+En segundo lugar, el despliegue remoto se realizará mediante heroku. Para ello simplemente instalaremos heroku CLI en una de las máquinas del equipo y crearemos una aplicación en remoto de decide. A partir de ahí, toda la configuración puede realizarse desde la consola. 
+
+En tercer lugar, como alternativa al despliegue local en entorno virtual, se establece también el despliegue en contenedores con docker. Para ello se usará el comando docker-compose y la configuración de docker que decide ya incluye por defecto.
+
+###Proceso definido para las entregas
+
+Las entregas se establecen en función del calendario de la asignatura. Se realizará una única entrega antes del 18 de Enero. Solo en caso de tener que presentarse al M4 se realizará una segunda entrega antes del 4 de Febrero. 
+
+En las entregas, el código fuente estará disponible en el repositorio de decide-andarax, y la dcumentación correspondiente estará disponible en la wiki asociada a ese mismo repositorio
+
+###Política de nombrado e identifiación de los entregables
+
+## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
 El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. El proceso que sigue esta propuesta es el siguiente:
