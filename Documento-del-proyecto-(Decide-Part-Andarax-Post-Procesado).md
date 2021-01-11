@@ -31,7 +31,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 13 | 417 | 10 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta
 [Laso Escot, María](https://github.com/marlasesc) | HH | 6 | YY | 6 | 10 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, e implementación de las pruebas de carga.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 7 | YY | 2 | 4 | Implementación de algoritmo de recuento borda y una prueba
-[Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 258 | 10 | 6 | Implementación de algoritmo de webster y recuento de borda, e implementación de pruebas
+[Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 258 | 10 | 6 | Implementación de algoritmol de webster, recuento de borda y hamilton, e implementación de pruebas
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
