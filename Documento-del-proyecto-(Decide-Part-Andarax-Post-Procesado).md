@@ -78,6 +78,10 @@ El algoritmo de voto por sustracción permite la realización de votos sustracti
 
 En cuanto a su implementación, se encuentra en la función subtrac(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo calculará cual es la cantidad de votos finales de cada opción, es decir, sumará y restará los votos a cada opción según los resultados que hayan obtenido en las elecciones. Tras esto, el algoritmo llamara a la función dhont(), a la cuál le pasará la variable seats y la suma final de cada opción en la variable options. Finalmente, será la función dhont() la encargada de generar el resultado final de las elecciones.
 
+El algoritmo de Hamilton es un método similar al de d'Hont y webster dónde se hace el reparto de unos escaños, sin embargo en esta método se calcula a cada una de las opciones una cuota según la cantidad de votos que han obtenido y se multiplica por los escaños totales, obteniendo así la cantidad de escaños que obtiene esta opción. Para conocer más sobre el método Hamilton pinche: [aquí](https://es.wikipedia.org/wiki/Regla_de_Hamilton).
+
+En cuanto a su implementación, se encuentra en la función hamilton(). El algoritmo recibe como parámetros: "seats", el cual identifica la cantidad de escaños a repartir en la votación, y "options", el cual contiene una lista de diccionarios con los nombres, identificadores y número de votos de los participantes en la votación. El algoritmo repartirá los escaños según los pasos definidos en el algoritmo de [Hamilton](https://es.wikipedia.org/wiki/Regla_de_Hamilton), y una vez obtenidos los resultados, el algoritmo responderá con un una lista de diccionarios, en la que vendrán las opciones por el número de escaños obtenidos. El diccionario de cada opción contendrá su nombre, su número, el número de votos y el número de escaños obtenidos, que estará definido en la variable 'postproc'.
+
 Cambios que se han desarrollado para el proyecto:
 
 1. Aplicar paridad a los resultados.
