@@ -248,13 +248,13 @@ El cambio que proponemos consiste en la implementación del algoritmo de Webster
 
 1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enchancement' y se le asigna a uno o varios miembros del equipo de post procesado,
 2. Los miembros asignados se encargaran de crear una nueva rama a raíz de 'develop' nombrándola de la siguiente forma: postproc-funcionalidad, en nuestro caso seria postproc-webstermod.
-3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo.
-4. Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, donde será analizado por Travis para asegurar que no se ha perturbado la integridad del equipo.
+3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo con el comando 'git clone URL_DEL_REPOSITORIO' y se cambiará a la rama con 'git fetch postproc-webstermod'.
+4. Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, con 'git add .' para añadir los cambios,'git commit - m "mensaje"' para realizar el commit y 'git push' para subirlo al repositorio, donde será analizado por Travis para asegurar que no se ha perturbado la integridad del equipo.
 5. Sin cerrar la issue, el equipo abrirán y se asignarán la issue indicando que se procede a realizar los tests pertinentes para asegurar que el algoritmo funciona correctamente.
-6. Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se suben los tets, siendo analizados nuevamente por Travis.
+6. Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se suben los tets, siguiendo los comandos previamente mencionados y siendo analizados nuevamente por Travis.
 7. Con la nueva característica lista, se realiza una pull request con el contenido establecido.
 8. Se comprueba que no se rompe la integridad del repositorio.
-9. Nuestra característica ya está lista en 'develop' para una futura versión de 'master'.
+9. Nuestra característica ya está lista en 'develop' para una futura versión de 'master', donde se ejecutará Travis y desplegará la página en Heroku.
 
 ### Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
