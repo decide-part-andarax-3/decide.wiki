@@ -166,21 +166,34 @@ Ya conectado se nos pedirá el usuario y contraseña de nuestro sistema, una vez
 
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
-En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, el problema que surja debe estar originado en nuestro módulo, mientras que en el segundo caso, el problema debe de tener origen en algún módulo externo al nuestro, causando problemas en el nuestro.
+En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, debe estar originado en nuestro módulo, mientras que en el segundo caso, debe de tener origen externo a nuestro equipo.
 
 ### Gestión de incidencias internas
+A continuación se expondrá el proceso que se debe seguir para la creación de incidencias para añadir características:
+
+1. Para poder crear la incidencia de este tipo, la característica debe ser referente a lo que se abarca de nuestro módulo.
+2. A continuación nos dirigiremos al apartado de 'Projects', y nos dirigimos a nuestro proyecto, donde crearemos la issue, con un título que resuma la característica, con una descripción que defina la característica, se le añade la label 'enhancement' y se asigna a uno o varios de los miembros del equipo.
+3. Se procederá a crear una rama a raíz de 'develop', nombrándola tal que 'postproc-característica', y el equipo comenzará a trabajar en dicha rama.
+4. Tras desarrollar el algoritmo, se realizará un commit, resumiendo en el mensaje lo realizado en este y Travis se asegurará que no se rompe la integridad del repositorio.
+5. Tras esto, el equipo se hará cargo de abrir una nueva incidencia, indicando que se van a realizar las pruebas de esta característica, añadiendo la label 'test' y asignándola a las personas a cargo del desarrollo de la característica.
+6. Se vuelve a la misma rama, comenzado a realizar los tests pertinentes, realizando el commit, volviéndose a comprobar la integridad con Travis.
+7. Una vez hecho, se realizará la pull request siguiendo la plantilla establecida, cerrando las issues relacionadas y quedando resuelta la incidencia.
+
+Dicho proceso se puede observar en las siguientes issues sobre la implementacion de la lye de D'hont: [Issue característica](https://github.com/decide-part-andarax-2/decide/issues/2) y [Isuue tests](https://github.com/decide-part-andarax-2/decide/issues/5). En dichas issues observamos que ha creado una issue entorno a la característica, indicando que se desea desarrollar, con la label 'enhancement' y unos miembros asignados. Posteriormente se crea la issue de los tests de dicha característica, con la label 'test' y repitiendo los miembros asignados. Ambas se cierran tras realizar la [pull request](https://github.com/decide-part-andarax-2/decide/pull/14).
+
 A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo:
 
 1. Para poder crear la incidencia de este tipo, el problema debe de estar originado en nuestro módulo, sin afectar al resto del proyecto.
 2. A continuación nos dirigiremos al apartado 'Issues' del repositorio en GitHub, generando aquí la issue sobre nuestro problema, avisando por los canales de comunicación al equipo.
 3. El contenido de la issue debe de seguir esta estructura: resumen del problema, cómo replicar dicho problema y finalmente indicar la posible fuente del problema. Además se les debe asignar esta issue a quienes estuvieron desarrollando la característica problemática, junto a la label 'bug'.
-4. Cuando las personas logren resolver el problema, deben dirigirse a la issue en cuestión e indicar los cambios realizados para resolver el problema, quienes han estado involucrados en la solución y los commits que reflejan estos cambios. Además, se avisará al resto del equipo a través de los canales de comunicación definidos.
-5. Finalmente se cierra la issue una vez resuelto el problema. 
+4. Se creará una nueva rama si se ha hecho merge con develop, sino se podrá trabajar en la propia rama de la característica problemática.
+5. Cuando las personas logren resolver el problema, deben dirigirse a la issue en cuestión e indicar los cambios realizados para resolver el problema, quienes han estado involucrados en la solución y los commits que reflejan estos cambios. Además, se avisará al resto del equipo a través de los canales de comunicación definidos.
+6. Finalmente se cierra la issue una vez resuelto el problema. 
 
 Dicho proceso lo podemos ver reflejado en la siguiente [incidencia ](https://github.com/decide-part-andarax/decide/issues/32). En esta issue podemos observar que se ha encontrado un fallo del algoritmo de mayoría relativa durante la ejecución de los tests, indicando como replicar el problema y la posible fuente del problema. Se añade la label 'bug' y se les asigna a las personas involucradas en el desarrollo del algoritmo, posteriormente se añade el comentario indicando como se ha solucionado el problema y los commits donde se refleja la solución.
 
 ### Gestión de incidencias externas
-A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo, pero que dicho problema está relacionado con módulos externos al nuestro:
+A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo, pero que dicho problema esté relacionado con módulos externos al nuestro o que recibimos un aviso externo de un fallo:
 
 1. Para poder crear la incidencia de este tipo, el problema debe de estar relacionado con nuestro módulo pero estando originado en un módulo externo.
 2. A continuación nos dirigiremos al apartado 'Issues' del repositorio en GitHub, generando aquí la issue sobre nuestro problema, avisando por los canales de comunicación al conjunto de equipos.
@@ -278,7 +291,7 @@ se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. El proceso que sigue esta propuesta es el siguiente:
 
-1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enchancement' y se le asigna a uno o varios miembros del equipo de post procesado,
+1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enhancement' y se le asigna a uno o varios miembros del equipo de post procesado,
 2. Los miembros asignados se encargaran de crear una nueva rama a raíz de 'develop' nombrándola de la siguiente forma: postproc-funcionalidad, en nuestro caso seria postproc-webstermod.
 3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo con el comando 'git clone URL_DEL_REPOSITORIO' y se cambiará a la rama con 'git fetch postproc-webstermod'.
 4. Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, con 'git add .' para añadir los cambios,'git commit - m "mensaje"' para realizar el commit y 'git push' para subirlo al repositorio, donde será analizado por Travis para asegurar que no se ha perturbado la integridad del equipo.
