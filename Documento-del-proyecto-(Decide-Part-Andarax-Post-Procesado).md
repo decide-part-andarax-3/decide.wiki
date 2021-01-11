@@ -241,5 +241,17 @@ Se explicarán los procesos, técnicas y herramientas para la gestión de las li
 ### Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
+El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. El proceso que sigue esta propuesta es el siguiente:
+
+1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enchancement' y se le asigna a uno o varios miembros del equipo de post procesado,
+2. Los miembros asignados se encargaran de crear una nueva rama a raíz de 'develop' nombrándola de la siguiente forma: postproc-funcionalidad, en nuestro caso seria postproc-webstermod.
+3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo.
+4. Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, donde será analizado por Travis para asegurar que no se ha perturbado la integridad del equipo.
+5. Sin cerrar la issue, el equipo abrirán y se asignarán la issue indicando que se procede a realizar los tests pertinentes para asegurar que el algoritmo funciona correctamente.
+6. Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se suben los tets, siendo analizados nuevamente por Travis.
+7. Con la nueva característica lista, se realiza una pull request con el contenido establecido.
+8. Se comprueba que no se rompe la integridad del repositorio.
+9. Nuestra característica ya está lista en 'develop' para una futura versión de 'master'.
+
 ### Conclusiones y trabajo futuro
 se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
