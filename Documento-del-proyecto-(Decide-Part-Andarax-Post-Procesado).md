@@ -207,7 +207,7 @@ Ahora se configurará la base de datos creando el usuario y la base de datos, se
 
 Para poder lanzar la aplicación necesitamos un archivo local_setting.py, por lo que se hará una copia el archivo local_setting.example.py y se cambiara lo siguiente:
 
-```BASEURL = 'http://localhost:8000'
+`BASEURL = 'http://localhost:8000'
 
 APIS = {
     'authentication': BASEURL,
@@ -230,7 +230,7 @@ DATABASES = {
         'HOST': 'localhost',
         'PORT': '5432',
     }
-}```
+}`
 
 Una vez guardados los cambios se ejecutará
 
