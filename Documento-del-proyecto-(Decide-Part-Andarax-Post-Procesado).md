@@ -175,7 +175,37 @@ Y ya estaría preparado el entorno para el desarrollo.
 
 **Instalación de Decide**
 
-A partir de este punto la configuración es valida tanto para la máquina virtual como las particiones con el sistema Ubuntu 20.4.
+A partir de este punto la configuración es valida tanto para la máquina virtual como las particiones con el sistema Ubuntu 20.4. En primer lugar se creará un entorno virtual de python. Para ello se ejecutaran los siguientes comandos, primero instalando Python y la base de datos a emplear.
+
+* `sudo apt-get update`
+* `sudo apt-get install python3 python3-venv python3-pip postgresql libpq-dev`
+* `python3 -m venv <name>`
+
+Para activar el entorno se ejecuta:
+
+* `source <myenvname>/bin/activate`
+
+Y para desactivarlo:
+
+* `deactivate`
+
+Se creara una carpeta donde se alojará el repositorio y procederemos a clonarlo.
+
+* `git clone https://github.com/decide-part-andarax-2/decide.git`
+
+Para poder ejecutarlo en local necesitaremos instalar los requerimientos especificados en requirement.txt.
+
+* `pip install wheel`
+* `pip install -r requirements.txt`
+
+Ahora se configurará la base de datos creando el usuario y la base de datos, se puede colocar el usuario, contraseña, nombre de la base de datos que se deseé.
+
+* `sudo su - postgres`
+* `psql -c "create user decide with password 'complexpassword'"`
+* `psql -c "create database decidedb owner decide"`
+* `exit`, para poder salir de postgres
+
+
 
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
