@@ -29,7 +29,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 13 | 417 | 10 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta
-[Laso Escot, María](https://github.com/marlasesc) | HH | 6 | YY | 6 | 10 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, e implementación de las pruebas de carga.
+[Laso Escot, María](https://github.com/marlasesc) | 60 | 11 | YY | 6 | 17 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, una prueba de vista e implementación de una prueba de carga.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 9 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 258 | 10 | 6 | Implementación de algoritmol de webster, recuento de borda y hamilton, e implementación de pruebas
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
@@ -43,6 +43,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 La aportación de **Fco. Javier González Lugo** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Afragonlug+), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas.
+
+La aportación de **María Laso Escot** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Amarlasesc), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas y también todos los [Commits](https://github.com/decide-part-andarax-2/decide/commits/develop?author=marlasesc) que ha realizado.
 
 ### Integración con otros equipos
 
