@@ -75,29 +75,17 @@ En nuestro equipo nos hemos organizado en parejas para poder llevar a cabo la pr
 
 Para cumplir con las normas del proyecto, cada pareja ha implementado dos incrementos. La forma de trabajar ha sido ir turnando pantalla compartida y una sesión mediante la herramienta Live Share de Visual Studio Code (para compartir código simultáneamente), siendo un miembro de la pareja quién hacía los commits en algunas sesiones y en otras el otro miembro, pero siendo la carga de trabajo la misma, y por lo tanto el esfuerzo se computará igual para los mismos miembros de la pareja. 
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
-------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Gámez Larrad, Jesús](https://github.com/jesgamlar) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. 
-[Gómez Rodríguez, Julián](https://github.com/JulianGR) | 69 | 25 | 305 | 3 | 6 | Autenticación mediante Facebook y Autenticación mediante Google. 
-[Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y Autenticación de dos factores 
-[Suárez Bono, Antonio](https://github.com/antsuabon) | 67 | 21 | 381 | 14 | 9 | Autenticación mediante correo electrónico y Autenticación de dos factores
-[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 66 | 28 | 331 | 9 | 8 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
-[Soult Toscano, Julia](https://github.com/julsoutos) | 66 | 35 | 331 | 9 | 14 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub.
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento | Commits e Issues |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | ------------- | 
+[Gámez Larrad, Jesús](https://github.com/jesgamlar) | HH | XX | YY | ZZ | II | Autenticación mediante Facebook y Autenticación mediante Google. | <ul><li> [Commits Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/commits/develop?author=jesgamlar)</li><li> [Issues Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajesgamlar) </li></ul>
+[Gómez Rodríguez, Julián](https://github.com/JulianGR) | 69 | 25 | 305 | 3 | 6 | Autenticación mediante Facebook y Autenticación mediante Google. | <ul><li> [Commits Julián Gómez Rodríguez](https://github.com/decide-part-andarax-2/decide/commits/develop?author=JulianGR)</li><li> [Issues Julián Gómez Rodríguez ](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3AJulianGR) </li></ul>
+[Navarro Pliego, Javier](https://github.com/javnavpli) | HH | XX | YY | ZZ | II | Autenticación mediante correo electrónico y Autenticación de dos factores | <ul><li> [Commits Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/commits/develop?author=javnavpli)</li><li> [Issues Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajavnavpli)  </li></ul>
+[Suárez Bono, Antonio](https://github.com/antsuabon) | 67 | 21 | 381 | 14 | 9 | Autenticación mediante correo electrónico y Autenticación de dos factores |  <ul><li> [Commits Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/commits/develop?author=antsuabon) </li><li>[Issues Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Aantsuabon) </li></ul>
+[Rodríguez Garrido, Pablo](https://github.com/PabloRodriguezGarrido11) | 66 | 28 | 331 | 9 | 8 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub. | <ul><li> [Commits Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/commits/develop?author=PabloRodriguezGarrido11)</li><li> [Issues Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3APabloRodriguezGarrido11) </li></ul>
+[Soult Toscano, Julia](https://github.com/julsoutos) | 66 | 35 | 331 | 9 | 14 | Formulario de registro para nuevos usuarios y Autenticación mediante GitHub. | <ul><li> [Commits Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/commits/develop?author=julsoutos) </li><li>[Issues Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajulsoutos) </li></ul>
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII 
 
-Para comprobar los commits (de forma detallada) e issues de cada miembro, podemos acceder a estos enlaces:
-* [Commits Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/commits/develop?author=jesgamlar)
-* [Issues Jesús Gámez Larrad](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajesgamlar)
-* [Commits Julián Gómez Rodríguez](https://github.com/decide-part-andarax-2/decide/commits/develop?author=JulianGR)
-* [Issues Julián Gómez Rodríguez ](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3AJulianGR)
-* [Commits Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/commits/develop?author=javnavpli)
-* [Issues Javier Navarro Pliego](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajavnavpli) 
-* [Commits Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/commits/develop?author=antsuabon)
-* [Issues Antonio Suárez Bono](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Aantsuabon)
-* [Commits Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/commits/develop?author=PabloRodriguezGarrido11)
-* [Issues Pablo Rodríguez Garrido](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3APabloRodriguezGarrido11)
-* [Commits Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/commits/develop?author=julsoutos)
-* [Issues Julia Soult Toscano](https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajulsoutos)
+
 
 Para contabilizar los commits y las líneas de código exactas se han utilizado los siguientes comandos en consola:
 ```
