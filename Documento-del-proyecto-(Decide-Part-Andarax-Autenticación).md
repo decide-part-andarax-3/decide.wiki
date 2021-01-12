@@ -88,9 +88,13 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento | Commi
 
 
 Para contabilizar los commits y las líneas de código exactas se han utilizado los siguientes comandos en consola:
+
 ```
-git shortlog -s -n --all : Para contar los commits por usuario.
-git ls-files -z | xargs -0n1 git blame -w | perl -n -e '/^.*\((.*?)\s*[\d]{4}/; print $1,"\n"' | sort -f | uniq -c | sort -n : Para contar las líneas de código por usuario.
+# Para contar los commits por usuario.
+git shortlog -s -n --all 
+
+# Para contar las líneas de código por usuario.
+git ls-files -z | xargs -0n1 git blame -w | perl -n -e '/^.*\((.*?)\s*[\d]{4}/; print $1,"\n"' | sort -f | uniq -c | sort -n
 ```
 
 El resto de indicadores (horas, pruebas e issues) se han contabilizado de forma manual.
