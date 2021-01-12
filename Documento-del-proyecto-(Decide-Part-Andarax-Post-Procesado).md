@@ -258,14 +258,19 @@ Indicadores de calidad
 
 ### Proceso definido para las liberaciones
 
-En principio solo se contempla una única liberación, que se realizará a partir de la rama master una vez todos los incrementos funcionales de todos los grupos de decide-andarax estén operativos en la rama develop. Se espera que esto ocurra con suficiente antelación a la fecha establecida en el entregable M3. Solo entonces, y previamente a comprobar que no hay fallos, se mergeará la rama develop a master y, tras comprobar una vez más que no hay errores, se realizará la liberación 1.0.
+En principio solo se contempla una única liberación, que se realizará a partir de la rama master una vez todos los incrementos funcionales de todos los grupos de decide-andarax estén operativos en la rama develop. Se espera que esto ocurra con suficiente antelación a la fecha establecida en el entregable M3. Solo entonces, y previamente a comprobar que no hay fallos, se mergeará la rama develop a master y, tras comprobar una vez más que no hay errores, se realizará la liberación 1.0. 
 
-También queda contemplada la posibilidad de que se realicen liberaciones posteriores en caso de que no se supere la defensa del M3, y por tanto se haga necesario otra entrega para el M4. En ese caso, el procedimiento a seguir será idéntico, es decir, todas las modificaciones se harán en ramas a partir de develop, y cuando todo este listo se mergeará a master y se hará un nuevo release
+También queda contemplada la posibilidad de que se realicen liberaciones posteriores en caso de que no se supere la defensa del M3, y por tanto se haga necesario otra entrega para el M4. En ese caso, el procedimiento a seguir será idéntico, es decir, todas las modificaciones se harán en ramas a partir de develop, y cuando todo este listo se mergeará a master y se hará un nuevo release.
+
+En cuanto a la herramienta usada para las liberaciones, se ha elegido github por su facilidad de uso, especialmente al tratarse de un proyecto con integración continua. Para hacerla debemos ir a al área 'Releases' del repositorio y dar clic al botón de 'create new release'. A continuación se añadirá al nombre la versión, y la rama utilizar será siempre 'master'. 
+
+Las liberaciones así realizadas se considerarán como versiones de prueba o alpha, y el público general siempre tendrá acceso gratuito a ellas. 
+
 
 
 ### Elección de la licencia de Software
 
-Entre todos los grupos de decide-andarax se acordó que la licencia fuera AGPL, para mantenerla consistente con la licencia original de la aplicación decide. 
+Entre todos los grupos de decide-andarax se acordó que la licencia fuera AGPLv3 de tipo GNU, para mantenerla consistente con la licencia original de la aplicación decide. Se trata de una licencia de uso público, que permite copyleft, exime a los autores de responsabilidad y permit usar, estudiar, compartir y modificar el software con independencia de su uso, por lo que entedemos que es la más adecuada para un proyecto de carácter didáctico como el nuestro, ya que sería muy posible añadir incrementos extra a los nuestros. 
 
 
 ### Procesos definidos para el despliegue
@@ -282,9 +287,11 @@ En tercer lugar, como alternativa al despliegue local en entorno virtual, se est
 
 Las entregas se establecen en función del calendario de la asignatura. Se realizará una única entrega antes del 18 de Enero. Solo en caso de tener que presentarse al M4 se realizará una segunda entrega antes del 4 de Febrero. 
 
-En las entregas, el código fuente estará disponible en el repositorio de decide-andarax, y la dcumentación correspondiente estará disponible en la wiki asociada a ese mismo repositorio
+En las entregas, el código fuente estará disponible en el repositorio de decide-andarax, y la documentación correspondiente estará disponible en la wiki asociada a ese mismo repositorio
 
 ### Política de nombrado e identifiación de los entregables
+
+Para nombrar los entregables, seguirán los mismos patrones descritos para las ramas y los releases. Es decir, cada entregable, se llamará decide-andarax-v X.0, siendo X un número entero que empieza como uno e irá ascendiendo a medida que se hagan nuevos releases, si es que se hacen.
 
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
