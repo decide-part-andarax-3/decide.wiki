@@ -158,17 +158,24 @@ _Port: 2223_
 
 Ya conectado se nos pedirá el usuario y contraseña de nuestro sistema, una vez aceptada está listo para utilizarse. 
 
+La última parte para finalizar la preparación del entorno es la configurar la carpeta compartida. Para ello se entra en la configuración de la máquina virtual en el apartado de Carpetas Compartidas y se añade una nueva, colocando la dirección que va a tener en el sistema anfitrión y el punto de montaje en la máquina. También se debe dejar marcada la opción de Automontar.
 
+Una vez hecho esto se arranca la máquina y se ejecutan los siguientes comandos:
 
+`sudo apt-get update`
+`sudo apt-get install virtualbox-guest-dkms`
+`sudo apt-get install virtualbox-guest-utils`
 
+En este comando se debe especificar el usuario, como ejemplo utilizamos egc:
 
+`usermod -aG vboxsf egc`
+`reboot`
 
+Y ya estaría preparado el entorno para el desarrollo.
 
+**Instalación de Decide**
 
-
-
-
-
+A partir de este punto la configuración es valida tanto para la máquina virtual como las particiones con el sistema Ubuntu 20.4.
 
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
