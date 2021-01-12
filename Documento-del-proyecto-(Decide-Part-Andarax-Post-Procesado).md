@@ -1,7 +1,7 @@
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
-El proyecto realizado consiste en realizar un incremento en el proyecto Decide, en concreto nuestro equipo se ha encargado de realizar un incremento en el módulo de post procesado, añadir que en nuestro caso hemos trabajado en conjunto a otros dos equipos, quienes se han encargado de realizar un incremento en los módulos de autenticación y votación. El proyecto base de decide ofrecido por la asignatura ([EGC](https://github.com/EGCETSII/decide) consiste en una serie de módulos que, trabajando en equipo, ofrecen una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como administrador.
+El proyecto realizado consiste en realizar un incremento en el proyecto Decide, en concreto nuestro equipo se ha encargado de realizar un incremento en el módulo de post procesado, añadir que en nuestro caso hemos trabajado en conjunto a otros dos equipos, quienes se han encargado de realizar un incremento en los módulos de autenticación y votación. El proyecto base de decide ofrecido por la asignatura ([EGC](https://github.com/EGCETSII/decide)) consiste en una serie de módulos que, trabajando en equipo, ofrecen una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como administrador.
 
 De forma resumida podemos establecer que nuestro incremento consiste en:
 * **Aplicar paridad a los resultados**: en concreto se aplica paridad a los resultados del algoritmo de la ley de D'hont, siendo este el que asigna escaños y el más apto para aplicarle paridad, asignando los escaños de una opción de la forma más equilibrada posible entre hombres y mujeres.
@@ -279,7 +279,7 @@ Para ejecutar las pruebas de carga se estar en la carpeta loadtest que debe cont
 En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, debe estar originado en nuestro módulo, mientras que en el segundo caso, debe de tener origen externo a nuestro equipo.
 
 ### Gestión de incidencias internas
-A continuación se expondrá el proceso que se debe seguir para la creación de incidencias para añadir características:
+A continuación se expondrá el proceso que se debe seguir para la creación de incidencias para añadir características por parte de un miembro del equipo:
 
 1. Para poder crear la incidencia de este tipo, la característica debe ser referente a lo que se abarca de nuestro módulo.
 2. A continuación nos dirigiremos al apartado de 'Projects', y nos dirigimos a nuestro proyecto, donde crearemos la issue, con un título que resuma la característica, con una descripción que defina la característica, se le añade la label 'enhancement' y se asigna a uno o varios de los miembros del equipo.
@@ -289,7 +289,7 @@ A continuación se expondrá el proceso que se debe seguir para la creación de 
 6. Se vuelve a la misma rama, comenzado a realizar los tests pertinentes, realizando el commit, volviéndose a comprobar la integridad con Travis.
 7. Una vez hecho, se realizará la pull request siguiendo la plantilla establecida, cerrando las issues relacionadas y quedando resuelta la incidencia.
 
-Dicho proceso se puede observar en las siguientes issues sobre la implementacion de la lye de D'hont: [Issue característica](https://github.com/decide-part-andarax-2/decide/issues/2) y [Isuue tests](https://github.com/decide-part-andarax-2/decide/issues/5). En dichas issues observamos que ha creado una issue entorno a la característica, indicando que se desea desarrollar, con la label 'enhancement' y unos miembros asignados. Posteriormente se crea la issue de los tests de dicha característica, con la label 'test' y repitiendo los miembros asignados. Ambas se cierran tras realizar la [pull request](https://github.com/decide-part-andarax-2/decide/pull/14).
+Dicho proceso se puede observar en las siguientes issues sobre la implementación de la ley de D'hont: [Issue característica](https://github.com/decide-part-andarax-2/decide/issues/2) y [Isuue tests](https://github.com/decide-part-andarax-2/decide/issues/5). En dichas issues observamos que ha creado una issue entorno a la característica, indicando que se desea desarrollar, con la label 'enhancement' y unos miembros asignados. Posteriormente se crea la issue de los tests de dicha característica, con la label 'test' y repitiendo los miembros asignados. Ambas se cierran tras realizar la [pull request](https://github.com/decide-part-andarax-2/decide/pull/14).
 
 A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo:
 
@@ -302,8 +302,28 @@ A continuación se expondrá el proceso que se debe seguir para lograr resolver 
 
 Dicho proceso lo podemos ver reflejado en la siguiente [incidencia ](https://github.com/decide-part-andarax/decide/issues/32). En esta issue podemos observar que se ha encontrado un fallo del algoritmo de mayoría relativa durante la ejecución de los tests, indicando como replicar el problema y la posible fuente del problema. Se añade la label 'bug' y se les asigna a las personas involucradas en el desarrollo del algoritmo, posteriormente se añade el comentario indicando como se ha solucionado el problema y los commits donde se refleja la solución.
 
+Para las incidencias referentes a la documentación:
+
+1. Para poder crear la incidencia de este tipo, la documentación debe ser desarrollada entorno de nuestro equipo.
+2. A continuación nos dirigiremos al apartado de 'Projects', y nos dirigimos a nuestro proyecto, donde crearemos la issue, con un título que resuma la documentación a realizar, con una descripción que defina la documentación, se le añade la label 'documentation' y se asigna a uno o varios de los miembros del equipo.
+3. Una vez realizada, podemos dar por cerrada la incidencia.
+
+Dicha plantilla podemos verla aplicada en esta [Issue](https://github.com/decide-part-andarax-2/decide/issues/181), indicando que parte de la documentación se va a desarrollar, el miembro asignado y la label correspondiente, y cuando se acaba de realizar, se cierra.
+
 ### Gestión de incidencias externas
-A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo, pero que dicho problema esté relacionado con módulos externos al nuestro o que recibimos un aviso externo de un fallo:
+A continuación se expondrá el proceso que se debe seguir para la creación de incidencias para añadir características por parte externa al equipo:
+
+1. Para poder crear la incidencia de este tipo, la característica debe ser referente a lo que se abarca de nuestro módulo.
+2. A continuación nos dirigiremos al apartado de 'Projects', y nos dirigimos a nuestro proyecto, donde crearemos la issue, con un título que resuma la característica, con una descripción que defina la característica, se le añade la label 'enhancement' y se asigna a uno o varios de los miembros del equipo.
+3. Se procederá a crear una rama a raíz de 'develop', nombrándola tal que 'postproc-característica', y el equipo comenzará a trabajar en dicha rama.
+4. Tras desarrollar el algoritmo, se realizará un commit, resumiendo en el mensaje lo realizado en este y Travis se asegurará que no se rompe la integridad del repositorio.
+5. Tras esto, el equipo se hará cargo de abrir una nueva incidencia, indicando que se van a realizar las pruebas de esta característica, añadiendo la label 'test' y asignándola a las personas a cargo del desarrollo de la característica.
+6. Se vuelve a la misma rama, comenzado a realizar los tests pertinentes, realizando el commit, volviéndose a comprobar la integridad con Travis.
+7. Una vez hecho, se realizará la pull request siguiendo la plantilla establecida, cerrando las issues relacionadas, respondiendo al solicitante y quedando resuelta la incidencia.
+
+Este proceso no se ha presentado durante el desarrollo del proyecto, con lo que no podemos ofrecer una aplicación de esta.
+
+A continuación se expondrá el proceso que se debe seguir para lograr resolver los problemas encontrados durante el desarrollo de nuestro módulo, pero que dicho problema esté relacionado con módulos externos al nuestro o que recibimos un aviso externo de un fallo nuestro:
 
 1. Para poder crear la incidencia de este tipo, el problema debe de estar relacionado con nuestro módulo pero estando originado en un módulo externo.
 2. A continuación nos dirigiremos al apartado 'Issues' del repositorio en GitHub, generando aquí la issue sobre nuestro problema, avisando por los canales de comunicación al conjunto de equipos.
@@ -311,7 +331,7 @@ A continuación se expondrá el proceso que se debe seguir para lograr resolver 
 4. Cuando las personas logren resolver el problema, deben dirigirse a la issue en cuestión e indicar los cambios realizados para resolver el problema, quienes han estado involucrados en la solución y los commits que reflejan estos cambios. Además, se avisará al resto del equipo a través de los canales de comunicación definidos.
 5. Finalmente se cierra la issue una vez resuelto el problema. 
 
-En nuestro caso no ha surgido ningún problema de este tipo con lo que lamentablemente no podemos ofrecer un caso de la aplicación de este proceso. 
+Un caso se puede observar en esta [Issue](https://github.com/decide-part-andarax-2/decide/issues/178), referente a un fallo del módulo de booth, describiendo el problema, los pasos a seguir, con la label 'bug' y un posible origen del fallo, en este caso no se encuentran más personas asignadas ya que no hay un equipo a cargo de dicho módulo. 
 
 ## Gestión del código fuente (1.500 palabras aproximadamente)
 ### Herramientas utilizadas
