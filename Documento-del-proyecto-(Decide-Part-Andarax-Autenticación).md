@@ -498,8 +498,34 @@ Siguiendo el script de arriba deberíamos poder haber conseguido desplegar la ap
 
 #### Docker
 
-#### Heroku
+El uso de Docker es similar al de los entornos virtuales de Python (VENV), pero pudiéndose extender a despliegues en la nube. Después de seguir los pasos para instalar Docker de la wiki ([https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores](https://1984.lsi.us.es/wiki-egc/index.php/Despliegue_de_aplicaciones:_Contenedores)), solamente hay seguir estos comandos:
 
+```
+cd decide/docker
+
+docker-compose up -d
+```
+
+Eso desplegará la imagen, y por la consola saldrá una URL de localhost que podremos copiar y a la que podremos acceder desde el navegador. Este `docker-compose up -d` coge la configuración de despliegue que haya en el fichero _docker-compose.yaml_ y crea una imagen en docker. Para parar los servicios de este conjunto de imágenes, usamos
+
+```
+docker-compose down
+```
+
+
+#### Heroku
+Finalmente, en Heroku es donde se desplegará la aplicación. Para ello, tendremos que crear un proyecto en Heroku, el cual tendrá una Key, que servirá para identificar al proyecto. Para enlazar Heroku con Travis, hay que añadir al final del fichero de _.travis.yml_ la siguiente configuración:
+
+```
+deploy:
+  provider: heroku
+  app: <<your app name>>
+  strategy: git
+  api_key: <<your api key>>
+```
+Así, especificamos a Travis que intente hacer un push al proyecto de Heroku, desde la rama que queramos. En el caso de nuestra aplicación, esa rama será **master**. Asimismo, se han seguido los pasos de la práctica ([https://1984.lsi.us.es/wiki-egc/index.php/Integraci%C3%B3n_Continua_y_Despliegue_Continuo](https://1984.lsi.us.es/wiki-egc/index.php/Integraci%C3%B3n_Continua_y_Despliegue_Continuo)) para encriptar la Key de Heroku. 
+
+También, como buena práctica, se han eliminado del fichero de _settings.py_ las api keys y los secrets de las diferentes plataformas de OAuth2 (Google, Facebook, Github) y se han colocado directamente en Heroku como variables de entorno. Esto se hace porque si _hardcodeamos_ las api keys y los secrets en el código directamente, son accesibles a todo internet, y pueden aparecer demasiadas requests - haciendo que el servicio nos bloquee -, o directamente tener un gran agujero de seguridad. 
 
 
 ***
