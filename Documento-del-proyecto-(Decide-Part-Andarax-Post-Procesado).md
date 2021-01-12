@@ -207,30 +207,32 @@ Ahora se configurará la base de datos creando el usuario y la base de datos, se
 
 Para poder lanzar la aplicación necesitamos un archivo local_setting.py, por lo que se hará una copia el archivo local_setting.example.py y se cambiara lo siguiente:
 
-`BASEURL = 'http://localhost:8000'`
+```python
+BASEURL = 'http://localhost:8000'
 
-`APIS = {`
-    `'authentication': BASEURL,`
-    `'base': BASEURL,`
-    `'booth': BASEURL,`
-    `'census': BASEURL,`
-    `'mixnet': BASEURL,`
-    `'postproc': BASEURL,`
-    `'store': BASEURL,`
-    `'visualizer': BASEURL,`
-    `'voting': BASEURL,`
-`}`
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
 
-`DATABASES = {`
-    `'default': {`
-        `'ENGINE': 'django.db.backends.postgresql',`
-        `'NAME': 'decidedb',`
-        `'USER': 'decide',`
-        `'PASSWORD': 'complexpassword',`
-        `'HOST': 'localhost',`
-        `'PORT': '5432',`
-    `}`
-`}`
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decide',
+        'PASSWORD': 'complexpassword',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+```
 
 Una vez guardados los cambios se ejecutará
 
