@@ -205,8 +205,73 @@ Ahora se configurará la base de datos creando el usuario y la base de datos, se
 * `psql -c "create database decidedb owner decide"`
 * `exit`, para poder salir de postgres
 
+Para poder lanzar la aplicación necesitamos un archivo local_setting.py, por lo que se hará una copia el archivo local_setting.example.py y se cambiara lo siguiente:
 
+```BASEURL = 'http://localhost:8000'
 
+APIS = {
+    'authentication': BASEURL,
+    'base': BASEURL,
+    'booth': BASEURL,
+    'census': BASEURL,
+    'mixnet': BASEURL,
+    'postproc': BASEURL,
+    'store': BASEURL,
+    'visualizer': BASEURL,
+    'voting': BASEURL,
+}
+
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'decidedb',
+        'USER': 'decide',
+        'PASSWORD': 'complexpassword',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}```
+
+Una vez guardados los cambios se ejecutará
+
+* `python ./manage.py migrate`
+
+Y se podra desplegar en local:
+
+* `python ./manage.py runserver 0.0.0.0:8000`
+
+**Instalación de entorno de pruebas**
+
+Al haber distintos tipos de pruebas se necesita instalar una serie de dependencias, pero primero hay que hacer un pequeño cambio con el usuario para que pueda crear bases de datos.
+
+* `sudo su - postgres`
+* `psql -c "alter user decide createdb"`
+* `exit`, para poder salir de postgres
+
+El usuario que alteres debe ser el mismo que se creó anteriormente y se coloco en el local_setting.py.
+
+Para ejecutar las pruebas de cobertura se necesitará:
+
+* `pip install coverage`
+
+Para ejecutar las pruebas de vistas se necesitará:
+
+* `sudo apt install chromium-browser chromium-chromedriver`
+* `pip install selenium`
+
+Para ejecutar las pruebas de carga se necesitará:
+
+* `pip install locust`
+* `pip install requests`
+
+Ya instaladas las dependencias se pueden ejecutar las pruebas, para ejecutar los dos primeros tipos de pruebas se deberá estar en la carpeta que contenga el archivo manage.py.
+
+* `python ./manage.py test`, ejecutará todas las pruebas que contenga el proyecto.
+* `python ./manage.py test <nombre-modulo>`, ejecutará sólo las pruebas que estén contenidas en el modulo indicado.
+
+Para ejecutar las pruebas de carga se estar en la carpeta loadtest que debe contener un archivo locustfile.py que contienen las pruebas y se deberá poner el siguiente comando:
+
+* `locust <nombre-prueba>`
 
 ## Gestión de incidencias (1.500 palabras aproximadamente)
 En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, debe estar originado en nuestro módulo, mientras que en el segundo caso, debe de tener origen externo a nuestro equipo.
