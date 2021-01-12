@@ -71,13 +71,13 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [commits alesansaa]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=alesansaa
 [commits javvazzam]:https://github.com/decide-part-andarax-2/decide/commits/develop?author=javvazzam
 
-[issues danaremar]:https://github.com/decide-part-andarax-2/decide/issues?q=author%3Adanaremar
-[issues edubotdom]:https://github.com/decide-part-andarax-2/decide/issues?q=author%3Aedubotdom
-[issues juanogtir]:https://github.com/decide-part-andarax-2/decide/issues?q=author%3Ajuanogtir
-[issues jossanrui5]:https://github.com/decide-part-andarax-2/decide/issues?q=author%3Ajossanrui5
-[issues alesansaa]:https://github.com/decide-part-andarax-2/decide/issues?q=author%3Aalesansaa
-[issues javvazzam]:https://github.com/decide-part-andarax-2/decide/issues?q=author%3Ajavvazzam
-[issues equipo]:https://github.com/decide-part-andarax-2/decide/issues?q=project%3Adecide-part-andarax-2%2Fdecide%2F4+
+[issues danaremar]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Adanaremar
+[issues edubotdom]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Aedubotdom
+[issues juanogtir]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajuanogtir
+[issues jossanrui5]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajossanrui5
+[issues alesansaa]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Aalesansaa
+[issues javvazzam]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+author%3Ajavvazzam
+[issues equipo]:https://github.com/decide-part-andarax-2/decide/issues?q=is%3Aissue+project%3Adecide-part-andarax-2%2Fdecide%2F4+
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
