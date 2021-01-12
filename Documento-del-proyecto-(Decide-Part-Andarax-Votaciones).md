@@ -50,8 +50,8 @@ Para disponer de un código  conciso y con una probabilidad de errores baja, se 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |
 [Arellano Martínez, Daniel] | 65 | [14][commits danaremar] | 327 | 13 | [11][issues danaremar] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
-[Botía Domingo, Eduardo Miguel] | 71 | [23][commits edubotdom]| 485 | 9 | [10][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
-[Noguerol Tirado, Juan] | 69 | [14][commits juanogtir] | 379 | 7 | [6][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
+[Botía Domingo, Eduardo Miguel] | 71 | [25][commits edubotdom]| 485 | 9 | [10][issues edubotdom] | Posibilidad para crear votaciones ordenadas y su integración con postprocesado
+[Noguerol Tirado, Juan] | 69 | [14][commits juanogtir] | 379 | 8 | [7][issues juanogtir] | Supervisar la creación de votaciones ordenadas, añadir tipo de postprocesado y validaciones
 [Sánchez Ruiz, José Manuel] | 65 | [12][commits jossanrui5]| 360 | 10 | [9][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 63 | [16][commits alesansaa]| 235 | 7 | [10][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
 [Vázquez Zambrano, Javier] | 66 | [19][commits javvazzam]| 353 | 8 | [13][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
