@@ -162,14 +162,14 @@ La última parte para finalizar la preparación del entorno es la configurar la 
 
 Una vez hecho esto se arranca la máquina y se ejecutan los siguientes comandos:
 
-`sudo apt-get update`
-`sudo apt-get install virtualbox-guest-dkms`
-`sudo apt-get install virtualbox-guest-utils`
+* `sudo apt-get update`
+* `sudo apt-get install virtualbox-guest-dkms`
+* `sudo apt-get install virtualbox-guest-utils`
 
 En este comando se debe especificar el usuario, como ejemplo utilizamos egc:
 
-`usermod -aG vboxsf egc`
-`reboot`
+* `usermod -aG vboxsf egc`
+* `reboot`
 
 Y ya estaría preparado el entorno para el desarrollo.
 
