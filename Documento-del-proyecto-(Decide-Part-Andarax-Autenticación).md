@@ -531,7 +531,17 @@ También, como buena práctica, se han eliminado del fichero de _settings.py_ la
 ***
 
 # Ejercicio de propuesta de cambio :arrows_clockwise:
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Para la propuesta de cambio, se proponen dos variantes, la A y la B. Se proponen dos y no una por el grado de dificultad, ya que la propuesta B es quizás demasiado compleja para realizarla durante el tiempo que tendremos disponibles en la defensa, además de depender de terceros (otra aplicación de OAuth2 como Instagram, Amazon...) para conseguir la clave. 
+
+Estas dos propuestas no son para hacerlas las dos, sino elegir una y llevarla a cabo. Son totalmente independientes.
+
+
+## Propuesta de cambio A: login en formulario
+
+## Propuesta de cambio B: nueva aplicación de OAuth2
+
+
+
 
 ***
 
