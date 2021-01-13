@@ -1,11 +1,3 @@
-# **//TODO**
-
-- Visión global del proceso de desarrollo (1.5k palabras)
-- Gestión de incidencias (1.5k palabras)
-- Conclusiones y trabajo futuro (1.5k palabras)
-
-BORRAR CUANDO TODO ESTÉ HECHO
-
 
 
 ***
@@ -550,7 +542,7 @@ Las liberaciones del proyecto son los estados finales del proyecto antes de ser 
 Las liberaciones se gestionarán mediante el siguiente sistema de versionado:
 Las liberaciones se  clasificaran con la nomenclatura vX.Y.Z, de tal forma que X incrementará cuando la diferencia de la aplicacion a la anterior sea de funcionalidades nuevas y completas, la Y cuando la diferencia sea de pequeños cambios en las funcionalidades existentes y la Z cuando los cambios sean meros hotfix.
 
-En el calendario se prevée ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente
+En el calendario se prevée ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente debido al final de la docencia de la asignatura.
 
 ## Gestión de despliegue
 
