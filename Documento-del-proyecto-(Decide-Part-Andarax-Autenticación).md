@@ -314,18 +314,97 @@ Para obtener más información entrar en: [Práctica 5](https://1984.lsi.us.es/w
 ***
 
 # Gestión de incidencias :warning:
-se describirá el proceso de gestión de incidencias que ha seguido en el proyecto. También deberá enlazar partes de su proyectos donde se evidencie que ha seguido ese proceso. 
+### · Introducción
 
-La gestión de incidencias debería contener explícitamente dos apartados. Uno de cómo se han gestionado la incidencias internas y otro el cómo se han gestionado y se ofrece protocolo para gestionar las incidencias externas tanto las recibidas como las que se reporten a otros subsistemas. Las internas son aquellas incidencias relacionadas con el propio equipo, las externas son aquellas que se gestionan con el resto de equipos del proyecto.
+Con objetivo de mantener un ritmo de producción adecuado y conseguir el producto final
+esperado debemos establecer un procedimiento para poder resolver los problemas que vayan
+surgiendo a lo largo del desarrollo. Para conseguir esto, para cada uno de los incidentes que
+surjan se debe dar una descripción clara y detallada, y, si ha sido posible, encontrar una
+solución para este, explicar cómo se ha podido llegar a esta. Además, vamos a diferenciar dos tipo de incidencias, según si están dirigidas o han surgido dentro de el equipo de desarrollo, o si son problemas que afectan también a otros grupos de trabajo, es decir, a nivel de organización.
 
-Cuando una incidencia esté relacionada con un _commit_, señalar el _commit_ dentro de la propia incidencia y viceversa. 
+### · Tipo de incidencias
 
-Céntrese en los aspectos particulares de su proyecto en concreto:
-* Guía de cómo y cuándo crear incidencias: dé enlaces concretos a ejemplos que se puedan ver en su repositorio de cómo ha seguido esas guías.
-* Plantilla(s) que ha usado para la gestión de incidencias
-* Elementos de las incidencias: prioridad, estado, tipo, roles
+Existen variedad de tipos de incidencias, estos dependerán de cuál sea el objetivo que se busca con cada una de estas. A continuación, vamos a dar una pequeña descripción de cuáles son los tipos de incidencias más habituales en nuestro ámbito de desarrollo, indicándose el tipo de esta mediante el atributo "label" a la hora de crear la issue correspondiente:
 
-En este apartado sería ideal que pudiera tener un ejemplo de una incidencia que haya gestionado y que haya dado lugar a un proceso de depuración y cómo, usando el proceso definido, pudo solventarla. 
+Tipo | Descripción |
+------------- | ------------- | 
+Enhancement | Dirigidas a realizar una implementación que suponga una mejora en la aplicación o un incremento en la misma. |
+Test | Realización de pruebas para algún tipo de cambio o implementación realizada. |
+Bug | Estas serán creadas cuando surja algún tipo de error en alguno de los módulos de los subsistemas realizados durante el ciclo de desarrollo del sistema. |
+Documentation | Enfocadas a la creación de los diferentes puntos que conformarán la documentación del equipo de desarrollo con respecto al trabajo realizado y los características principales de este. |
+Invalid | Este tipo de incidencias serán creadas cuando se encuentre algún tipo de característica en nuestro sistema que, por ejemplo razones de seguridad, deben ser eliminadas o modificadas para que la versión final de la aplicación sea la esperada.
+
+### · Proceso de creación
+
+Tras como se ha mencionado anteriormente, se debe tener claro el procedimiento a seguir cuando surja cualquier tipo de incidencia, tanto para aquellas que se produzcan dentro de nuestro módulo de autenticación, y, aquellas que afecten a toda la organización (decide-part-andarax) o pertenezcan a algunos de los otros subsistemas que la componen. 
+
+* #### Gestión de incidencias internas
+
+Vamos a definir el proceso que se va a realizar para poder gestionar las incidencias propias de nuestro módulo, desde los pasos a seguir por parte de aquellos miembros que participen activamente en estas, los diferentes estados por los que esta debe pasar o la estructura a seguir para la explicación y resolución de esta.
+ 
+1.- Cuando algún miembro de equipo de desarrollo considere necesario la creación de una nueva incidencia (ya sea por algún problema surgido durante la implementación de alguno de sus incrementos, nueva documentación, creación de alguna mejora para el proyecto, etc.), este deberá dirigirse a la sección de "[Issues](https://github.com/decide-part-andarax-2/decide/issues)" del repositorio de la organización. Para reportar una nueva incidencia deberá darle a la opción de "[New issue](https://github.com/decide-part-andarax-2/decide/issues/new)", donde a partir de aquí la incidencia pasará a estar al estado **TO DO** y mediante el atributo "Label", se indicará el tipo de incidencia que se está creando. Además, se deberán indicar los siguientes atributos:
+
+Atributo| Descripción |
+------------- | ------------- | 
+Assignees| En este atributo se incluirán aquellos miembros del grupo que vayan a participar en la incidencia, tanto el creador de esta, cómo aquellos/as que van a participar en la resolución de esta.  |
+Projects| Indicaremos el proyecto al que pertenece la incidencia, que al tratarse de una incidencia interna, se corresponderá con Decide-Part-Andarax-Autenticación. |
+
+
+2.- La estructura para la descripción de esta, dependerá del tipo de issue de la que se trate. Nosotros hemos definido dos tipos de formato:
+
+> 2.1.- Este formato irá dirigido para aquellas incidencias que no traten de algún error. 
+
+Nombre | Descripción |
+------------- | ------------- | 
+Objetivos | Se deberá dar una explicación de qué se quiere conseguir mediante la realización de la incidencia creada. Por ejemplo, si se trata de algún tipo de mejora, se reflejar brevemente qué se va a hacer y qué impacto va a tener en el proyecto. |
+
+>  2.2.- Este formato irá dirigido para aquellas incidencias que traten de algún error o algo que no sea correcto en nuestro sistema.
+
+Nombre | Descripción |
+------------- | ------------- | 
+Descripción del problema| Deberá darse una explicación detallada del error que se ha producido o de cuál es el problema que ha sido encontrado. |
+Traza del error| Deberán indicarse los pasos seguidos para llegar al problema descrito. |
+Sugerencias y pruebas| Se proporcionarán diferentes ideas de por qué se da este error, y, si es posible se proporcionarán capturas del error o el commit asociado. |
+
+3.- Una vez definida la incidencia de la forma indicada, esta será emitida al miembro al que se le haya asignado esta, cambiando su estado a **IN PROGRESS**. Se podrá llegar a la solución de esta según el tipo de incidencia que se este tratando:
+
+> 3.1.- Mediante correcciones en el código o análisis del error.
+
+> 3.2.- Realización de algún tipo cambio en la documentación para la mejora de esta.
+
+> 3.3.- Realización de algún tipo de mejora o funcionalidad en el propio código del proyecto.
+
+4.- Una vez el miembro asignado haya conseguido llegar a la solución de esta, deberá especificar en la propia incidencia en caso de que se tratara de algún tipo de error, la raíz del problema y en qué consiste la solución encontrada, pudiendo poner el trozo de código que ha sido necesario implementar o el commit que ha subido a la rama a la que pertenece este problema. 
+
+5.- Tras esto, el miembro que haya creado la incidencia deberá verificar si la solución aportada es válida, pasando al estado **DONE** en caso de afirmativo y posteriormente cerrando la incidencia en cuestión, o indicando que la solución proporcionada no es adecuada permaneciendo en el estado **IN PROGRESS**.
+
+A continuación, se proporcionan varias incidencias de diferentes tipos para mostrar como ha sido su resolución:
+
+Nombre | Descripción | Tipo |
+------------- | ------------- | ------------- | 
+[Fallo al iniciar sesión Github](https://github.com/decide-part-andarax-2/decide/issues/105)| Este error consistía en que al intentar iniciar sesión mediante Github teniendo la sesión de admin abierta se producía el error **AuthAlreadyAssociated at /authentication/social-auth/complete/github/**. La solución a esto consistía en desloguearte antes de acceder a la votación creada para iniciar sesión mediante Github en el sistema.   | Bug |
+[Fallo protección url](https://github.com/decide-part-andarax-2/decide/issues/41)| Se producía un fallo de seguridad, dado que se podía acceder a una vista a la cual sólo se debería poder entrar en caso de que el usuario se encontrase autenticado en el sistema. Finalmente, para poder cubrir este fallo, se hizo uso de un decorador el cual redirigía al usuario a la página de login en caso de que quisiera acceder sin haberse logueado previamente. | Invalid |
+[Documentación: Gestión de las incidencias](https://github.com/decide-part-andarax-2/decide/issues/167)| Realización de este mismo apartado en el documento de nuestro proyecto. | Documentation |
+[Pruebas de autenticación por correo electrónico](https://github.com/decide-part-andarax-2/decide/issues/28)| Estas pruebas consistían en probar el formulario de correo electrónico y el enlace enviado al correo mediante el cual se va autenticar el usuario.| Test |
+
+* #### Gestión de incidencias externas
+
+Esta gestión será similar a la ya mostrada, pero con algunas diferencias en algunos de sus puntos:
+
+1.- La asignación de estas incidencias será realizada dependiendo del impacto de esta:
+
+> 1.1.- En caso de que se trate de un error que afecte a toda la organización e impida el desarrollo del proyecto, esta incidencia será asignada a los diferentes coordinadores de cada uno de los grupos que conforman ```decide-part-andarax```.
+
+> 1.2.-  En caso de que se trate de algún tipo de problema de algún módulo en concreto, la incidencia será asignada al coordinador de ese módulo.
+
+La forma de resolución será igual a la desarrollada para las internas del equipo.
+
+Una de las incidencias externas más graves que han surgido ha sido la siguiente:
+
+Nombre | Descripción | Tipo |
+------------- | ------------- | ------------- | 
+[Fallo en Tracis CI](https://github.com/decide-part-andarax-2/decide/issues/69)| Este problema supuso una pausa en el desarrollo de los incrementos de cada uno de los equipos, dado al quedarnos sin créditos en Travis, no podíamos continuar con la integración continua seguida, la cual era necesaria para comprobar el correcto funcionamiento de todo el proyecto. Para poder solucionar esto se tuvo que migrar toda la organización para que no perder todo el progreso realizado por los diferentes equipos de trabajo. | Bug |
+ 
 
 ***
 
