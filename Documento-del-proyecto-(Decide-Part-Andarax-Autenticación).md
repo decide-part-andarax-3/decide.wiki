@@ -543,6 +543,15 @@ Hemos visto el caso de los espacios sobrantes, y de por qué son mala práctica,
 
 # Gestión de liberaciones, despliegue y entregas :white_check_mark:
 
+## Gestión de liberaciones
+
+Las liberaciones del proyecto son los estados finales del proyecto antes de ser desplegado. Estas implenmentan funcionalidades completas y probadas, estando la aplicación lista para salir al mercado.
+
+Las liberaciones se gestionarán mediante el siguiente sistema de versionado:
+Las liberaciones se  clasificaran con la nomenclatura vX.Y.Z, de tal forma que X incrementará cuando la diferencia de la aplicacion a la anterior sea de funcionalidades nuevas y completas, la Y cuando la diferencia sea de pequeños cambios en las funcionalidades existentes y la Z cuando los cambios sean meros hotfix.
+
+En el calendario se prevée ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente
+
 ## Gestión de despliegue
 
 La gestión de despliegue tiene relación con el apartado de integración contínua, ya que se explica en parte ahí. En el caso de nuestro proyecto, hay 3 maneras de conseguir que el código funcione:
