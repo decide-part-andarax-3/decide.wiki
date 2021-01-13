@@ -598,6 +598,26 @@ Así, especificamos a Travis que intente hacer un push al proyecto de Heroku, de
 
 También, como buena práctica, se han eliminado del fichero de _settings.py_ las api keys y los secrets de las diferentes plataformas de OAuth2 (Google, Facebook, Github) y se han colocado directamente en Heroku como variables de entorno. Esto se hace porque si _hardcodeamos_ las api keys y los secrets en el código directamente, son accesibles a todo internet, y pueden aparecer demasiadas requests - haciendo que el servicio nos bloquee -, o directamente tener un gran agujero de seguridad. 
 
+## Gestión de entregas
+
+Nuestro proyecto ha seguido el calendario establecido en la [wiki](https://1984.lsi.us.es/wiki-egc/index.php/Proyecto_-_20/21) de la asignatura para establecer los distintos milestones, quedando las fechas de entregas de la siguiente forma:
+
+* M0: Inscripción de los equipos
+  * 30 Oct 2020
+* M1: Sistema funcionando con incremento
+  * 6 Nov 2020
+* M2: Seguimiento
+  * 7 Ene 2021
+* M3: Entrega y defensa de proyectos
+  * Dos últimas semanas de clases
+* M4: Mejoras
+  * 5 de Febrero
+
+Las inscripciones a los distintos formularios las han rellenado los organizadores de nuestro equipo, [Javier Navarro Pliego](https://github.com/javnavpli) y [Antonio Suárez Bono](https://github.com/antsuabon), indistintamente. Ya que la organización con los otros dos módulos estuvo decidida desde el primer momento, y que nuestro módulo fue elegido de forma unánime por todos los integrantes de nuestro equipo, no se tuvo que pensar en algún cambio de módulo. Para la primera entrega, el M1, se proporcionó a través de la entrega en la enseñanza virtual un enlace hacia el Acta fundacional, almacenada en una cuenta del disco virtual proporcionado por la US, junto al vídeo explicativo del proyecto por parte del organizador de nuestro equipo Antonio y un enlace para acceder a nuestro [repositorio](https://github.com/decide-part-andarax-2/decide), donde se podía comprobar el código y el diario del equipo. Para el segundo milestone, al no tener que realizar ninguna entrega, el equipo llevaba preparado para esa fecha cuatro de los seis incrementos finales en la rama develop, ya que estaban totalmente funcionales y pasando sus tests correspondientes. Los otros dos incrementos, a pesar de haberse comprobado localmente que funcionaban, se decidió que no se integrasen en la rama develop por no verificar su correcto funcionamiento con el resto del código. En ese seguimiento se mostró al profesor únicamente los cuatro primeros incrementos desplegando la aplicación en local, y pudimos modificar nuestro trabajo según el feedback que se nos dio ese día. 
+
+Finalmente, para la entrega y defensa del proyecto para el tercer milestone, se ha dejado todo el repositorio con lo necesario para la fecha indicada, el 18 de enero, para que pueda consultarse lo que se desee. A modo interno, nuestro módulo estableció dos nuevas fechas: 10 de enero para cualquier corrección e implementación de nuestros incrementos en master, y el 13 de enero para redactar toda la documentación requerida en el entregable. De esta forma, nos quedamos con cinco días que usaremos con los otros equipos de nuestra organización para solucionar los errores y problemas que surjan a partir del despliegue de nuestra aplicación en remoto. Javier, el otro organizador, ha sido el encargado de elaborar el vídeo explicativo del proyecto en esta entrega, que se ha enviado de la misma forma que en el primer milestone. Solo en este último entregable será cuando se integrará todo el funcionamiento de los tres módulos en la rama master. 
+
+
 
 ***
 
