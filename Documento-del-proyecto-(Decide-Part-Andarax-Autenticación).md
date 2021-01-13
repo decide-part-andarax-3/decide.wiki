@@ -144,21 +144,34 @@ A continuación, se enumeran explícitamente cuáles han sido los cambios que se
 
 # Visión global del proceso de desarrollo :earth_africa:
 
-* En este documento se va a explicar las metodologías usadas en el proceso de desarrollo. Dicho proceso, para mejor compresión, se dividirá en tres campos: gestión de las comunicaciones, administración de trabajo y ambiente de trabajo. Se hablará de cada uno de ellos, realizando una breve descripción, una enumeración y explicación de los beneficios como perdidas obtenidos en su uso y una conclusión y lecciones aprendidas al final, que incluirá distintas propuestas de mejoras para futuros proyectos. 
-* Cabe destacar que el equipo estaba estructurado en tres subdivisiones distintas: Autenticación, Votaciones y postprocesado. Cada una se encarga de una parte distinta de la aplicación, siendo completamente independientes.
-* **Gestión de las comunicaciones**
-* La comunicación entre los miembros del equipo se ha realizado generalmente por WhatsApp con un grupo únicamente con los managers de cada subdivisión del equipo, aunque para comunicar las incidencias producidas en el desarrollo se ha utilizado GitHub. A su vez cada subdivisión mantenía su propio grupo de WhatsApp con todos los integrantes para organización.
-* El método empleado ha sido fructífero. La información necesaria llegaba a sus respectivos destinatarios, sin que otras personas que no tenían nada que ver con ella se vieran afectados. Aunque se cierto que se ha gestionado bien, es notable que WhatsApp no es una herramienta de comunicación enfocada al trabajo: mensajes importantes se perdían en una larga conversación y a veces se mezclaban temas de conversación.
-* Para futuros trabajos seria recomendable usar otra plataforma de comunicación orientada a ello o realizar una división de grupos en WhatsApp por categoría, de forma que los Anuncios de equipo se mantengan disponibles y las conversaciones se superpongan en menor grado.
-* **Administración de Trabajo**
+En este apartado se va a explicar las metodologías usadas en el proceso de desarrollo. Dicho proceso, para mejor compresión, se dividirá en tres campos: gestión de las comunicaciones, administración de trabajo y ambiente de trabajo. Se hablará de cada uno de ellos, realizando una breve descripción, una enumeración y explicación de los beneficios como perdidas obtenidos en su uso y una conclusión y lecciones aprendidas al final, que incluirá distintas propuestas de mejoras para futuros proyectos. 
+
+Cabe destacar que el equipo estaba estructurado en tres subdivisiones distintas: Autenticación, Votaciones y postprocesado. Cada una se encarga de una parte distinta de la aplicación, siendo completamente independientes.
+
+**Gestión de las comunicaciones**
+
+La comunicación entre los miembros del equipo se ha realizado generalmente por WhatsApp con un grupo únicamente con los managers de cada subdivisión del equipo, aunque para comunicar las incidencias producidas en el desarrollo se ha utilizado GitHub. A su vez cada subdivisión mantenía su propio grupo de WhatsApp con todos los integrantes para organización.
+
+El método empleado ha sido fructífero. La información necesaria llegaba a sus respectivos destinatarios, sin que otras personas que no tenían nada que ver con ella se vieran afectados. Aunque se cierto que se ha gestionado bien, es notable que WhatsApp no es una herramienta de comunicación enfocada al trabajo: mensajes importantes se perdían en una larga conversación y a veces se mezclaban temas de conversación.
+
+Para futuros trabajos seria recomendable usar otra plataforma de comunicación orientada a ello o realizar una división de grupos en WhatsApp por categoría, de forma que los Anuncios de equipo se mantengan disponibles y las conversaciones se superpongan en menor grado.
+
+**Administración de Trabajo**
+
 Para la administración y reparto del trabajo se ha usado el servicio que ofrece GitHub para la gestión de proyectos. Se ha creado un proyecto por cada división del equipo y se ha estructurado todo el trabajo por hacer en tareas, asignándose a su respectivo proyecto he integrante que la debe hacer. También se han dividido las tareas en distintos campos usando las etiquetas (documentación, bug, …). Dichas tareas se podían colocar en distintos estados según estaban sin empezar, en proceso o terminadas. Aquellos problemas o incidencias producidos en el desarrollo también se registraban como tareas a ser completadas.
-* La estructuración de ramas del software se ha dividido según cada subdivisión del equipo, de forma que a partir de la rama de deployment surgía una rama por cada subdivisión y en ellas se creaban las ramas de trabajo independientes por cada tarea. Al registrar incidencias se dejaba un comentario con una descripción del fallo en sí, al igual que al hacer una unión de ramas se describía brevemente la nueva implementación.
+
+La estructuración de ramas del software se ha dividido según cada subdivisión del equipo, de forma que a partir de la rama de deployment surgía una rama por cada subdivisión y en ellas se creaban las ramas de trabajo independientes por cada tarea. Al registrar incidencias se dejaba un comentario con una descripción del fallo en sí, al igual que al hacer una unión de ramas se describía brevemente la nueva implementación.
 Aunque si es cierto que se ha llevado a cabo una buena organización de tareas y software, la información del repositorio se ha visto un poco abrumada debido a que todos estábamos trabajando sobre él. Aun así, el servicio ofrecido por GitHub es excelente, permitiéndonos realizar una gestión adecuada a las necesidades del proyecto.
-* Para proyectos venideros se podría considerar realizar un fork por cada subdivisión, ya que al ser funcionalidades independientes no se afectan entre sí. También se podría usar alguna herramienta de contabilidad de tiempo, de forma que se realice un mejor reparto de tareas.
-* **Entorno de trabajo **
+
+Para proyectos venideros se podría considerar realizar un fork por cada subdivisión, ya que al ser funcionalidades independientes no se afectan entre sí. También se podría usar alguna herramienta de contabilidad de tiempo, de forma que se realice un mejor reparto de tareas.
+
+**Entorno de trabajo **
+
 El entorno de trabajo usado por cada integrante del equipo es distinto, yendo desde máquinas virtuales hasta particiones de Linux. También se han usado distintos editores de trabajo. Para poder ejecutar la aplicación en los distintos entornos se han usado entornos virtuales, en los cuales se instalaban los requisitos de la aplicación. Dichos requisitos están en el archivo requirements.txt del repositorio.
-* Tener tal variedad de entornos hacía que se produjeran errores muy diversos, ajenos al proyecto en sí. Algunos eran por no poderse realizar correctamente la instalación, mientras que otros eran completamente externos. Dichos errores nos hacen pensar en usar una configuración más parecida para próximos proyectos, de forma que salgan menos errores o, en caso de haberlos, sean similares y poder solucionarlos en conjunto.
-* También cabe destacar que el entorno social del equipo es bastante bueno. Gran parte de ellos son conocidos y, a pesar de están en cuarentena y no haber realizado reuniones en persona, existe confianza entre los integrantes. 
+
+Tener tal variedad de entornos hacía que se produjeran errores muy diversos, ajenos al proyecto en sí. Algunos eran por no poderse realizar correctamente la instalación, mientras que otros eran completamente externos. Dichos errores nos hacen pensar en usar una configuración más parecida para próximos proyectos, de forma que salgan menos errores o, en caso de haberlos, sean similares y poder solucionarlos en conjunto.
+
+También cabe destacar que el entorno social del equipo es bastante bueno. Gran parte de ellos son conocidos y, a pesar de están en cuarentena y no haber realizado reuniones en persona, existe confianza entre los integrantes. 
 
 ***
 
