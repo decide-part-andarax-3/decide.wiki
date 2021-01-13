@@ -624,15 +624,35 @@ Finalmente, para la entrega y defensa del proyecto para el tercer milestone, se 
 # Ejercicio de propuesta de cambio :arrows_clockwise:
 Para la propuesta de cambio, se proponen dos variantes, la A y la B. Se proponen dos y no una por el grado de dificultad, ya que la propuesta B es quizás demasiado compleja para realizarla durante el tiempo que tendremos disponibles en la defensa, además de depender de terceros (otra aplicación de OAuth2 como Instagram, Amazon...) para conseguir la clave. 
 
-Estas dos propuestas no son para hacerlas las dos, sino elegir una y llevarla a cabo. Son totalmente independientes.
+Estas dos propuestas no son para hacerlas las dos, sino elegir una y llevarla a cabo; son totalmente independientes. La primera propuesta, la A, trataría sobre la creación de un formulario para un usuario registrado y logeado, desde el que podrá cambiar sus datos en la aplicación. La propuesta B sería sobre la implementación de una nueva forma de login por alguna aplicación que permita OAuth2. 
 
+Ya que ambas propuestas suponen la creación de diversos códigos y archivos, en este apartado únicamente vamos a detallar la forma de tratar correctamente las propuestas.
 
-## Propuesta de cambio A: login en formulario
+Lo primero que habría que hacer es crear una incidencia con la propuesta. Siguiendo el apartado de [gestión de incidencias](#gestión-de-incidencias-warning) de la documentación, nos dirigimos a issues y creamos una nueva, asignándola a todos los miembros de nuestro equipo y añadiéndole la etiqueta “enhancement” al tratarse de un incremento. 
 
-## Propuesta de cambio B: nueva aplicación de OAuth2
+[![Creacion de issue](https://i.postimg.cc/G3Q3hMrz/crearissue.png)](https://postimg.cc/3WkQtFkD)
 
+Una vez creada, en el tablón de nuestro equipo moveríamos la issue al estado IN PROGRESS en el momento en que vayamos a empezar a trabajarla.
 
+[![Issue in progress](https://i.postimg.cc/8CQgbWNj/issueinprogress.png)](https://postimg.cc/21wtk1qD)
 
+Creamos la nueva rama sobre la que trabajaremos desde github, a partir de la rama develop y siguiendo la estructura de nombre que se estableció en la organización, `autenticacion-<nombre funcionalidad>`.
+
+[![Crear rama](https://i.postimg.cc/02T4gs34/crearrama.png)](https://postimg.cc/7fN97pq1)
+
+Ahora, la(s) persona(s) que decidamos que se encargará(n) de su implementación deberán activar su entorno de desarrollo con el comando `$ source <dirección del entorno>`, dirigirse a la carpeta de decide con el comando `$ cd <dirección de decide>` , actualizar su repositorio local con `$ git pull` y cambiar a la nueva rama con el comando `$ git checkout autenticacion-<nombre funcionalidad>` .
+
+Una vez implementado el código de la funcionalidad, se procede a añadirlo al stash de git con el comando `$ git add <nombre del archivo>` si se quiere ir añadiendo al stash uno por uno los ficheros, asegurándonos de subir solo los que queremos, o `$ git add –all` para añadir todos los archivos modificados. 
+
+Se hace un commit con los cambios con `$ git commit -m “Añadido la funcionalidad x”` , que es la estructura del commit que se planteó en nuestra organización. En caso de ser necesario realizar tests de la nueva funcionalidad, como sería el caso de estos dos ejercicios propuestos, repetiríamos el proceso del cambio de código y siguiente para los test, siendo ahora el titulo del commit “Añadido los test de x”. 
+
+Una vez finalizada la funcionalidad, corremos los nuevos tests en local mediante el comando `$ python ./manage.py test <nombre del archivo del test>` . Seguros ya que este incremento se puede integrar bien con el resto de la aplicación, procedemos a cargar el nuevo contenido en nuestra rama remota mediante `$ git push` .
+
+Ahora que nuestros cambios ya están subidos a nuestra rama, procedemos a crear una pull request desde esta hacia develop, introduciendo nuestra estructura de mensaje y asignando la pull request a un compañero de nuestro equipo. Esperamos que se cargue el build de Travis y Codacy y, si vemos que no tiene problemas o decidimos que los fallos resultantes de Codacy no requieren atención, el compañero procede a aceptar la pull request y mergear finalmente nuestra rama en develop.
+
+Una vez que hemos terminado todo el trabajo, accedemos a la issue que creamos y la cerramos para finalizar el proceso.
+
+[![Cerrar issue](https://i.postimg.cc/CxDktTTm/cerrarissue.png)](https://postimg.cc/tsqsZcgx)
 
 ***
 
