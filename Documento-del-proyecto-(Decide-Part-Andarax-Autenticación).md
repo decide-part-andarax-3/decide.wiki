@@ -165,7 +165,7 @@ Aunque si es cierto que se ha llevado a cabo una buena organización de tareas y
 
 Para proyectos venideros se podría considerar realizar un fork por cada subdivisión, ya que al ser funcionalidades independientes no se afectan entre sí. También se podría usar alguna herramienta de contabilidad de tiempo, de forma que se realice un mejor reparto de tareas.
 
-**Entorno de trabajo **
+**Entorno de trabajo**
 
 El entorno de trabajo usado por cada integrante del equipo es distinto, yendo desde máquinas virtuales hasta particiones de Linux. También se han usado distintos editores de trabajo. Para poder ejecutar la aplicación en los distintos entornos se han usado entornos virtuales, en los cuales se instalaban los requisitos de la aplicación. Dichos requisitos están en el archivo requirements.txt del repositorio.
 
