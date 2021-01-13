@@ -2,7 +2,6 @@
 
 - Visión global del proceso de desarrollo (1.5k palabras)
 - Gestión de incidencias (1.5k palabras)
-- Ejercicio de propuesta de cambio (1.5k palabras)
 - Conclusiones y trabajo futuro (1.5k palabras)
 
 BORRAR CUANDO TODO ESTÉ HECHO
