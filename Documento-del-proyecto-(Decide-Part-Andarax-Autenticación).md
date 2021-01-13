@@ -48,7 +48,7 @@ A continuación, haremos una pequeña descripción de nuestros incrementos y en 
 
 -	_Autenticación mediante correo electrónico_: Los usuarios tendrán la posibilidad de hacer login mediante un enlace enviado a su correo electrónico, sin necesidad de introducir su nombre de usuario ni contraseña.
 
--	_Autenticación mediante Facebook_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en la red social de Facebook, sin necesidad de estar registrados en el sistema.
+-	_Autenticación mediante Facebook_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en la red social de Facebook, sin necesidad de estar registrados en el sistema, siempre t cuando pidan al administrador ser incluidos en la lista de usuarios permitidos para esta funcionalidad.
 
 -	_Autenticación mediante Google_: Los usuarios tendrán la posibilidad de hacer login mediante su cuenta en Google, sin necesidad de estar registrados en el sistema.
 
