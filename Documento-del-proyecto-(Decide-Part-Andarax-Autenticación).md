@@ -8,7 +8,7 @@ https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 1. [Resumen ejecutivo](#resumen-ejecutivo-bar_chart)
     * [Indicadores del proyecto](#indicadores-del-proyecto)
     * [Integración con otros equipos](#integración-con-otros-equipos)
-2. [Descripción del sistema](##descripción-del-sistema-information_source)
+2. [Descripción del sistema](#descripción-del-sistema-information_source)
 3. [Visión global del proceso de desarrollo](#visión-global-del-proceso-de-desarrollo-earth_africa)
 4. [Entorno de desarrollo](#entorno-de-desarrollo-computer)
 5. [Gestión de incidencias](#gestión-de-incidencias-warning)
