@@ -691,4 +691,21 @@ Una vez que hemos terminado todo el trabajo, accedemos a la issue que creamos y 
 ***
 
 # Conclusiones y trabajo futuro :checkered_flag:
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+### Conclusiones
+
+* #### Proyecto
+
+Tal como se nos ha indicado a lo largo de los cursos, trabajar con un proyecto que ha sido realizado por otros desarrolladores no es tarea fácil, ya que requiere del estudio a fondo de este, tanto de la implementación de los módulos que lo componen, como de la estructura que se le ha dado. Además de esto, antes de poder empezar a desarrollar los incrementos que componen el trabajo realizado por nuestro grupo, hemos tenido que realizar un estudio previo del propio framework, dado que para la mayoría de los miembros del equipo era la primera vez que se enfrentaban a Django o incluso al lenguaje en el que está desarrollado, Python. A pesar de esto, tras realizar este estudio previo, hemos sabido desenvolvernos en el entorno, tanto en las herramientas de desarrollo y framework, como en lo que se refiere a la parte de gestión de la integración de continua.
+
+* #### Módulo de Autenticación
+
+En lo que se refiere al módulo en el que hemos trabajado, que se corresponde con la parte de autenticación en el sistema, todos hemos llegado a una misma conclusión. Lo realmente complicado de trabajar en este módulo, es depender de aplicaciones o librerías externas, dado que hay que realizar una configuración previa que dependerá del tipo de autenticación que deseemos implementar, por lo que habrá muchas variaciones entre los diferentes parámetros que estos sistemas requieren. A pesar de esto, muchas veces estos sistemas externos actúan como una caja negra, por lo que para poder conseguir el funcionamiento deseado, debes de implementar métodos intermediarios entre los diferentes estados por los que se pasa desde que el usuario introduce sus credenciales, hasta que en este contexto de decide, se vuelve a la página de votaciones una vez el usuario ya ha sido autenticado.
+
+### Trabajo futuro
+
+A continuación, vamos a proponer una posible que nos hemos planteado pero no hemos podido implementar por cuestiones de tiempo:
+
+ ##### Panel de votaciones
+
+Dado que [decide](https://github.com/wadobo/decide) se ha desarrollado con un vista a ser un proyecto educativo, tiene una interfaz de usuario limitada, centrándose en la eficiencia y simplicidad. Por ello, con objetivo de mejorar un poco la experiencia del usuario, hemos pensado que una posible mejora sería el ofrecer una vista a este dónde, tras loguearse en la plataforma, se le mostrasen de una forma visual las votaciones en las que puede participar, es decir, en las que este haya sido añadido en su correspondiente censo. Nosotros hemos dado el primer paso, creando una página de inicio donde se le permitirá al usuario registrarse en caso de que no tenga una cuenta creada en la plataforma, o con vistas al futuro, la opción de poder loguearse para posteriormente ser redirigido a este panel. Obviamente este vista tendría que ser "dinámica", actualizándose constantemente en caso de que se abriesen nuevas votaciones o ocultando aquellas votaciones en las que el usuario ya haya enviado su elección de respuesta.
