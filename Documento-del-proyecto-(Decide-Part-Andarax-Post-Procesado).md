@@ -31,7 +31,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 13 | 417 | 10 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta
 [Laso Escot, María](https://github.com/marlasesc) | 60 | 11 | YY | 6 | 17 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, una prueba de vista e implementación de una prueba de carga.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 9 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
-[Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 258 | 10 | 6 | Implementación de algoritmol de webster, recuento de borda y hamilton, e implementación de pruebas
+[Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 258 | 10 | 6 | Implementación de los algoritmos de webster, recuento de borda y hamilton, e implementación de pruebas.
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
@@ -381,8 +381,16 @@ Travis CI, al hacer commit, se encargará de comprobar al compilar de forma remo
 Por último Codacy hará un análisis de la calidad del código, y generará un informe detallado sobre la calidad del código implementado.
 Por último si es necesario o se ha terminado o empezado una tarea deberá de cerrarse o mover de columna la issue correspondiente, para informar del estado de esa tarea al resto del equipo.
 
-Indicadores de calidad
+Indicadores de calidad de código
 
+Cuando examinamos los criterios a tener en cuenta en la calidad del software que desarrollamos, nuestro equipo de desarrollo ha decidido tener en cuenta ciertos criterios y métricas, y el resultado obtenido del análisis de los procesos de integración continua se ve reflejado en los informes devueltos por las herramientas empleadas. Los criterios o indicadores de calidad de código que hemos tenido en cuenta son:
+
+* **Código no usado**: eliminar completamente todo el código existente que no este en uso o haya quedado obsoleto a raíz de nuevas actualizaciones en el mismo. Mediante la herramienta Codacy el seguimiento y análisis del código mediante los informes que este elabora no va a tener una gran complejidad y dicho código duplicado podrá ser identificado y por tanto solucionado.
+* **Código duplicado**: eliminar todo el código existente que este duplicado, facilitando su comprensión, eliminando por tanto todo el código sobrante cuyas funciones sean cumplidas por otro código existente. Mediante la herramienta de Codacy podremos observar la localización, mediante los informes que elabora mediante el análisis del código, e identificación del código que este duplicado.
+* **Errores de código por pruebas**: gracias a la ejecución de las pruebas se podrá hacer un seguimiento y análisis de todo el código que va a ir siendo implementado en el proyecto, el equipo de desarrollo ha marcado una gran importancia al seguimiento de este criterio ya que será de ayuda, en el seguimiento de calidad y validación del nuevo código que es implementado en el proyecto, además de evitar posibles conflictos o errores que puedan aparecer y también ayudar a aumentar la calidad del código. Mediante la herramienta Travis CI, este seguimiento va a ser muy fácil de ejecutar y puede avisar de posibles errores que no se hayan contemplados en un primer momento.
+* **Cobertura del código por tests**: mantener una cobertura mínima a la inicialmente obtenida, siendo la cobertura esperada o igual o mayor a la inicial.
+* **Complejidad del código**: mantener una complejidad adecuada del código, como mínimo mantener la complejidad ciclomática inicial, esta complejidad ciclomática hace referencia a mantener una complejidad lógica de un conjunto de posibles caminos independientes que puede tomar un programa en ejecución. Mediante los informes elaborados por Codacy, podremos hacer un análisis de dicha complejidad calculada pudiéndolo comparar con un valor inicial observando la desviación que esta toma. Con esto podremos ver si el código elaborado por el equipo de desarrollo cumplen las expectativas esperadas, o si podrían mejorarse. 
+* **Issues**: estadísticas en las que se va a poder observar la evolución que va a tener del proyecto a lo largo de su ciclo de vida de desarrollo. También poder hacer un seguimiento del estado del código y como esta va a ir tomando forma a medida que se van implementando y terminando esas issues.
 
 ## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
 
