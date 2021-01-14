@@ -391,7 +391,7 @@ Descripción del problema| Deberá darse una explicación detallada del error qu
 Traza del error| Deberán indicarse los pasos seguidos para llegar al problema descrito. |
 Sugerencias y pruebas| Se proporcionarán diferentes ideas de por qué se da este error, y, si es posible se proporcionarán capturas del error o el commit asociado. |
 
-3.- Una vez definida la incidencia de la forma indicada, esta será emitida al miembro al que se le haya asignado esta, cambiando su estado a **IN PROGRESS**. Se podrá llegar a la solución de esta según el tipo de incidencia que se este tratando:
+3.- Una vez definida la incidencia de la forma indicada, esta será emitida al miembro al que se le haya asignado esta, por lo que deberemos ir a la sección de "[Projects](https://github.com/decide-part-andarax-3/decide/projects)", donde seleccionaremos nuestro proyecto [Decide-Part-Andarax-Autenticación]() y moveremos la incidencia creada a la columna **IN PROGRESS**. Se podrá llegar a la solución de esta según el tipo de incidencia que se este tratando:
 
 > 3.1.- Mediante correcciones en el código o análisis del error.
 
