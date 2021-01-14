@@ -545,7 +545,7 @@ Las liberaciones del proyecto son los estados finales del proyecto antes de ser 
 Las liberaciones se gestionarán mediante el siguiente sistema de versionado:
 Las liberaciones se  clasificaran con la nomenclatura vX.Y.Z, de tal forma que X incrementará cuando la diferencia de la aplicacion a la anterior sea de funcionalidades nuevas y completas, la Y cuando la diferencia sea de pequeños cambios en las funcionalidades existentes y la Z cuando los cambios sean meros hotfix.
 
-En el calendario se prevé ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente debido al final de la docencia de la asignatura. La versión de dicha liveración será v1.0.0
+En el calendario se prevé ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente debido al final de la docencia de la asignatura. La versión de dicha liberación será v1.0.0 .
 
 ## Gestión de despliegue
 
