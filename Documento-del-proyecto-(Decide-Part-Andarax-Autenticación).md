@@ -90,7 +90,7 @@ git ls-files -z | xargs -0n1 git blame -w | perl -n -e '/^.*\((.*?)\s*[\d]{4}/; 
 
 El resto de indicadores (horas, pruebas e issues) se han contabilizado de forma manual.
 
-A la vista de los resultados de la tabla anterior, cabe comentar que como hay parejas que han trabajado de forma simultánea (Pablo y Julia), el número de pruebas y líneas de código se han sumado las de ambos y luego dividido entre dos, porque se han elaborado conjuntamente. Otras parejas han trabajado de forma equitativa pero no simultánea y por tanto cada uno tiene sus propios datos.
+A la vista de los resultados de la tabla anterior, cabe comentar que como hay parejas que han trabajado de forma simultánea (Pablo y Julia), el número de pruebas y líneas de código se han sumado las de ambos y luego dividido entre dos, porque se han elaborado conjuntamente. Otras parejas han trabajado de forma equitativa pero no simultánea y por tanto cada uno tiene sus propios datos. Cabe destacar también que debido a que había incrementos (los de Oauth como Facebook) que tenían pocas pruebas que se le pudieran realizar (porque además Travis no ejecutaba bien las redirecciones por utilizar puertos aleatorios), hay compañeros como Antonio que han decidido ceder parte de sus posibles pruebas a realizar a otros compañeros para que pudieran estos últimos cumplir los mínimos y realizar pruebas aunque no fueran de sus incrementos.  
 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
