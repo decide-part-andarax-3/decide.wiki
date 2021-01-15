@@ -87,12 +87,9 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 ### Evidencias de LoC
-![danaremar](https://i.ibb.co/PwzyRw2/danaremar.png)
-![edubotdom](https://i.ibb.co/CtD8Nn2/edubotdom.png)
-![juanogtir](https://i.ibb.co/5Mj5fjg/juanogtir.png)
-![jossanrui5](https://i.ibb.co/54kZdnh/jossanrui5.png)
-![alesansaa](https://i.ibb.co/SXj33CP/alesansaa.png)
-![javvazzam](https://i.ibb.co/gDbK0t4/javvazzam.png)
+![danaremar](https://i.ibb.co/PwzyRw2/danaremar.png)![edubotdom](https://i.ibb.co/CtD8Nn2/edubotdom.png)
+![juanogtir](https://i.ibb.co/5Mj5fjg/juanogtir.png)![jossanrui5](https://i.ibb.co/54kZdnh/jossanrui5.png)
+![alesansaa](https://i.ibb.co/SXj33CP/alesansaa.png)![javvazzam](https://i.ibb.co/gDbK0t4/javvazzam.png)
 
 ## Integración con otros equipos
 En el módulo de votaciones nos hemos integrado con los siguientes módulos:
