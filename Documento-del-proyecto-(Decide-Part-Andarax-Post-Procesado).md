@@ -53,9 +53,9 @@ La aportación de **Rafael Salas Castizo**  queda reflejada en el siguiente enla
 * [Decide Part Andarax Votaciones](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Votaciones)): con este equipo ha sido con el que más nos hemos podido integrar con lo que respecta a código y funcionalidades, en concreto la integración entre ambos módulos surge debido a que su módulo es el encargado de enviarnos los datos a procesar y hemos trabajado en conjunto para ofrecer un selector en la creación de las votaciones para escoger el algoritmo que se quiere usar, lamentablemente no se ha contemplado escoger los algoritmos que más modificación requieren en el módulo de votaciones. También nos integramos con este módulo para la realización de un tipo de algoritmo, en concreto del recuento borda, en las que las opciones no son iguales que en el resto de votaciones. Para esto, decidimos entre ambos módulos un modelo común a seguir en el formato en el que se enviarían los datos, e hicimos ciertas correcciones y actualizaciones para que al crear una de estas votaciones distintas todo siguiese el funcionamiento esperado.
 * [Decide Part Andarax Autenticación](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Autenticaci%C3%B3n)): debido a la naturaleza del modulo de autenticación, no ha habido integración directa entre ambos módulos más allá de que siempre esta presente la opción de login en la página, reservando la integración entre equipos a un aspecto más de organización.
 
-La integración entre equipos se ha dado en gran medida en la organización entre los numerosos miembros, mostrando en el diario del equipo las reuniones donde establecemos decisiones importantes para todos los equipos. Además que, siempre ha habido una comunicación fluida entre los miembros de los equipos para asegurar la correcta evolución del proyecto pero, debido a la emergencia sanitaria, esta comunicación se ha realizado de forma telemática para asegurar la salud de los miembros del equipo********.
+La integración entre equipos se ha dado en gran medida en la organización entre los numerosos miembros, mostrando en el diario del equipo las reuniones donde establecemos decisiones importantes para todos los equipos. Además que, siempre ha habido una comunicación fluida entre los miembros de los equipos para asegurar la correcta evolución del proyecto pero, debido a la emergencia sanitaria, esta comunicación se ha realizado de forma telemática para asegurar la salud de los miembros del equipo.
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema
 se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 El algoritmo de mayoría relativa consiste en un tipo de votación que escoge al ganador con la mayoría de votos, existiendo dos tipos: bipolar y múltiple. En el caso de bipolar únicamente nos encontramos con dos opciones, pudiendo votar a favor, en contra o abstenerse, saliendo ganador la opción con más de la mitad de los votos. Para el caso de múltiple, contamos con numerosas opciones y sus votos correspondientes, si una de estas opciones cuentan con más de la mitad de los votos, sale ganadora, pero si ninguna lo logra entraremos en un bucle que consiste en la eliminación de la opción menos votada, descontar sus votos del total y comprobamos nuevamente, esto continuará hasta que una de las opciones cuente con más de la mayoría de los votos.
@@ -335,9 +335,9 @@ A continuación se expondrá el proceso que se debe seguir para lograr resolver 
 
 Un caso se puede observar en esta [Issue](https://github.com/decide-part-andarax-2/decide/issues/178), referente a un fallo del módulo de booth, describiendo el problema, los pasos a seguir, con la label 'bug' y un posible origen del fallo, en este caso no se encuentran más personas asignadas ya que no hay un equipo a cargo de dicho módulo. 
 
-## Gestión del código fuente (1.500 palabras aproximadamente)
+## Gestión del código fuente
 ### Herramientas utilizadas
-Hemos usado [Github](https://github.com/) para alojar el proyecto, usando [Git](https://git-scm.com/) como sistema de control de versiones. Para la edición del texto, hemos usado distintos entornos, como [Visual Studio Code](https://code.visualstudio.com/) o [PyCharm](https://www.jetbrains.com/es-es/pycharm/).
+Hemos usado [Github](https://github.com/) para alojar el proyecto, usando [Git](https://git-scm.com/) como sistema de control de versiones. Para la edición del texto, hemos usado distintos entornos, como [Visual Studio Code](https://code.visualstudio.com/) o [PyCharm](https://www.jetbrains.com/es-es/pycharm/), dependiendo de las preferencias de cada uno de los miembros.
 
 ### Organización del repositorio
 Para llevar a cabo la gestión del código se decidió en su día organizarlo de la siguiente manera:
@@ -352,14 +352,20 @@ A la hora de hacer merge de las ramas creadas con develop, primero se deberán e
 
 Esta manera de organización ha sido llevada a cabo por todos los subgrupos de decide-part-andarax, por tanto, para nuestro subgrupo se aplica de la misma forma. La única diferencia con otros módulos ha sido que nosotros, decide-part-andarax-postprocesado ha realizado los tests sobre la misma rama de la funcionalidad, a diferencia de otros compañeros que han creado ramas para realizar los tests. Esto quiere decir que nosotros, antes de subir las implementaciones a la rama develop, ya estábamos probando que nuestros tests se ejecutasen bien en conjunto con los demás y asegurándonos de que la funcionalidad siguiera el comportamiento esperado. De esta manera nos evitábamos crear ramas adicionales y hacer el repositorio más simple.
 
+Esta última indicación se podría romper en caso de haber hecho merge de una rama, si a posteriori alguno de los miembros descubre que falta algo, tanto en la implementación como algún caso de prueba, en vez de volver a reabrir esa rama, se creará otra en la que realizar los cambios, siguiendo la nomenclatura mostrada arriba. Una vez realizado los cambios pertinentes y asegurándose, como hemos mencionado anteriormente, que todas las pruebas pasen, se procederá a realizar la pull request y el posterior merge de esa rama con develop. Esto solo nos ha ocurrido una vez, por lo que hemos podido mantener el repositorio lo más simple posible. Aquí la [pull request](https://github.com/decide-part-andarax-3/decide/pull/173) asociada a este caso.
+
 ### Commits
 Sobre los commits, se dejó un poco de libertad personal en cuanto a cuándo hacer commit, pero se estableció una nomenclatura en cuanto a la información que debía contener, acordando que debían tener un título en el que se reflejase lo realizado en ese commit. Esto incluye commits en los que se hayan tenido que corregir errores, hacer pequeñas adiciones a las funcionalidades o añadir métodos de pruebas. También se podían realizar (seguido de un push) en caso de estar trabajando en esa misma rama con otra persona para que ésta pudiera tener los cambios realizados hasta el momento. Al contrario que para el merge, no era necesario tener toda la funcionalidad perfectamente implementada para hacer los distintos commits, y tampoco había que dar una descripción detallada de lo realizado, siempre que con el título quedase bien reflejado.
 
-[Commit normal](https://github.com/decide-part-andarax/decide/commit/ca07c6c34dc3b6705c04e5bbc0255a5a986bc3f5)
+[Commit normal](https://github.com/decide-part-andarax/decide/commit/ca07c6c34dc3b6705c04e5bbc0255a5a986bc3f5) : en este commit, realizado por el miembro de postprocesado Francisco Javier González, vemos como añade la opción de mayoría relativa para que pueda ser usada a la hora de procesar los datos de la votación. Es un commit realizado para añadir parte de un incremento.
 
-[Commit corrigiendo errores](https://github.com/decide-part-andarax/decide/commit/1f64c06b6ad975151496cff307b33688a0a16683)
+[Commit corrigiendo errores](https://github.com/decide-part-andarax/decide/commit/1f64c06b6ad975151496cff307b33688a0a16683) : En este commit, realizado por el miembro Alfonso González, vemos como realiza corrige los errores necesarios para que las pruebas sobre el algoritmo de recuento borda funcionen de acuerdo al comportamiento esperado.
 
-[Commit añadiendo tests](https://github.com/decide-part-andarax/decide/commit/630ae63db5e5d0554a4def24b6ec88d04da97f45)
+[Commit añadiendo tests](https://github.com/decide-part-andarax/decide/commit/630ae63db5e5d0554a4def24b6ec88d04da97f45) : Por último, en este commit realizado por el miembro del equipo Javier Solís vemos como añade un test sobre el algoritmo d'Hont en el que no se le pasan datos, y realiza los cambios necesarios para que funcione como se espera.
+
+Como estos hay muchos commits más que, como hemos mencionado, podían ser realizados en cualquier momento por los miembros del equipo. Solo se exigía un título suficientemente descriptivo para que al leerlo pudiéramos saber los demás miembros los cambios que se habían realizado. 
+
+Como se puede observar, todos los miembros del subgrupo de postprocesado han seguido las directrices expuestas para llevar a cabo todas sus labores.
 
 ### Gestión de la construcción e integración continua
 
@@ -441,11 +447,11 @@ El cambio que proponemos consiste en la implementación del algoritmo de Webster
 1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enhancement' y se le asigna a uno o varios miembros del equipo de post procesado.
 2. Se creará una nueva rama a raíz de 'develop' nombrándola de la siguiente forma: postproc-funcionalidad, en nuestro caso seria postproc-webstermod.
 3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo con el comando 'git clone URL_DEL_REPOSITORIO' y se cambiará a la rama con 'git fetch postproc-webstermod'.
-4. A continuación el equipo comenzará a desarrollar el algoritmo, traduciendo el el método [Webster Modificado](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB) a nuestro lenguaje y ofreciendo la posibilidad de ser seleccionado.
+4. A continuación el equipo comenzará a desarrollar el algoritmo, traduciendo el método [Webster Modificado](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB) a nuestro lenguaje y ofreciendo la posibilidad de ser seleccionado.
 5. Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, con 'git add .' para añadir los cambios,'git commit - m "mensaje"' para realizar el commit y 'git push' para subirlo al repositorio, donde será analizado por Travis para asegurar que no se ha perturbado la integridad del equipo.
-6. Sin cerrar la issue, el equipo abrirán y se asignarán la issue indicando que se procede a realizar los tests pertinentes para asegurar que el algoritmo funciona correctamente.
+6. Sin cerrar la issue, el equipo abrirá y se asignará la issue indicando que se procede a realizar los tests pertinentes para asegurar que el algoritmo funciona correctamente.
 7. En nuestro caso, realizaremos un par de tests de la API para asegurarnos que método devuelve lo correspondiente.
-8. Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se suben los tets, siguiendo los comandos previamente mencionados y siendo analizados nuevamente por Travis.
+8. Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se suben los tests, siguiendo los comandos previamente mencionados y siendo analizados nuevamente por Travis.
 9. Con la nueva característica lista, se realiza una pull request con el contenido establecido.
 10. Se comprueba que no se rompe la integridad del repositorio.
 11. Nuestra característica ya está lista en 'develop' para una futura versión de 'master', donde se ejecutará Travis y desplegará la página en Heroku.
