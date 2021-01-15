@@ -30,7 +30,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 13 | 417 | 10 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta
 [Laso Escot, María](https://github.com/marlasesc) | 60 | 11 | YY | 6 | 17 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes, una prueba de vista e implementación de una prueba de carga.
-[González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 9 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
+[González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 10 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 344 | 10 | 11 | Implementación de los algoritmos de webster, recuento de borda y regla de hamilton, e implementación de pruebas.
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
@@ -47,6 +47,8 @@ La aportación de **Fco. Javier González Lugo** queda reflejada en el siguiente
 La aportación de **María Laso Escot** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Amarlasesc), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas y también todos los [Commits](https://github.com/decide-part-andarax-2/decide/commits/develop?author=marlasesc) que ha realizado.
 
 La aportación de **Rafael Salas Castizo**  queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Arafsalcas1), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas y también todos los [Commits](https://github.com/decide-part-andarax-2/decide/commits/develop?author=rafsalcas1) que ha realizado, además ha realizado dos commits más en la rama de postproc-borda que no se ven reflejados en esos commits porque se han subido con los nombres de root y rafsalcas1 estos dos commits en vez de con el usuario git, los demás commits si están todos incluidos en ese enlace.
+
+La aportación de **Alfonso González Fernández** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3Aalfgonfer+), donde se encuentran todas las issues en las que ha participado.
 
 ### Integración con otros equipos
 
@@ -277,7 +279,7 @@ Para ejecutar las pruebas de carga se estar en la carpeta loadtest que debe cont
 
 * `locust <nombre-prueba>`
 
-## Gestión de incidencias (1.500 palabras aproximadamente)
+## Gestión de incidencias
 En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, debe estar originado en nuestro módulo, mientras que en el segundo caso, debe de tener origen externo a nuestro equipo.
 
 ### Gestión de incidencias internas
