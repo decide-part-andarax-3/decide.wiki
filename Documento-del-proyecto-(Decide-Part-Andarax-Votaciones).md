@@ -29,6 +29,8 @@ El equipo de trabajo del módulo de votaciones decidió antes de la puesta en ma
 >
 > Además de implementar la definición en el modelo, este incremento ha supuesto modificar las pruebas relativas al módulo de votaciones.
 
+> Con una nueva integración entre nuestro módulo y el de postprocesado, se añadió un elemento al modelo de Voting para poder especificar el tipo de recuento que se hará en postprocesado. Esto supone una mejora en cuanto a la personalización de las votaciones.
+
 >El tercer incremento ha sido añadir una URL configurable/personalizable a una votación. Esto se ha realizado añadiendo un campo a la hora de crear o actualizar una votación. Para acceder a la URL personalizada se tendrá que acceder desde booth/url/link, siendo "link" el campo a rellenado. 
 >
 >En adición, este incremento ha supuesto modificar las pruebas relativas al módulo de votaciones.
@@ -548,7 +550,7 @@ docker-compose down
 ```
 
 ### HEROKU
-Se usará integración contínua sobre Heroku y Travis para realizar despliegues en la nube, haciéndose de manera automática sobre la rama master.
+Se usará integración continua sobre Heroku y Travis para realizar despliegues en la nube, haciéndose de manera automática sobre la rama master.
 
 ___
 # Ejercicio de propuesta de cambio
