@@ -2,8 +2,6 @@
 
 ***
 
-
-https://github.com/EGCETSII/Entregables/wiki/Documento-del-proyecto
 # Índice
 1. [Resumen ejecutivo](#resumen-ejecutivo-bar_chart)
     * [Indicadores del proyecto](#indicadores-del-proyecto)
