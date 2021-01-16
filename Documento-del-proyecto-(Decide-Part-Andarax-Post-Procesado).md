@@ -50,6 +50,8 @@ La aportación de **Rafael Salas Castizo**  queda reflejada en el siguiente enla
 
 La aportación de **Alfonso González Fernández** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3Aalfgonfer+), donde se encuentran todas las issues en las que ha participado.
 
+La aportación de **Antonio Rosado Barrera** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3AantrosbarDP), donde se encuentran todas las issues en las que ha participado.
+
 ### Integración con otros equipos
 
 * [Decide Part Andarax Votaciones](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Votaciones)): con este equipo ha sido con el que más nos hemos podido integrar con lo que respecta a código y funcionalidades, en concreto la integración entre ambos módulos surge debido a que su módulo es el encargado de enviarnos los datos a procesar y hemos trabajado en conjunto para ofrecer un selector en la creación de las votaciones para escoger el algoritmo que se quiere usar, lamentablemente no se ha contemplado escoger los algoritmos que más modificación requieren en el módulo de votaciones. También nos integramos con este módulo para la realización de un tipo de algoritmo, en concreto del recuento borda, en las que las opciones no son iguales que en el resto de votaciones. Para esto, decidimos entre ambos módulos un modelo común a seguir en el formato en el que se enviarían los datos, e hicimos ciertas correcciones y actualizaciones para que al crear una de estas votaciones distintas todo siguiese el funcionamiento esperado.
