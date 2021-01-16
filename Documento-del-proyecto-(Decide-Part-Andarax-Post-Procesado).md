@@ -33,6 +33,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 10 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 344 | 10 | 11 | Implementación de los algoritmos de webster, recuento de borda y regla de hamilton, e implementación de pruebas.
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo substracción e implementación de pruebas automáticas de Selenium en Travis
+[Rosado Barrera, Antonio](https://github.com/antrosbar) | 60 | 3 | 280 | 3 | 6 | Implmentación de algoritmo para establecer paridad de género con sus test correspondientes
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
