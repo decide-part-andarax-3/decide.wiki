@@ -351,16 +351,27 @@ Deployment | Tienen como objetivo, trabajar sobre el despliegue de la aplicació
 Research | Creadas con el objetivo de realizar una investigación sobre algún elemento que está potencialmente relacionado con el proyecto.
 
 En el caso de tratarse de alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error sobre el proyecto, se tendrá que describir en la propia incidencia:
-* Error encontrado y traza del error
-* Pasos seguidos para encontrar el error
-* Motivo del error, y que se busca para dar el problema como solucionado
+
+   - Error encontrado y traza del error
+   - Pasos seguidos para encontrar el error
+   - Motivo del error, y que se busca para dar el problema como solucionado
 
 Cuando los miembros del equipo se encuentren trabajando en dicha incidencia, se pasará al estado “In Progress”, y una vez se finalice, al estado “Done”, y sin más dilación se cerrará la incidencia. Cuando se trate de alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error sobre el proyecto, antes de pasarla a “Done” y cerrarla, se deberá responder a la incidencia con la siguiente estructura, indicando además si hay algún commit involucrado:
+
    - Diagnóstico del problema
    - Cambios realizados para solucionar el problema
    - Una muestra de que el problema ha dejado de persistir si se considera oportuno.
 
 Asimismo, la persona que creó la incidencia verificará que se ha resuelto correctamente. Una vez hecho esto, dejará el estado de la issue a Done y la cerrará.
+
+A continuación, mostramos varios ejemplos de este tipo de incidencias:
+
+Nombre | Descripción | Tipo |
+------------- | ------------- | ------------- | 
+[Generación de ficheros residuales](https://github.com/decide-part-andarax-3/decide/issues/86)| Cada vez que se realizaba un recuento de votos se almacena un archivo .tar dentro del módulo de votings. Además este archivo no estaba añadido a gitignore para no subirlo al repositorio. | Invalid |
+[Documentación: Conclusiones y mejoras propuestas](https://github.com/decide-part-andarax-3/decide/issues/133)| Realización de un apartado en el documento de nuestro proyecto. | Documentation |
+[Pruebas para verificar la no duplicidad del orden de opciones](https://github.com/decide-part-andarax-3/decide/issues/91)| Pruebas de modelo para verificar que no es posible insertar opciones ordenadas por el mismo número, es decir, que no puede repetirse este valor en diferentes opciones. | Test |
+[Implementación almacenamiento de fichero con los resultados de las votaciones](https://github.com/decide-part-andarax-3/decide/issues/66)| Guardar en un fichero comprimido los resultados de las votaciones al hacer un recuento (tally). | Enhancement |
 
 ### Gestión de incidencias externas
 
