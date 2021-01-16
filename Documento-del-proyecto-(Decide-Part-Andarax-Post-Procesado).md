@@ -23,7 +23,6 @@ Para entrar en más detalle respecto a los incrementos realizados por el resto d
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
 [González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 15 | 474 | 14 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta, junto a tests.
 [Laso Escot, María](https://github.com/marlasesc) | 60 | 11 | YY | 6 | 17 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 10 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
@@ -400,7 +399,7 @@ Cuando examinamos los criterios a tener en cuenta en la calidad del software que
 * **Complejidad del código**: mantener una complejidad adecuada del código, como mínimo mantener la complejidad ciclomática inicial, esta complejidad ciclomática hace referencia a mantener una complejidad lógica de un conjunto de posibles caminos independientes que puede tomar un programa en ejecución. Mediante los informes elaborados por Codacy, podremos hacer un análisis de dicha complejidad calculada pudiéndolo comparar con un valor inicial observando la desviación que esta toma. Con esto podremos ver si el código elaborado por el equipo de desarrollo cumplen las expectativas esperadas, o si podrían mejorarse. 
 * **Issues**: estadísticas en las que se va a poder observar la evolución que va a tener del proyecto a lo largo de su ciclo de vida de desarrollo. También poder hacer un seguimiento del estado del código y como esta va a ir tomando forma a medida que se van implementando y terminando esas issues.
 
-## Gestión de liberaciones, despliegue y entregas (1.500 palabras aproximadamente)
+## Gestión de liberaciones, despliegue y entregas 
 
 ### Proceso definido para las liberaciones
 
