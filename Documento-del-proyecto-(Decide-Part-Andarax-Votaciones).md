@@ -375,23 +375,22 @@ Nombre | Descripción | Tipo |
 
 ### Gestión de incidencias externas
 
-El proceso seguido para las incidencias externas será compartido por los dos módulos independientes al nuestro (módulo de autenticación y postprocesado), el cuál se describe a continuación:
+El proceso seguido para las incidencias externas será compartido por los módulos con los cuales nos integramos (módulo de autenticación y postprocesado), y es similar a la gestión de incidencias internas, pero con algunos cambios que se describen a continuación:
 
-1.	La persona que está trabajando en el proyecto reportará una incidencia cuando se encuentre con alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error relacionado con el estado interno del sistema. Una vez localizado y detectado el problema y estando seguro de qué es lo que está ocurriendo, se creará una issue en el repositorio común de GitHub (decide-part-andarax) con el tipo de problema obtenido, indicándolo así en la configuración de esta en Labels (por ejemplo, bug). En el caso de que algún commit esté involucrado tendrá que indicarlo. Dicha ‘issue’ tendrá que contener en el cuerpo:
+1. La asignación de estas incidencias será realizada dependiendo del impacto de esta:
+> 1.1. En caso de que se trate de un error que afecte a toda la organización e impida el desarrollo del proyecto, esta incidencia será asignada a los diferentes coordinadores de cada uno de los grupos que conforman decide-part-andarax.
 
-	* Error encontrado y traza del error
-	* Pasos seguidos para encontrar el error
-	* Motivo del error, y que se busca para dar el problema como solucionado
+> 1.2. En caso de que se trate de algún tipo de problema de algún módulo en concreto, la incidencia será asignada al coordinador de ese módulo.
+La forma de resolución será igual a la desarrollada para las internas del equipo.
 
-2.	Una vez emitida la issue, se le asignará a un miembro en concreto que se encargará de resolverla. Este miembro tiene la tarea de reproducir y diagnosticar el problema para confirmarlo, y por último arreglarlo; y en el caso de que requiera algún cambio en el proyecto, actualizarlo. En el caso de que algún commit esté involucrado tendrá que indicarlo. Posteriormente responderá a la issue anterior con la siguiente información:
+Algunas de las incidencias relacionada con nuestro módulo son las siguientes:
 
-	* Diagnóstico del problema
-	* Cambios realizados para solucionar el problema
-	* Una muestra de que el problema ha dejado de persistir si se considera oportuno.
+Nombre | Descripción | Tipo |
+------------- | ------------- | ------------- | 
+[Fallo al contabilizar los votos](https://github.com/decide-part-andarax-3/decide/issues/67)| Este problema supuso una pausa en el desarrollo de los incrementos de cada uno de los equipos, dado que al quedarnos sin créditos en Travis, no podíamos continuar con la integración continua seguida, la cual era necesaria para comprobar el correcto funcionamiento de todo el proyecto. Para poder solucionar esto se tuvo que migrar toda la organización para que no perder todo el progreso realizado por los diferentes equipos de trabajo. | Bug |
+[Fallo en Travis CI](https://github.com/decide-part-andarax-2/decide/issues/69)| Todos los proyectos fueron afectados por este problema, ya que, al quedarnos sin créditos en Travis, no era posible seguir con la integración continua, la cual era necesaria para comprobar el correcto funcionamiento de todo el proyecto. Para poder solucionar esto se tuvo que migrar toda la organización para perder todo el progreso realizado por los diferentes equipos de trabajo. | Bug |
+[Añadir tipo de recuento a Voting](https://github.com/decide-part-andarax-3/decide/issues/109)| Definir el tipo de recuento que seguirá el postprocesado en la creación de una votación. | Enhancement|
 
-3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto y finalmente la cerrará.
-
-En el siguiente [enlace](https://github.com/decide-part-andarax-2/decide/issues/67) se refleja el proceso aquí descrito para la gestión de incidencias externas. En este caso se encontró un fallo a la hora de acceder a la visualización del recuento de votos de una votación con más de un voto. Puesto que se accede a través del módulo de booth, no se trata de un problema de nuestro módulo, así que nos encontramos con una incidencia externa que afecta a todo el proyecto de decide. Al parecer otro módulo ya consiguió dar con el problema y su solución; y puesto que no requirió hacer ningún cambio en el proyecto, simplemente indicó que es lo que estaba fallando realmente y cómo se resolvía dicho problema. Había un fallo de autentificación, y lo único que había que hacer era salir y acceder de nuevo a la sesión de administrador para poder visualizar correctamente el recuento de votos. Cómo se comprobó que esto era cierto, se dio por resuelta la incidencia y se cerró la issue.
 ___
 # Gestión del código fuente
 
