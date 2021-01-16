@@ -334,27 +334,35 @@ ___
 # Gestión de incidencias
 En este apartado se describirá el proceso de gestión de incidencias. Desarrollaremos, por un lado, cómo se han gestionado las incidencias internas, propias del equipo, y por otro, cómo se han gestionado y el protocolo seguido para la gestión de incidencias externas, tanto las recibidas como las reportadas a otros subsistemas.
 
-* Gestión de incidencias internas:
+### Gestión de incidencias internas:
 
-Para que se trate de una incidencia interna, el fallo, error, o bug encontrado debe afectar solo y exclusivamente al módulo de votaciones dentro del proyecto de decide. El proceso seguido para cualquier incidencia interna se describe a continuación:
+Para que se trate de una incidencia interna, esta debe afectar solo y exclusivamente al módulo de votaciones dentro del proyecto de decide. El proceso seguido para cualquier incidencia interna se describe a continuación:
 
-1.	La persona que está trabajando en el proyecto reportará una incidencia cuando se encuentre con alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error relacionado con el estado interno del sistema. Una vez localizado y detectado el problema y estando seguro de qué es lo que está ocurriendo, se creará una issue en GitHub dentro de nuestro proyecto (en nuestro caso decide-part-andarax-votaciones) con el estado To Do y el tipo de problema obtenido, indicándolo así en la configuración de esta en Labels (por ejemplo, bug). En el caso de que algún commit esté involucrado tendrá que indicarlo. Dicha issue tendrá que contener en el cuerpo:
+En el proyecto se creará una incidencia cuando un miembro se encuentre dispuesto a trabajar sobre un objetivo en concreto sobre el proyecto. Esta incidencia deberá ser creada dentro del proyecto de nuestro módulo con el estado “To Do”, con un título que se corresponda con el motivo de la incidencia. Una vez creada, será asignada a los responsables de esa incidencia y, por último, en el campo “Labels” se indicará el tipo de incidencia u objetivo que se quiere conseguir. A continuación, se muestra una tabla con los diferentes motivos que se puede crear una incidencia:
 
-	* Error encontrado y traza del error
-	* Pasos seguidos para encontrar el error
-	* Motivo del error, y que se busca para dar el problema como solucionado
+Tipo | Descripción |
+------------- | ------------- | 
+Enhancement | Son creadas con intención de realizar una implementación que suponga una mejora en la aplicación o un incremento en la misma. |
+Test | Se centran en la realización de diferentes pruebas que cubran alguna implementación realizada o partes de la aplicación que aún no han sido probadas. |
+Documentation | Enfocadas a la elaboración de la documentación del proyecto. |
+Invalid | Este tipo de incidencias serán creadas cuando se encuentre algún tipo de característica en nuestro sistema que, por ejemplo, razones de seguridad, deben ser eliminadas o modificadas para que la versión final de la aplicación sea la esperada. El motivo de su creación será considerado como un error que debe ser solucionado |
+Bug | Estas serán creadas cuando surja algún tipo de error en alguno de los módulos de los subsistemas realizados durante el ciclo de desarrollo del sistema. |
+Deployment | Tienen como objetivo, trabajar sobre el despliegue de la aplicación. |
+Research | Creadas con el objetivo de realizar una investigación sobre algún elemento que está potencialmente relacionado con el proyecto.
 
-2.	Una vez emitida la issue, se le asignará a un miembro del equipo en concreto que se encargará de resolverla, y la issue pasará a estado In Progress. Este miembro tiene la tarea de reproducir y diagnosticar el problema para confirmarlo, y por último arreglarlo; y en el caso de que requiera algún cambio en el proyecto, actualizarlo. En el caso de que algún commit esté involucrado tendrá que indicarlo. Posteriormente responderá a la issue anterior con la siguiente información:
+En el caso de tratarse de alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error sobre el proyecto, se tendrá que describir en la propia incidencia:
+* Error encontrado y traza del error
+* Pasos seguidos para encontrar el error
+* Motivo del error, y que se busca para dar el problema como solucionado
 
-	* Diagnóstico del problema
-	* Cambios realizados para solucionar el problema
-	* Una muestra de que el problema ha dejado de persistir si se considera oportuno.
+Cuando los miembros del equipo se encuentren trabajando en dicha incidencia, se pasará al estado “In Progress”, y una vez se finalice, al estado “Done”, y sin más dilación se cerrará la incidencia. Cuando se trate de alguna incapacidad del sistema para realizar una función, algo que provoca un fallo o bug, o algún error sobre el proyecto, antes de pasarla a “Done” y cerrarla, se deberá responder a la incidencia con la siguiente estructura, indicando además si hay algún commit involucrado:
+   - Diagnóstico del problema
+   - Cambios realizados para solucionar el problema
+   - Una muestra de que el problema ha dejado de persistir si se considera oportuno.
 
-3.	La persona encargada de emitir la issue será la misma que verificará que la incidencia se ha resuelto correctamente. Una vez hecho esto, dejará el estado de la issue a Done y la cerrará.
+Asimismo, la persona que creó la incidencia verificará que se ha resuelto correctamente. Una vez hecho esto, dejará el estado de la issue a Done y la cerrará.
 
-La siguiente [incidencia](https://github.com/decide-part-andarax-2/decide/issues/86) refleja el proceso seguido para la gestión de incidencias internas aquí descrito. Cada vez que se realizaba un recuento de votos se almacena un archivo .tar dentro del módulo de votings; además este archivo no estaba añadido a gitignore para no subirlo al repositorio. Por tanto se requería cambiar la ruta en la que se generaba este archivo y añadir dicha ruta a gitignore para ordenar de forma correcta el proyecto y no subir archivos innecesarios. Se comprobó que finalmente que se realizó todo lo necesario y se cerró la issue.
-
-* Gestión de incidencias externas
+### Gestión de incidencias externas
 
 El proceso seguido para las incidencias externas será compartido por los dos módulos independientes al nuestro (módulo de autenticación y postprocesado), el cuál se describe a continuación:
 
