@@ -1,6 +1,4 @@
-## Resumen ejecutivo (800 palabras aproximadamente)
-Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
-
+## Resumen ejecutivo
 El proyecto realizado consiste en realizar un incremento en el proyecto Decide, en concreto nuestro equipo se ha encargado de realizar un incremento en el módulo de post procesado, añadir que en nuestro caso hemos trabajado en conjunto a otros dos equipos, quienes se han encargado de realizar un incremento en los módulos de autenticación y votación. El proyecto base de decide ofrecido por la asignatura ([EGC](https://github.com/EGCETSII/decide)) consiste en una serie de módulos que, trabajando en equipo, ofrecen una plataforma de votos, por la cual un conjunto de usuarios registrados es capaz de participar en distintas votaciones, siempre que se encuentren registrados en el censo adecuado. Todo esto es capaz de gestionarlo el usuario registrado como administrador.
 
 De forma resumida podemos establecer que nuestro incremento consiste en:
@@ -23,12 +21,10 @@ Para entrar en más detalle respecto a los incrementos realizados por el resto d
 
 ### Indicadores del proyecto
 
-(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-[González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 13 | 417 | 10 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta
+[González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 15 | 474 | 14 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta, junto a tests.
 [Laso Escot, María](https://github.com/marlasesc) | 60 | 11 | YY | 6 | 17 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | HH | 12 | 303 | 5 | 10 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 344 | 10 | 11 | Implementación de los algoritmos de webster, recuento de borda y regla de hamilton, e implementación de pruebas.
@@ -43,7 +39,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
-La aportación de **Fco. Javier González Lugo** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Afragonlug+), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas.
+La aportación de **Fco. Javier González Lugo** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Afragonlug+), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas. Y los commits realizados quedan reflejados en el siguiente enlace: [Commits](https://github.com/decide-part-andarax-3/decide/commits?author=fragonlug), añadir que los commits [1](https://github.com/decide-part-andarax-3/decide/commit/bd346836be95c7762bd89a17bb4ff5d7f958bec1), [2](https://github.com/decide-part-andarax-3/decide/commit/f3f056d642248ec34390edfe4b267663b5a0c250) y [3](https://github.com/decide-part-andarax-3/decide/commit/4852c613269ebc3df94d5507a8497e83a27d64ae), aún estando asociados a mi compañera, me corresponden a mi ya que han estado originados por un fallo a la hora de configurar git en local. Mencionar que con las horas dedicadas, se podría haber desarrollado mucho más, pero gran parte de este tiempo ha sido dedicado a resolver problemas del entorno y herramientas, junto a apoyar al resto de compañeros.
 
 La aportación de **María Laso Escot** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-2/decide/issues?q=assignee%3Amarlasesc), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas y también todos los [Commits](https://github.com/decide-part-andarax-2/decide/commits/develop?author=marlasesc) que ha realizado. En esos commits no se incluyen los realizados para implementar la prueba de vista, ni tampoco en la que se comprueba el correcto funcionamiento de las pruebas de carga, pues una incidencia sigue abierta debido a que pertenece a otro módulo, [Commits que no se encuentran en develop](https://github.com/decide-part-andarax-3/decide/commits/postproc-carga?author=marlasesc). En cuanto a las pruebas de carga se ha considerado que no es viable realizarlas pues nuestra función principal es realizar Tally de una votación, pero esta función sólo se puede realizar una vez satisfactoriamente. Por tanto, las pruebas de carga producirían un error 400 sobre una votación en la que ya se ha realizado el Tally.
 
@@ -61,7 +57,7 @@ La aportación de **Antonio Rosado Barrera** queda reflejada en el siguiente enl
 La integración entre equipos se ha dado en gran medida en la organización entre los numerosos miembros, mostrando en el diario del equipo las reuniones donde establecemos decisiones importantes para todos los equipos. Además que, siempre ha habido una comunicación fluida entre los miembros de los equipos para asegurar la correcta evolución del proyecto pero, debido a la emergencia sanitaria, esta comunicación se ha realizado de forma telemática para asegurar la salud de los miembros del equipo.
 
 ### Descripción del sistema
-se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+A continuación se expondrá en detalle tanto el concepto a implementar como su desarrollo.
 
 El algoritmo de mayoría relativa consiste en un tipo de votación que escoge al ganador con la mayoría de votos, existiendo dos tipos: bipolar y múltiple. En el caso de bipolar únicamente nos encontramos con dos opciones, pudiendo votar a favor, en contra o abstenerse, saliendo ganador la opción con más de la mitad de los votos. Para el caso de múltiple, contamos con numerosas opciones y sus votos correspondientes, si una de estas opciones cuentan con más de la mitad de los votos, sale ganadora, pero si ninguna lo logra entraremos en un bucle que consiste en la eliminación de la opción menos votada, descontar sus votos del total y comprobamos nuevamente, esto continuará hasta que una de las opciones cuente con más de la mayoría de los votos.
 
@@ -137,7 +133,6 @@ Para finalizar, una vez que se tuvo la certeza de que la funcionalidad estaba co
 En concreto, todo el proceso descrito en esta sección, fue elaborado sobre la rama [/decide/postproc-dhont](https://github.com/decide-part-andarax/decide/tree/postproc-dhont).
 
 En el caso de las "issues" desarrolladas de manera individual, se sigue un proceso similar, solo que se eliminan las interacciones con posibles compañeros de desarrollo, pues el responsable de la misma es una única persona.
-
 
 ### Entorno de desarrollo
 
@@ -447,7 +442,9 @@ Para nombrar los entregables, seguirán los mismos patrones descritos para las r
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
-El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. El proceso que sigue esta propuesta es el siguiente:
+El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. Este cambio implica la realización de un nuevo algoritmo de postprocesado y hacer posible su selección en el archivo views.py, junto a la realización de nuevos tests comprobando el correcto funcionamiento de este.
+
+El proceso que sigue esta propuesta es el siguiente:
 
 1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enhancement' y se le asigna a uno o varios miembros del equipo de post procesado.
 2. Se creará una nueva rama a raíz de 'develop' nombrándola de la siguiente forma: postproc-funcionalidad, en nuestro caso seria postproc-webstermod.
