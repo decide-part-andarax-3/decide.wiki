@@ -276,6 +276,16 @@ Para ejecutar las pruebas de carga se estar en la carpeta loadtest que debe cont
 
 * `locust <nombre-prueba>`
 
+**Despliegue en docker**
+
+Para realizar un despliegue en docker hay que seguir los siguientes comandos, pero primero hay que colocarse en la carpeta del proyecto llamada "docker":
+
+* `docker-compose up`, para salir de él simplemente pulsamos Ctrl+C.
+
+Y para pararlo completamente:
+
+* `docker stop $(docker ps -a -q)`, con este comando se pararan todos los contenedores.
+
 ## Gestión de incidencias
 En este apartado desarrollaremos los procesos que se deben seguir a la hora de gestionar las incidencias que surjan durante el desarrollo del proyecto, diferenciando entre internas y externas. En el primer caso, debe estar originado en nuestro módulo, mientras que en el segundo caso, debe de tener origen externo a nuestro equipo.
 
