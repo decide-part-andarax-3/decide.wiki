@@ -88,7 +88,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 ### Evidencias de LoC
 ![danaremar](https://i.ibb.co/PwzyRw2/danaremar.png)![edubotdom](https://i.ibb.co/CtD8Nn2/edubotdom.png)
-![juanogtir](https://i.ibb.co/5Mj5fjg/juanogtir.png)![jossanrui5](https://i.ibb.co/54kZdnh/jossanrui5.png)
+![juanogtir](https://i.ibb.co/5Mj5fjg/juanogtir.png)![jossanrui5](https://i.ibb.co/x6nF8HB/jossanrui5.png)
 ![alesansaa](https://i.ibb.co/SXj33CP/alesansaa.png)![javvazzam](https://i.ibb.co/gDbK0t4/javvazzam.png)
 
 ## Integración con otros equipos
