@@ -67,5 +67,6 @@ Hasta que las restricciones sanitarias lo permitan, las reuniones permanecerán 
 * Asistentes: Eduardo Miguel Botía Domingo, Daniel Arellano Martínez, Antonio Suárez Bono, Javier Navarro Pliego, Fco. Javier González Lugo y María Laso Escot
 * Acuerdos tomados:
   * Acuerdo 2021-05-01: Se realiza un acuerdo para realizar el traslado del repositorio a la organización decide-part-andarax-2, con el fin de restablecer el servicio de la herramienta Travis CI.
+  * Acuerdo 2021-05-02: Se realiza un acuerdo para realizar el traslado del repositorio a la organización decide-part-andarax-3, con el fin de restablecer el servicio de la herramienta Travis CI.
 
 
