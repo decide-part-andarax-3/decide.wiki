@@ -26,7 +26,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [González Lugo, Fco. Javier](https://github.com/fragonlug) | 65 | 15 | 474 | 14 | 18 | Algortimos de ley de D'Hont, mayoría relativa y mayoría absoluta, junto a tests.
 [Laso Escot, María](https://github.com/marlasesc) | 65 | 14 | 1450 | 11 | 7 | Implementación de algoritmo de mayoría relativa y absoluta, con sus pruebas correspondientes.
 [González Fernández, Alfonso](https://github.com/alfgonfer) | 60 | 12 | 303 | 5 | 10 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
-[Salas Castizo, Rafael](https://github.com/rafsalcas1) | HH | 23 | 344 | 10 | 9 | Implementación de los algoritmos de webster, recuento de borda y regla de hamilton, e implementación de pruebas.
+[Salas Castizo, Rafael](https://github.com/rafsalcas1) | 60 | 23 | 344 | 10 | 7 | Implementación de los algoritmos de webster, recuento de borda y regla de hamilton, e implementación de pruebas.
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo sustracción y sus correspondientes pruebas
 [Rosado Barrera, Antonio](https://github.com/antrosbar) | 60 | 3 | 280 | 6 | 6 | Implmentación de algoritmo para establecer paridad de género con sus test correspondientes
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
