@@ -580,7 +580,45 @@ Se usará integración continua sobre Heroku y Travis para realizar despliegues 
 
 ___
 # Ejercicio de propuesta de cambio
-Dado que todas las preguntas y votos son con un usuario registrado, proponemos permitir una opción que permita realizar un voto sin necesidad de estar registrado. Esto lo vemos algo indispensable porque puede ayudar a diversos alumnos y/o profesores a realizar encuestas a otras personas ajenas al entorno estudiantil, por ejemplo de trabajos de investigación.
+Dado que hemos integrado la funcionalidad de crear preguntas de tipo SI/NO y crear opciones ordenadas, sería conveniente que no se pueden añadir opciones ordenadas si la pregunta es de tipo SI/NO. Para ello, es necesario realizar un cambio sobre el menú de administración de Django de nuestra aplicación. Para ello vamos a llevar a cabo los siguientes pasos:
+1. Crear 3 incidencias en GitHub Projects y asignarlas a los correspondientes miembros que vayan a desempeñarla. Habrá una incidencia que se corresponderá a la parte de desarrollo que se podrá llamar “Desarrollo de propuesta de cambio”, otra en la que se realicen los test pertinentes a la nueva funcionalidad llamada “Tests de propuesta de cambio” y por último una que sea la relacionada con el despligue llamada “Despliegue de propuesta de cambio”. Normalmente, las asignaciones se suelen desarrollar en parejas, usando la herramienta de Visual Studio Code llamada “Live Share”, excepto en tareas concretas como pueden ser los despliegues en el cloud. Las tareas deberán de indicarse si están pendientes por hacer, en desarrollo o terminadas mediante el tablero Kanban de GitHub Projects.
+2. Crear una rama que identifique a nuestro subgrupo y muestre que se va a realizar la propuesta de cambio, para ello sugerimos que se llame “voting-prop-de-cambio”.
+3. Realizar clone del repositorio con la rama asignada para realizar el desarrollo propuesto para los integrantes asignados. Esto se realizará tomando el siguiente comando:
+```
+git clone --branch voting-prop-de-cambio https://github.com/decide-part-andarax-3/decide.git
+```
+Deberán pasar la incidencia “Desarrollo de propuesta de cambio” a la columna “In progress”.
+
+4. Realizar el desarrollo de la propuesta de cambio, y subir dichos cambios con:
+```
+# se añade en local
+git commit -am "Desarrollo de propuesta de cambio terminado"
+
+# se añade los cambios a la rama
+git push 
+```
+5. Mover la incidencia “Desarrollo de propuesta de cambio” a la columna “Done” cuando el desarrollo ya esté finalizado y proseguir con los demás pasos.
+6. Exactamente igual que en el paso 3) pero esta vez lo realizan las personas asignadas a “Tests de propuesta de cambio”.
+7. Realizar los tests de la propuesta de cambio, y subir dichos cambios con:
+```
+# se añade en local
+git commit -am "Tests de propuesta de cambio terminados"
+
+# se añade los cambios a la rama
+git push
+```
+8. Mover la incidencia “Tests de propuesta de cambio” a la columna “Done” cuando las pruebas ya estén finalizadas y proseguir con los demás pasos.
+9. Exactamente igual que en el paso 3) pero esta vez lo realizan las personas asignadas a “Despliegue de propuesta de cambio”.
+10. Realizar los tests de la propuesta de cambio, y subir dichos cambios con:
+```
+# se añade en local
+git commit -am "Despliegue de propuesta de cambio terminado"
+
+# se añade los cambios a la rama
+git push
+```
+11. Mover la incidencia “Despliegue de propuesta de cambio” a la columna “Done” cuando el despliegue ya esté finalizado y proseguir con los demás pasos.
+
 ___
 
 # Conclusiones y trabajo futuro
