@@ -544,11 +544,12 @@ Hemos visto el caso de los espacios sobrantes, y de por qué son mala práctica,
 Las liberaciones del proyecto son los estados finales del proyecto antes de ser desplegado. Estas implenmentan funcionalidades completas y probadas, estando la aplicación lista para salir al mercado.
 
 Las liberaciones se gestionarán mediante el siguiente sistema de versionado:
-Las liberaciones se  clasificaran con la nomenclatura vX.Y.Z, de tal forma que X incrementará cuando la diferencia de la aplicacion a la anterior sea de funcionalidades nuevas y completas, la Y cuando la diferencia sea de pequeños cambios en las funcionalidades existentes y la Z cuando los cambios sean meros hotfix.
+Se  clasificarán con la nomenclatura vX.Y.Z, de tal forma que X incrementará cuando la diferencia de la aplicación a la anterior sea de funcionalidades nuevas y completas, la Y cuando la diferencia sea de pequeños cambios en las funcionalidades existentes y la Z cuando los cambios sean meros hotfix. Además, los equipos de decide-part-andarax han decidido la adición del sufijo "MX" al versionado, donde la X indicará el hito al que se está refiriendo, siendo M3 para el tercer entregable y M4 para la segunda oportunidad.
 
-En el calendario se prevé ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente debido al final de la docencia de la asignatura. La versión de dicha liberación será v1.0.0 .
+En el calendario se prevé ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizarán más posteriormente debido al final de la docencia de la asignatura. La versión de dicha liberación será v1.0.0-M3, ya que corresponde a la primera oportunidad de la última entrega.
 
-La licencia de despliegue usada es AGPLv3 de tipo GNU. Esto es debido a que es una licencia pública y sin costo alguno y permite hacer nuestro programa publico y de libre uso. También contiene una clausula extra a la licencia GLP que obliga a todo aquel que lo use para ofrezcer servicios en la red a distribuir el código fuente.
+La licencia de despliegue usada es AGPLv3 de tipo GNU. Esto es debido a que es una licencia pública y sin costo alguno y permite hacer nuestro programa público y de libre uso. También contiene una cláusula extra a la licencia GLP que obliga a todo aquel que lo use para ofrecer servicios en la red a distribuir el código fuente. Se ha usado esta licencia porque la heredamos del proyecto padre, [Decide](https://github.com/wadobo/decide), y no se ha requerido hacer ninguna modificación por el uso de ninguna librería usada durante el proyecto. Además, con este tipo de licencia no se frenará ninguna posible mejora de la aplicación, esperando que la comunidad siga mejorando el producto a su libre elección en un futuro.
+
 ## Gestión de despliegue
 
 La gestión de despliegue tiene relación con el apartado de integración contínua, ya que se explica en parte ahí. En el caso de nuestro proyecto, hay 3 maneras de conseguir que el código funcione:
