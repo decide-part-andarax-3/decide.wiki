@@ -548,6 +548,7 @@ Las liberaciones se  clasificaran con la nomenclatura vX.Y.Z, de tal forma que X
 
 En el calendario se prevé ya la primera liberación antes del 26 de Enero de 2021, pero no se sabe si se realizaran más posteriormente debido al final de la docencia de la asignatura. La versión de dicha liberación será v1.0.0 .
 
+La licencia de despliegue usada es AGPLv3 de tipo GNU. Esto es debido a que es una licencia pública y sin costo alguno y permite hacer nuestro programa publico y de libre uso. También contiene una clausula extra a la licencia GLP que obliga a todo aquel que lo use para ofrezcer servicios en la red a distribuir el código fuente.
 ## Gestión de despliegue
 
 La gestión de despliegue tiene relación con el apartado de integración contínua, ya que se explica en parte ahí. En el caso de nuestro proyecto, hay 3 maneras de conseguir que el código funcione:
