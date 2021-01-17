@@ -284,6 +284,49 @@ Para ejecutar las pruebas de carga se debe estar en la carpeta loadtest que debe
 
 **Despliegue en docker**
 
+Primero se debe desinstalar versiones antiguas por si las hubiera.
+
+* `sudo apt-get remove docker docker-engine docker.io containerd runc`
+
+Instalamos las dependencias necesarias.
+
+* `sudo apt-get update`
+* `sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+`
+
+Instalamos la llave de cifrado:
+
+* `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+Añadimos el repositorio.
+
+* `sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"`
+
+Instalamos docker.
+
+* `sudo apt-get update`
+* `sudo apt-get install docker-ce docker-ce-cli containerd.io`
+
+Instalamos docker-compose.
+
+* `sudo apt-get install docker-compose`
+
+Añadios nuestro usuario al grupo docker.
+
+* `sudo usermod -aG docker $USER`
+
+Reiniciamos la máquina para que los cambios tomen efecto, para probar que todo funciona ejecutamos el siguiente comando:
+
+* `docker run hello-world`
+
 Para realizar un despliegue en docker hay que seguir los siguientes comandos, pero primero hay que colocarse en la carpeta del proyecto llamada "docker":
 
 * `docker-compose up`, para salir de él simplemente pulsamos Ctrl+C.
