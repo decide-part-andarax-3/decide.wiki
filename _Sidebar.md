@@ -3,7 +3,7 @@
 * **Autenticación**
    * [Portada](https://github.com/decide-part-andarax-2/decide/wiki/Portada-(Decide-Part-Andarax-Autenticaci%C3%B3n))
    * [Documento](https://github.com/decide-part-andarax-2/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticaci%C3%B3n))
-   * [Diario](https://github.com/decide-part-andarax-2/decide/wiki/Diario-del-Equipo-(Decide-Part-Andarax-Autenticacion))
+   * [Diario](https://github.com/decide-part-andarax-3/decide/wiki/Diario-del-Equipo-(Decide-Part-Andarax-Autenticaci%C3%B3n))
 
 * **Votaciones**
 
