@@ -513,7 +513,7 @@ Después se indicará la versión sobre el tag y la branch será “master” en
 Por cada entregable se irá aumentando una versión, empezando con la versión v1.0.0 y sumando progresivamente al primer número un número entero con respecto a la versión liberada anteriormente. Las versiones v0.X.X y vX.X.X (siendo la X cualquier número entero, superior a 0), se consideran versiones de prueba o versiones alpha para validar el correcto funcionamiento de la aplicación, así como la puesta a punto de esta misma. Además, podrá añadirse una descripción adicional que por ejemplo muestre el entregable al que pertenece siendo su versionado v.X.X.X-MX (siendo la X cualquier número entero, superior a 0).
 
 Una vez se ha realizado la liberación, esta deberá de ser accesible para su uso de forma gratuita ante el público, siempre y cuando no incumpla la licencia que se ha propuesto. Esto además generará una entrega con el código comprimido en los formatos .zip y .gz, asociado junto a la versión correspondiente.
-![](https://ibb.co/ThvBXKx)
+![](https://i.ibb.co/vzwx5s6/decide-fin-release.png)
 
 Tras una serie de decisiones con nuestro equipo de ingerieros/desarrolladores software, hemos optado por elegir una licencia AGPLv3 de tipo GNU. Esta decisión ha sido tomada por los factores principalmente:
 * Es licencia de uso público, que permite incorporar una licencia sin necesidad de abonar una cantidad para usar registrar/usar una licencia propietaria.
