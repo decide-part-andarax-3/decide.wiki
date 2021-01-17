@@ -505,10 +505,10 @@ Usando el modelo de un desarrollo continuo tal y como se ha explicado anteriorme
 Para realizar versionado, debemos de tener en cuenta que la rama “develop” es la que se va a ir desarrollando el código de manera constante a lo largo del proceso de desarrollo, y justo cuando vaya a producirse la liberación, esta rama se juntará con la rama “master”, y se creará una nueva release asociada. 
 
 Para ello, deberemos de dirigirnos a la zona de “Releases” y generar una nueva release pulsando sobre “Create a new release”.
-![](https://ibb.co/cXvwSYh)
+![](https://i.ibb.co/Z1JSp2z/decide-inicio-edit-release.png)
 
 Después se indicará la versión sobre el tag y la branch será “master” en todo momento, ya que así viene definido en muchos estándares impuestos de facto sobre software libre. Deberá de añadirse un título a la versión, así como una descripción que lo acompañe con las características de dicha versión.
-![](https://ibb.co/PG5m8jk)
+![](https://i.ibb.co/Kx90Hhn/decide-creacion-release.png)
 
 Por cada entregable se irá aumentando una versión, empezando con la versión v1.0.0 y sumando progresivamente al primer número un número entero con respecto a la versión liberada anteriormente. Las versiones v0.X.X y vX.X.X (siendo la X cualquier número entero, superior a 0), se consideran versiones de prueba o versiones alpha para validar el correcto funcionamiento de la aplicación, así como la puesta a punto de esta misma. Además, podrá añadirse una descripción adicional que por ejemplo muestre el entregable al que pertenece siendo su versionado v.X.X.X-MX (siendo la X cualquier número entero, superior a 0).
 
