@@ -56,7 +56,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Sánchez Ruiz, José Manuel] | 67 | [14][commits jossanrui5]| 405 | 10 | [10][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 65 | [16][commits alesansaa]| 235 | 7 | [10][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
 [Vázquez Zambrano, Javier] | 68 | [19][commits javvazzam]| 353 | 8 | [13][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
-**TOTAL** | 411  | 102 | 2411 | 56 | [63][issues equipo] |
+**TOTAL** | 399  | 102 | 2411 | 56 | [63][issues equipo] |
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
 [Botía Domingo, Eduardo Miguel]:https://github.com/edubotdom
@@ -611,9 +611,10 @@ git commit -am "Desarrollo de propuesta de cambio terminado"
 # se añade los cambios a la rama
 git push 
 ```
-5. Mover la incidencia “Desarrollo de propuesta de cambio” a la columna “Done” cuando el desarrollo ya esté finalizado y proseguir con los demás pasos.
-6. Exactamente igual que en el paso 3) pero esta vez lo realizan las personas asignadas a “Tests de propuesta de cambio”.
-7. Realizar los tests de la propuesta de cambio, y subir dichos cambios con:
+5. Las herramientas de integración continua analizarán el código fuente en busca de incidencias nuevas, y además, se encargarán de ejecutar las pruebas en un servidor automatizado que incluyan los cambios, para analizar, si estos cambios alteran el funcionamiento esperado de la aplicación. En caso de que no reporten ningún error, o estos sean subsanados si llegan a aparecer, podemos continuar con el proceso.
+6. Mover la incidencia “Desarrollo de propuesta de cambio” a la columna “Done” cuando el desarrollo ya esté finalizado y proseguir con los demás pasos.
+7. Exactamente igual que en el paso 3) pero esta vez lo realizan las personas asignadas a “Tests de propuesta de cambio”.
+8. Realizar los tests de la propuesta de cambio, y subir dichos cambios con:
 ```
 # se añade en local
 git commit -am "Tests de propuesta de cambio terminados"
@@ -621,17 +622,11 @@ git commit -am "Tests de propuesta de cambio terminados"
 # se añade los cambios a la rama
 git push
 ```
-8. Mover la incidencia “Tests de propuesta de cambio” a la columna “Done” cuando las pruebas ya estén finalizadas y proseguir con los demás pasos.
-9. Exactamente igual que en el paso 3) pero esta vez lo realizan las personas asignadas a “Despliegue de propuesta de cambio”.
-10. Realizar los tests de la propuesta de cambio, y subir dichos cambios con:
-```
-# se añade en local
-git commit -am "Despliegue de propuesta de cambio terminado"
-
-# se añade los cambios a la rama
-git push
-```
-11. Mover la incidencia “Despliegue de propuesta de cambio” a la columna “Done” cuando el despliegue ya esté finalizado y proseguir con los demás pasos.
+9. Las herramientas de integración continua analizarán el código fuente en busca de incidencias nuevas, y además, se encargarán de ejecutar las pruebas en un servidor automatizado que incluyan las nuevas pruebas, para analizar, si estas reportan que la funcionalidad de la propuesta de cambio funciona correctamente. En caso de que no reporten ningún error, o estos sean subsanados si llegan a aparecer, podemos continuar con el proceso.
+10. Mover la incidencia “Tests de propuesta de cambio” a la columna “Done” cuando las pruebas ya estén finalizadas y proseguir con los demás pasos.
+11. Una vez comprobado este nuevo incremento y sus pruebas, y cerradas las incidencias creadas para satisfacer el incremento, será el momento de realizar una propuesta de fusión de rama con la rama de desarrollo o principal del proyecto. Esta solicitud, será cumplimentada de manera adecuada incluyendo los detalles del incremento incluyendo los autores, descripción del cambio, una etiqueta que lo describa y todos los detalles que puedan ser relevantes. Además, un miembro del equipo independiente al proceso de desarrollo, será asignado como supervisor de los cambios realizados.
+12. Una vez creada la solicitud los mecanismos de integración continua realizarán un examen de todas las implementaciones realizadas, ofreciendo información relevante que asegure la corrección de las mismas. En caso de obtener un resultado desfavorable, deberán corregirse las deficiencias detectadas. En caso de obtener un caso positivo, y obtener una valoración positiva del individuo revisor, puede procederse con la operación de fusión.
+13. Una vez realizada esta operación, sobre la rama principal del proyecto, se ejecutarán de nuevo los mecanismos de integración continua, que de forma automatizada, desplegarán de forma autónoma la aplicación incluyendo la solicitud de cambio.
 
 ___
 
