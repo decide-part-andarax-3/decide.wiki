@@ -285,7 +285,7 @@ Para ejecutar las pruebas de carga se debe estar en la carpeta loadtest que debe
 Para ver los resultados de las pruebas de cobertura se tienen que ejecutar los siguientes comandos:
 
 * `coverage run --source . ./manage.py test`, se lanza un análisis de cobertura sobre todos los test que existen sin incluir las bibliotecas.
-* `coverage html`, así guardaremos un html con los resultados que se en contraran en el directorio `decide/htmlcov/index.html`.
+* `coverage html`, así guardaremos un html con los resultados que se encontraran en el directorio `decide/htmlcov/index.html`.
 
 **Despliegue en docker**
 
