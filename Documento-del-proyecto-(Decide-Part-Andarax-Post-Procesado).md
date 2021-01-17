@@ -467,7 +467,7 @@ Cuando examinamos los criterios a tener en cuenta en la calidad del software que
 
 ### Proceso definido para las liberaciones
 
-En principio solo se contempla una única liberación, que se realizará a partir de la rama master una vez todos los incrementos funcionales de todos los grupos de decide-andarax estén operativos en la rama develop. Se espera que esto ocurra con suficiente antelación a la fecha establecida en el entregable M3. Solo entonces, y previamente a comprobar que no hay fallos, se mergeará la rama develop a master y, tras comprobar una vez más que no hay errores, se realizará la liberación 1.0. 
+En principio solo se contempla una única liberación, que se realizará a partir de la rama master una vez todos los incrementos funcionales de todos los grupos de decide-andarax estén operativos en la rama develop. Se espera que esto ocurra con suficiente antelación a la fecha establecida en el entregable M3. Solo entonces, y previamente a comprobar que no hay fallos, se mergeará la rama develop a master y, tras comprobar una vez más que no hay errores, se realizará la liberación 1.0.0-M3. 
 
 También queda contemplada la posibilidad de que se realicen liberaciones posteriores en caso de que no se supere la defensa del M3, y por tanto se haga necesario otra entrega para el M4. En ese caso, el procedimiento a seguir será idéntico, es decir, todas las modificaciones se harán en ramas a partir de develop, y cuando todo este listo se mergeará a master y se hará un nuevo release.
 
@@ -500,7 +500,7 @@ En las entregas, el código fuente estará disponible en el repositorio de decid
 
 ### Política de nombrado e identifiación de los entregables
 
-Para nombrar los entregables, seguirán los mismos patrones descritos para las ramas y los releases. Es decir, cada entregable, se llamará decide-andarax-v X.0, siendo X un número entero que empieza como uno e irá ascendiendo a medida que se hagan nuevos releases, si es que se hacen.
+Para nombrar los entregables, seguirán los mismos patrones descritos para las ramas y los releases. Es decir, cada entregable, se llamará decide-andarax-v X.0.0-MM, siendo X un número entero que empieza como uno e irá ascendiendo a medida que se hagan nuevos releases, si es que se hacen, y MM es el milestone correspondiente, M3 o M4.
 
 ## Ejercicio de propuesta de cambio
 se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
