@@ -470,4 +470,7 @@ El proceso que sigue esta propuesta es el siguiente:
 11. Nuestra característica ya está lista en 'develop' para una futura versión de 'master', donde se ejecutará Travis y desplegará la página en Heroku.
 
 ### Conclusiones y trabajo futuro
-se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+Para concluir esta documentación, podemos destacar diversos aspectos del desarrollo. En concreto, la dificultad de tomar un proyecto ya desarrollado, sin conocerlo previamente, generando confusión al comienzo pero que, tras dedicarle tiempo en prácticas como individualmente, hemos podido llegar a comprender su funcionamiento y de donde dirigirnos para poder completar los incrementos establecidos. Además, pese a no haberse podido integrarse de mayor manera con los equipos, resultó ser muy satisfactorio observar como, algoritmos desarrollados por el equipo, cumplen con su función establecida. Mencionar que el uso de plantillas y de llevar una metodología en común entre los equipos, ha facilitado de gran manera el desarrollo de las tareas y de localizarlas.
+
+Sobre las mejoras en un futuro, nos gustaría poder resolver el problema existente con las pruebas de vistas, ya mencionado previamente y sobre todo nos gustaría lograr un mayor nivel de integración con el módulo de votaciones, modificando sus modelos para que acepten los campos necesarios para la ejecución del resto de algoritmos desarrollados, logrando así una versión de Decide mucho más diversa y competente a la hora de post procesar votaciones.
