@@ -56,7 +56,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Sánchez Ruiz, José Manuel] | 67 | [14][commits jossanrui5]| 405 | 10 | [10][issues jossanrui5] | Creación de preguntas de tipo si/no y control de la duplicidad de opciones en las preguntas
 [Sánchez Saavedra, Alejandro] | 65 | [16][commits alesansaa]| 235 | 7 | [10][issues alesansaa] |  URL personalizable y almacenamiento y compresión de votos
 [Vázquez Zambrano, Javier] | 68 | [19][commits javvazzam]| 353 | 8 | [13][issues javvazzam] | URL personalizable y almacenamiento y compresión de votos
-**TOTAL** | 399  | 106 | 2375 | 56 | [64][issues equipo] |
+**TOTAL** | 411  | 106 | 2375 | 56 | [64][issues equipo] |
 
 [Arellano Martínez, Daniel]:https://github.com/danaremar
 [Botía Domingo, Eduardo Miguel]:https://github.com/edubotdom
