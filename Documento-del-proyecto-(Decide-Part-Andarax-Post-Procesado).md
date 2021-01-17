@@ -28,7 +28,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [González Fernández, Alfonso](https://github.com/alfgonfer) | 60 | 12 | 303 | 5 | 10 | Implementación de algoritmo de recuento borda, webster, implementación de pruebas e integración con módulo de votación
 [Salas Castizo, Rafael](https://github.com/rafsalcas1) | 60 | 23 | 344 | 10 | 7 | Implementación de los algoritmos de webster, recuento de borda y regla de hamilton, e implementación de pruebas.
 [Solís García, Javier](https://github.com/javsolgar) | HH | 22 | 386 | 11 | 6 | Ley de d'Hont, algoritmo sustracción y sus correspondientes pruebas
-[Rosado Barrera, Antonio](https://github.com/antrosbar) | 60 | 3 | 280 | 6 | 6 | Implmentación de algoritmo para establecer paridad de género con sus test correspondientes
+[Rosado Barrera, Antonio](https://github.com/antrosbar) | 60 | 3 | 280 | 3 | 5 | Implmentación de algoritmo para establecer paridad de género con sus test correspondientes
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
@@ -46,7 +46,7 @@ La aportación de **Rafael Salas Castizo**  queda reflejada en el siguiente enla
 
 La aportación de **Alfonso González Fernández** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3Aalfgonfer+), donde se encuentran todas las issues en las que ha participado. En las horas que ha dedicado se podría haber desarrollado más, pero parte de esas horas fueron invertidas en la integración con votación, donde el encargado de escribir el código y realizar por tanto la mayor parte de los commits fue un miembro de ese módulo.
 
-La aportación de **Antonio Rosado Barrera** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3AantrosbarDP), donde se encuentran todas las issues en las que ha participado.
+La aportación de **Antonio Rosado Barrera** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3AantrosbarDP), donde se encuentran todas las issues en las que ha participado, incluyendo en estas en las características desarrolladas y también todos los [Commits](https://github.com/decide-part-andarax-2/decide/commits/develop?author=antrosbar) que ha realizado.
 
 La aportación de **Javier Solís García** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/projects/2?card_filter_query=assignee%3Ajavsolgar), donde se encuentra todas las issues en las que ha participado. En concreto, se ha encargado de la implementación del algoritmo de d'Hont, del algoritmo de sustracción, de las pruebas de cada algoritmo y de la configuración de Travis para aceptar pruebas automáticas de selenium. Los commits que ha realizado se pueden ver en [Commits](https://github.com/decide-part-andarax-2/decide/commits/develop?author=javsolgar).
 
