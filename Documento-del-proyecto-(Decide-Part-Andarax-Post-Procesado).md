@@ -498,15 +498,14 @@ En las entregas, el código fuente estará disponible en el repositorio de decid
 Para nombrar los entregables, seguirán los mismos patrones descritos para las ramas y los releases. Es decir, cada entregable, se llamará decide-andarax-v X.0.0-MM, siendo X un número entero que empieza como uno e irá ascendiendo a medida que se hagan nuevos releases, si es que se hacen, y MM es el milestone correspondiente, M3 o M4.
 
 ## Ejercicio de propuesta de cambio
-se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
 
-El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. Este cambio implica la realización de un nuevo algoritmo de postprocesado y hacer posible su selección en el archivo views.py, junto a la realización de nuevos tests comprobando el correcto funcionamiento de este.
+El cambio que proponemos consiste en la implementación del algoritmo de Webster  modificado, siendo este una variante del ya implementado. Este cambio implica la realización de un nuevo algoritmo de postprocesado y hacer posible su selección, en el archivo views.py, junto a la realización de nuevos tests, tests.py, para comprobar el correcto funcionamiento de este. Ofreciendo al final, un nuevo algoritmo listo y preparado para integrarse con las votaciones y sus resultados.
 
 El proceso que sigue esta propuesta es el siguiente:
 
 1. Primero se realiza la creación de la Issue, indicando la que se desea implementar el algoritmo, entrando en más detalle en la descripción, se le establece la label 'enhancement' y se le asigna a uno o varios miembros del equipo de post procesado.
 2. Se creará una nueva rama a raíz de 'develop' nombrándola de la siguiente forma: postproc-funcionalidad, en nuestro caso seria postproc-webstermod.
-3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo con el comando 'git clone URL_DEL_REPOSITORIO' y se cambiará a la rama con 'git fetch postproc-webstermod'.
+3. Posteriormente procederán a importarla en el entorno de desarrollo de los miembros a cargo, comenzado su desarrollo con el comando 'git clone https://github.com/decide-part-andarax-3/decide.git' y se cambiará a la rama con 'git fetch postproc-webstermod'.
 4. A continuación el equipo comenzará a desarrollar el algoritmo, traduciendo el método [Webster Modificado](https://es.wikipedia.org/wiki/M%C3%A9todo_Sainte-Lagu%C3%AB) a nuestro lenguaje y ofreciendo la posibilidad de ser seleccionado.
 5. Tras acabar de desarrollar el algoritmo, se realizará un commit indicando que se ha desarrollado el algoritmo, con 'git add .' para añadir los cambios,'git commit - m "mensaje"' para realizar el commit y 'git push' para subirlo al repositorio, donde será analizado por Travis para asegurar que no se ha perturbado la integridad del equipo.
 6. Sin cerrar la issue, el equipo abrirá y se asignará la issue indicando que se procede a realizar los tests pertinentes para asegurar que el algoritmo funciona correctamente.
@@ -514,7 +513,7 @@ El proceso que sigue esta propuesta es el siguiente:
 8. Una vez asegurado que el algoritmo se ha completado satisfactoriamente, se suben los tests, siguiendo los comandos previamente mencionados y siendo analizados nuevamente por Travis.
 9. Con la nueva característica lista, se realiza una pull request con el contenido establecido.
 10. Se comprueba que no se rompe la integridad del repositorio.
-11. Nuestra característica ya está lista en 'develop' para una futura versión de 'master', donde se ejecutará Travis y desplegará la página en Heroku.
+11. Nuestra característica ya está lista en 'develop' para una futura versión de 'master', donde se ejecutará Travis y desplegará la página en Heroku automáticamente, gracias a la configuración previa del fichero de Travis.
 
 ### Conclusiones y trabajo futuro
 
