@@ -282,6 +282,11 @@ Para ejecutar las pruebas de carga se debe estar en la carpeta loadtest que debe
 
 * `locust <nombre-prueba>`
 
+Para ver los resultados de las pruebas de cobertura se tienen que ejecutar los siguientes comandos:
+
+* `coverage run --source . ./manage.py test`, se lanza un análisis de cobertura sobre todos los test que existen sin incluir las bibliotecas.
+* `coverage html`, así guardaremos un html con los resultados que se en contraran en el directorio `decide/htmlcov/index.html`.
+
 **Despliegue en docker**
 
 Primero se debe desinstalar versiones antiguas por si las hubiera.
