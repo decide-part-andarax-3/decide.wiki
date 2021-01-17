@@ -576,7 +576,18 @@ docker exec -ti decide_web python ./manage.py shell
 ```
 
 ### HEROKU
-Se usará integración continua sobre Heroku y Travis para realizar despliegues en la nube, haciéndose de manera automática sobre la rama master.
+Se usará integración continua sobre Heroku y Travis para realizar despliegues en la nube, haciéndose de manera automática sobre la rama master. Para ello, se modificará el fichero de .travis.yml añadiéndole el siguiente código:
+
+```
+deploy:
+  provider: heroku
+  app: decide-part-andarax
+  strategy: git
+  api_key:
+    secure: yVVuB1raxq+byYvYRCC8N0panwBjuohIk8HKP2sMRIuJpDiLE8W1PgqZMRgktesoTHEfE57qb8m1DjqH3CQ33mQ6uVXuzIZjjCoSXnGWXNjfaqnztGEdxH0Ml49L99GtxZ2hHK5z2+d9xsbuHqJ7H0ZJ/jLDaArfWmNbS/uIjZ7dMvKaWsYcVr8i/3MziXLyM3N5gs9Qqt+4KNsRFrYiOejxgpvEdOmbVkTrtgI7I91fCrCO1vCsSh06l0PLa5wGrT6hMeV69SiwEin3Jm5+GsGGyIzq2jDi8nq5F/+3pw3dggxdPWqr5R+YbPyTi9cFvv+4x74M4gujpWYMU2dnvy9OY8uI/t02CwWJhmKAxldEWjvHtCv1kdPoppaI5McpiwmqSJ96nEiyy2SZhEjY849bvCv6jgzY30nDrYiOnoNbKph/a3PJdp5LPGrZHu4taLUMCDhrdMCiTF4r1V/2FRNeAInU+3Gm6e8OIbRY4/04L+NjKBQDnLCS4eoJeXlfBqemqwPUNwOE6EhsHQ+pC0P3XASHYtiEpuBwDw2NqhynNE7FBO5O7BHr4UdzvrRdH5BTBkeJVv3QUsODKGlX5iWgzeWCBT7I0Hygj7ia2gESG+Iz+5flTGS03nWTTxywHADe7QY4Y2cMNO73lmO8gYaV4WYNr1QER+dQOz/nJGo=
+  on:
+    branch: master
+```
 
 ___
 # Ejercicio de propuesta de cambio
