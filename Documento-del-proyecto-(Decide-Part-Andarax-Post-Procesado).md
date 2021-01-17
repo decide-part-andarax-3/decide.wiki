@@ -278,7 +278,7 @@ Ya instaladas las dependencias se pueden ejecutar las pruebas, para ejecutar los
 * `python ./manage.py test`, ejecutará todas las pruebas que contenga el proyecto.
 * `python ./manage.py test <nombre-modulo>`, ejecutará sólo las pruebas que estén contenidas en el modulo indicado.
 
-Para ejecutar las pruebas de carga se estar en la carpeta loadtest que debe contener un archivo locustfile.py que contienen las pruebas y se deberá poner el siguiente comando:
+Para ejecutar las pruebas de carga se debe estar en la carpeta loadtest que debe contener un archivo locustfile.py que contienen las pruebas y se deberá poner el siguiente comando:
 
 * `locust <nombre-prueba>`
 
