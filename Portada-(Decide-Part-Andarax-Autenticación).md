@@ -3,7 +3,7 @@
 * Grupo 1
 * Curso escolar: 2020/2021
 * Asignatura: Evolución y Gestión de la Configuración
-* Milestone en el que se entrega la documentación: M2 y M3
+* Milestone en el que se entrega la documentación: M3
 
 ## **Miembros del grupo:**
 
@@ -16,4 +16,6 @@
 
 ## Enlaces de interés
 
+* [Diario del equipo](https://github.com/decide-part-andarax-3/decide/wiki/Diario-del-Equipo-(Decide-Part-Andarax-Autenticacion))
+* [Documentación del equipo](https://github.com/decide-part-andarax-3/decide/wiki/Documento-del-proyecto-(Decide-Part-Andarax-Autenticación))
 * [Repositorio de código](https://github.com/decide-part-andarax/decide)
