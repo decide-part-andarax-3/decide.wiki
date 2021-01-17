@@ -505,14 +505,17 @@ Usando el modelo de un desarrollo continuo tal y como se ha explicado anteriorme
 Para realizar versionado, debemos de tener en cuenta que la rama “develop” es la que se va a ir desarrollando el código de manera constante a lo largo del proceso de desarrollo, y justo cuando vaya a producirse la liberación, esta rama se juntará con la rama “master”, y se creará una nueva release asociada. 
 
 Para ello, deberemos de dirigirnos a la zona de “Releases” y generar una nueva release pulsando sobre “Create a new release”.
+
 ![](https://i.ibb.co/Z1JSp2z/decide-inicio-edit-release.png)
 
 Después se indicará la versión sobre el tag y la branch será “master” en todo momento, ya que así viene definido en muchos estándares impuestos de facto sobre software libre. Deberá de añadirse un título a la versión, así como una descripción que lo acompañe con las características de dicha versión.
+
 ![](https://i.ibb.co/Kx90Hhn/decide-creacion-release.png)
 
 Por cada entregable se irá aumentando una versión, empezando con la versión v1.0.0 y sumando progresivamente al primer número un número entero con respecto a la versión liberada anteriormente. Las versiones v0.X.X y vX.X.X (siendo la X cualquier número entero, superior a 0), se consideran versiones de prueba o versiones alpha para validar el correcto funcionamiento de la aplicación, así como la puesta a punto de esta misma. Además, podrá añadirse una descripción adicional que por ejemplo muestre el entregable al que pertenece siendo su versionado v.X.X.X-MX (siendo la X cualquier número entero, superior a 0).
 
 Una vez se ha realizado la liberación, esta deberá de ser accesible para su uso de forma gratuita ante el público, siempre y cuando no incumpla la licencia que se ha propuesto. Esto además generará una entrega con el código comprimido en los formatos .zip y .gz, asociado junto a la versión correspondiente.
+
 ![](https://i.ibb.co/vzwx5s6/decide-fin-release.png)
 
 Tras una serie de decisiones con nuestro equipo de ingerieros/desarrolladores software, hemos optado por elegir una licencia AGPLv3 de tipo GNU. Esta decisión ha sido tomada por los factores principalmente:
@@ -527,10 +530,10 @@ Por otra parte, dado que actualmente somos estudiantes y estamos bajo la jurisdi
 ## DESPLIEGUES
 En cuanto al despliegue, se realizará de 3 formas distintas en función del uso que se vaya a usar:
 
-### LOCAL
+### ENTORNO VIRTUAL DE PYTHON
 Se usará principalmente para visualizar el funcionamiento del sistema web a desarrollar de manera que los desarrolladores puedan observar sus cambios sin necesidad de que esté subido en el cloud. Como prerrequisito es necesario que esté instalados los complementos/programas indicados en el “requirements.txt” y tener configurada la base de datos, así como el respectivo “local_settings.py” perfectamente configurado como se ha explicado previamente.
 Para desplegarlo de manera local es necesario que se sigan los siguientes pasos:
-1. Inicializar el entorno de Python, una vez nos encontramos sobre la raíz (si no se encuentra en raíz usaremos “cd $” o “cd” para regresar a la raíz):
+1. Inicializar el entorno virtual de Python, una vez nos encontramos sobre la raíz (si no se encuentra en raíz usaremos “cd $” o “cd” para regresar a la raíz):
 ```bash
 source python3EnvDec/bin/activate
 ```
