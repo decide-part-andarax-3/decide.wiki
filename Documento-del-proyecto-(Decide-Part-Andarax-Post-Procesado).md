@@ -48,7 +48,7 @@ La aportación de **Alfonso González Fernández** queda reflejada en el siguien
 
 La aportación de **Antonio Rosado Barrera** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%3AantrosbarDP), donde se encuentran todas las issues en las que ha participado.
 
-La aoportación de **Javier Solís García** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/issues?q=is%3Aissue+assignee%javsolgar)
+La aoportación de **Javier Solís García** queda reflejada en el siguiente enlace [Issues](https://github.com/decide-part-andarax-3/decide/projects/2?card_filter_query=assignee%3Ajavsolgar), donde se encuentra todas las issues en las que ha participado. En concreto, se ha encargado de la implementación del algoritmo de d'Hont, y del algoritmo de sustracción, las pruebas de cada algoritmo y de la configuración de Travis para aceptar pruebas automáticas de selenium. Los commits que ha realizado se pueden ver en [Issues](https://github.com/decide-part-andarax-2/decide/commits/develop?author=javsolgar)
 
 ### Integración con otros equipos
 
