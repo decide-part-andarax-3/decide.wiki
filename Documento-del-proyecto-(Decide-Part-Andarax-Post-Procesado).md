@@ -241,6 +241,10 @@ Una vez guardados los cambios se ejecutará
 
 * `python ./manage.py migrate`
 
+Se crea un superuser con los datos que se solicitan tras ejecutar el siguiente comando: 
+
+* `python ./manage.py createsuperuser`
+
 Y se podra desplegar en local:
 
 * `python ./manage.py runserver 0.0.0.0:8000`
