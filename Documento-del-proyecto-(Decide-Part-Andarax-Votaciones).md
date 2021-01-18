@@ -82,7 +82,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 
 La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
-  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
+  * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros*
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
@@ -90,6 +90,8 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ![danaremar](https://i.ibb.co/PwzyRw2/danaremar.png)![edubotdom](https://i.ibb.co/CtD8Nn2/edubotdom.png)
 ![juanogtir](https://i.ibb.co/5Mj5fjg/juanogtir.png)![jossanrui5](https://i.ibb.co/x6nF8HB/jossanrui5.png)
 ![alesansaa](https://i.ibb.co/SXj33CP/alesansaa.png)![javvazzam](https://i.ibb.co/gDbK0t4/javvazzam.png)
+
+*Las líneas de código que se muestran representan las que se han producido en los commits que ha realizado dicho usuario, no las que ha producido realmente. Por tanto, difieren de la realidad, ya que durante el peer-programming ambos miembros de cada pareja han generado líneas de código que, en función de quién haya realizado el commit, se le han asignado a un miembro o a otro. Esto quiere decir que es posible que, con la medida arriba presentada, parezca que algún miembro no haya llegado al mínimo de líneas de código escritas, aunque en verdad no es así.
 
 ## Integración con otros equipos
 En el módulo de votaciones nos hemos integrado con los siguientes módulos:
