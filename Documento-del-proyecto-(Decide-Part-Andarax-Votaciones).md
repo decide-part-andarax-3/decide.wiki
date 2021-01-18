@@ -91,7 +91,7 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
 ![juanogtir](https://i.ibb.co/5Mj5fjg/juanogtir.png)![jossanrui5](https://i.ibb.co/x6nF8HB/jossanrui5.png)
 ![alesansaa](https://i.ibb.co/SXj33CP/alesansaa.png)![javvazzam](https://i.ibb.co/gDbK0t4/javvazzam.png)
 
-*Las líneas de código que se muestran representan las que se han producido en los commits que ha realizado dicho usuario, no las que ha producido realmente. Por tanto, difieren de la realidad, ya que durante el peer-programming ambos miembros de cada pareja han generado líneas de código que, en función de quién haya realizado el commit, se le han asignado a un miembro o a otro. Esto quiere decir que es posible que, con la medida arriba presentada, parezca que algún miembro no haya llegado al mínimo de líneas de código escritas, aunque en verdad no es así.
+*Las líneas de código que se muestran representan las que se han producido en los commits que ha realizado dicho usuario, no las que ha producido realmente. Por tanto, difieren de la realidad, ya que durante el peer-programming ambos miembros de cada pareja han generado líneas de código que, en función de quién haya realizado el commit, se le han asignado a un miembro o a otro. Esto quiere decir que es posible que, con la medida arriba presentada, parezca que **algún miembro no haya llegado al mínimo de líneas de código escritas, aunque en verdad no es así**. Ésto ocurre con el miembro Alejandro Sánchez Saavedra, que aunque no aparezcan reflejadas, ha superado el mínimo de horas de trabajo y líneas de código, trabajando con su compañero Javier Vázquez Zambrano.
 
 ## Integración con otros equipos
 En el módulo de votaciones nos hemos integrado con los siguientes módulos:
