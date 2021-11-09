@@ -1,7 +1,7 @@
-# Decide-Part-Maroma
+# Decide-Part-Andarax-PostProcesado
 
-* Grupo 2
-* Curso escolar: 2021/2022
+* Grupo 1
+* Curso escolar: 2020/2021
 * Asignatura: Evolución y gestión de la configuración
 
 ## **Miembros del grupo:**
