@@ -3,7 +3,6 @@
 * Grupo 2
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
-* Milestone en el que se entrega la documentación: M3
 
 ## **Miembros del grupo:**
 
