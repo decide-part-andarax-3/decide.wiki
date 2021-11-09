@@ -1,7 +1,7 @@
-# Decide-Part-Andarax-Postprocesado
+# Decide-Part-Maroma-2
 
 * Grupo 1
-* Curso escolar: 2020/2021
+* Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
 
