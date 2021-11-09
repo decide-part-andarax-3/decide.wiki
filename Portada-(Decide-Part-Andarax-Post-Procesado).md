@@ -1,6 +1,6 @@
-# Decide-Part-Maroma-2
+# Decide-Part-Maroma
 
-* Grupo 1
+* Grupo 2
 * Curso escolar: 2021/2022
 * Asignatura: Evolución y gestión de la configuración
 * Milestone en el que se entrega la documentación: M3
